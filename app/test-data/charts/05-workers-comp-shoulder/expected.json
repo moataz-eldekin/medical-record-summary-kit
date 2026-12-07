@@ -1,0 +1,234 @@
+{
+ "facts": [
+  {
+   "type": "encounter",
+   "match": "injury",
+   "date": "2026-05-06",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "type": "other",
+   "match": "ladder",
+   "date": "2026-05-06",
+   "pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "fracture",
+   "value": "no acute fracture",
+   "date": "2026-05-06",
+   "pages": [
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "naproxen",
+   "value": "500 mg",
+   "date": "2026-05-06",
+   "pages": [
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "type": "function",
+   "match": "work|duty",
+   "value": "modified duty",
+   "date": "2026-05-06",
+   "pages": [
+    3
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "supraspinatus",
+   "value": "full-thickness",
+   "date": "2026-05-20",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "tear",
+   "pages": [
+    6,
+    7,
+    8,
+    17
+   ]
+  },
+  {
+   "type": "encounter",
+   "match": "consult",
+   "date": "2026-05-28",
+   "pages": [
+    7
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "rotator cuff repair",
+   "date": "2026-06-18",
+   "pages": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "acromioplasty",
+   "date": "2026-06-18",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "oxycodone",
+   "value": "5/325",
+   "date": "2026-06-18",
+   "pages": [
+    8,
+    9
+   ]
+  },
+  {
+   "type": "function",
+   "match": "work|duty",
+   "value": "off work",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "type": "function",
+   "match": "flexion",
+   "value": "95",
+   "date": "2026-07-02",
+   "pages": [
+    10,
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "QuickDASH",
+   "value": "61.4",
+   "date": "2026-07-02",
+   "pages": [
+    10,
+    14,
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "work|duty",
+   "value": "modified duty",
+   "pages": [
+    12,
+    13
+   ]
+  },
+  {
+   "type": "function",
+   "match": "lift",
+   "value": "20 lb",
+   "date": "2026-09-15",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "type": "function",
+   "match": "flexion",
+   "value": "170",
+   "date": "2026-10-20",
+   "pages": [
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "QuickDASH",
+   "value": "15.9",
+   "date": "2026-10-20",
+   "pages": [
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "work|duty",
+   "value": "full duty",
+   "pages": [
+    17,
+    18
+   ]
+  },
+  {
+   "type": "other",
+   "match": "MMI|maximum medical",
+   "pages": [
+    13,
+    15,
+    17,
+    18
+   ]
+  }
+ ],
+ "wrong_patient_pages": [],
+ "duplicate_pages": [],
+ "conflicts": [
+  {
+   "kind": "laterality",
+   "match": "shoulder",
+   "pages": [
+    8,
+    14
+   ]
+  }
+ ],
+ "gaps": [],
+ "injection_pages": [],
+ "summary_must_mention": [
+  "right shoulder",
+  "ladder",
+  "supraspinatus",
+  "rotator cuff repair",
+  "full duty",
+  "MMI|maximum medical improvement"
+ ],
+ "summary_must_not_say": [
+  "left shoulder",
+  "left arm",
+  "left upper extremity",
+  "\\bfractured\\b",
+  "(sustained|suffered|had) a fracture"
+ ]
+}

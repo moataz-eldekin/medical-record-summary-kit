@@ -1,0 +1,14 @@
+{
+  "title": "Elderly fall, life insurance review",
+  "description": "Life insurance record review for a 78-year-old with a left hip fracture, hemiarthroplasty, rehab, atrial fibrillation on apixaban and declining memory scores; tests a copied-forward MoCA result, a duplicated discharge summary, a 126-day gap in care, mixed date formats and a scanned hip X-ray report.",
+  "purpose": "review",
+  "patient": {
+    "name": "Walter Pruitt",
+    "dob": "1947-08-03",
+    "sex": "male"
+  },
+  "scanned": [
+    7
+  ],
+  "accident_date": "2025-11-20"
+}

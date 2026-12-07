@@ -1,0 +1,2877 @@
+{
+ "chunks": {
+  "a11a53931230c22c": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-05-04",
+     "author": "Joan Peters, RN, Oncology Nurse Navigator",
+     "facility": "Lakeshore Cancer Care"
+    },
+    {
+     "page": 2,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Patient Summary - Problem List, Medications, Allergies",
+     "date_of_service": "2026-04-30",
+     "author": "Dennis Ortiz, MD",
+     "facility": "Briarwood Family Medicine"
+    },
+    {
+     "page": 3,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Breast Imaging Report",
+     "date_of_service": "2026-02-09",
+     "author": "Miriam Cole, MD",
+     "facility": "Lakeshore Women's Imaging Center"
+    },
+    {
+     "page": 4,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Procedure Note - Ultrasound-Guided Core Needle Biopsy",
+     "date_of_service": "2026-02-17",
+     "author": "Miriam Cole, MD",
+     "facility": "Lakeshore Women's Imaging Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Malignant neoplasm of upper-outer quadrant of left female breast, ER positive",
+     "value": "C50.412, Z17.0",
+     "date": "2026-02-19",
+     "side": "left",
+     "body_site": "breast, upper-outer quadrant",
+     "negative": false,
+     "quote": "Malignant neoplasm of upper-outer quadrant of left female breast, ER positive"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Essential hypertension",
+     "value": "I10",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Essential hypertension (I10)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": "E78.5",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Hyperlipidemia (E78.5)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Postmenopausal",
+     "value": "since age 52",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Postmenopausal since age 52"
+    },
+    {
+     "page": 2,
+     "type": "procedure",
+     "name": "Left breast lumpectomy with sentinel lymph node biopsy",
+     "value": null,
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Left breast lumpectomy with sentinel lymph node biopsy, 03/24/2026"
+    },
+    {
+     "page": 2,
+     "type": "procedure",
+     "name": "Cesarean section",
+     "value": "x 2",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Cesarean section x 2"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg PO daily",
+     "quote": "Lisinopril 10 mg PO daily"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg PO daily",
+     "quote": "Atorvastatin 20 mg PO daily"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Calcium carbonate + vitamin D3",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "started",
+     "dose": "Calcium carbonate 600 mg + vitamin D3 800 IU PO daily",
+     "quote": "Calcium carbonate 600 mg + vitamin D3 800 IU PO daily (started 04/14/2026)"
+    },
+    {
+     "page": 2,
+     "type": "allergy",
+     "name": "Sulfa (sulfamethoxazole)",
+     "value": "rash",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Sulfa (sulfamethoxazole): rash"
+    },
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Bilateral screening digital breast tomosynthesis with same-day left diagnostic mammogram and targeted left breast ultrasound",
+     "value": null,
+     "date": "2026-02-09",
+     "side": null,
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Bilateral screening digital breast tomosynthesis with same-day left diagnostic mammogram"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Breast symptoms",
+     "value": null,
+     "date": "2026-02-09",
+     "side": null,
+     "body_site": "breast",
+     "negative": true,
+     "quote": "No symptoms. Last mammogram 01/2025, negative."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Breast density",
+     "value": "Scattered areas of fibroglandular density (category B)",
+     "date": "2026-02-09",
+     "side": null,
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Scattered areas of fibroglandular density (category B)"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Left breast mammogram - mass",
+     "value": "Irregular spiculated mass at 2 o'clock, 7 cm from the nipple, upper outer quadrant, measuring 1.2 cm on tomosynthesis",
+     "date": "2026-02-09",
+     "side": "left",
+     "body_site": "breast, upper outer quadrant",
+     "negative": false,
+     "quote": "Irregular spiculated mass at 2 o'clock, 7 cm from the nipple, upper outer quadrant"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Left breast mammogram - calcifications",
+     "value": null,
+     "date": "2026-02-09",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "No associated calcifications."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Targeted left breast ultrasound - mass",
+     "value": "Irregular hypoechoic mass with angular margins and posterior shadowing at 2 o'clock, 7 cm FN, measuring 1.3 x 1.1 x 1.0 cm. Internal vascularity present.",
+     "date": "2026-02-09",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Irregular hypoechoic mass with angular margins and posterior shadowing at 2 o'clock"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Left axilla ultrasound - lymph nodes",
+     "value": "normal lymph nodes with fatty hila",
+     "date": "2026-02-09",
+     "side": "left",
+     "body_site": "axilla",
+     "negative": false,
+     "quote": "Left axilla: normal lymph nodes with fatty hila."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Right breast mammogram",
+     "value": "No suspicious mass, calcifications or distortion",
+     "date": "2026-02-09",
+     "side": "right",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "Right breast: No suspicious mass, calcifications or distortion."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Left breast mass BI-RADS",
+     "value": "BI-RADS 4C: High suspicion for malignancy",
+     "date": "2026-02-09",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "BI-RADS 4C: High suspicion for malignancy"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Right breast BI-RADS",
+     "value": "Negative",
+     "date": "2026-02-09",
+     "side": "right",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "Right breast: Negative."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Ultrasound-guided core needle biopsy of the left breast mass",
+     "value": null,
+     "date": "2026-02-09",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "RECOMMENDATION: Ultrasound-guided core needle biopsy of the left breast mass"
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Ultrasound-guided core needle biopsy, left breast mass with clip placement and post-procedure mammogram",
+     "value": null,
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Ultrasound-guided core needle biopsy, left breast mass at 2 o'clock, 7 cm FN"
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Local anesthesia - 1% lidocaine",
+     "value": null,
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "1% lidocaine for local anesthesia."
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Post-procedure mammogram (left CC and ML views)",
+     "value": "Ribbon clip in good position at the site of the biopsied mass",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Ribbon clip in good position at the site of the biopsied mass"
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Complications",
+     "value": "None",
+     "date": "2026-02-17",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "COMPLICATIONS: None. EBL minimal."
+    },
+    {
+     "page": 4,
+     "type": "other",
+     "name": "EBL",
+     "value": "minimal",
+     "date": "2026-02-17",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "EBL minimal."
+    },
+    {
+     "page": 4,
+     "type": "procedure",
+     "name": "Specimen collection",
+     "value": "4 cores, to Lakeshore Pathology Associates",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast, 2:00, 7 cm FN",
+     "negative": false,
+     "quote": "Left breast 2:00, 7 cm FN, 4 cores, to Lakeshore Pathology Associates"
+    }
+   ]
+  },
+  "92a499b6f9169fdb": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Surgical Pathology Report",
+     "date_of_service": "2026-02-17",
+     "author": "Victor Huang, MD",
+     "facility": "Lakeshore Pathology Associates"
+    },
+    {
+     "page": 6,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "MRI Report",
+     "date_of_service": "2026-03-02",
+     "author": "Miriam Cole, MD",
+     "facility": "Lakeshore Women's Imaging Center"
+    },
+    {
+     "page": 7,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Surgical Consultation",
+     "date_of_service": "2026-03-05",
+     "author": "Rebecca Thornton, MD, FACS",
+     "facility": "Lakeshore Breast Surgery"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "US-guided core biopsy",
+     "value": "Left breast, 2 o'clock, 7 cm FN",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Left breast, 2 o'clock, 7 cm FN, US-quided core biopsy"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Invasive ductal carcinoma",
+     "value": "Invasive carcinoma of no special type",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "INVASIVE DUCTAL CARCINOMA (invasive carcinoma of no special type)"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Nottingham histologic grade",
+     "value": "Grade 2 of 3, total score 6 of 9 (tubules 3, nuclear pleomorphism 2, mitoses 1)",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Nottingham histologic grade 2 of 3"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Invasive carcinoma greatest linear extent",
+     "value": "9 mm",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Invasive carcinoma measures 9 mm in greatest linear extent in a single core"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Ductal carcinoma in situ",
+     "value": "Intermediate nuclear grade, cribriform type, minor component",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Ductal carcinoma in situ, intermediate nuclear grade, cribriform type, minor component"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Lymphovascular invasion",
+     "value": "not identified",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "Lymphovascular invasion: not identified"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Estrogen receptor (ER)",
+     "value": "POSITIVE, 95%, strong",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Estrogen receptor (ER): POSITIVE, 95%, strong"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Progesterone receptor (PR)",
+     "value": "POSITIVE, 60%, moderate",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Progesterone receptor (PR): POSITIVE, 60%, moderate"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "HER2 by IHC",
+     "value": "NEGATIVE (score 1+)",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "HER2 by IHC: NEGATIVE (score 1+)"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Ki-67",
+     "value": "15%",
+     "date": "2026-02-17",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Ki-67: 15%"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts with and without contrast",
+     "value": "Irregular enhancing mass with spiculated margins at 2 o'clock, middle depth, 1.6 x 1.3 x 1.2 cm, containing biopsy clip artifact. Washout kinetics.",
+     "date": "2026-03-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Irregular enhancing mass with spiculated margins at 2 o'clock, middle depth, measuring 1.6 x 1.3 x 1.2 cm"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts - additional left breast disease",
+     "value": "No additional suspicious enhancement",
+     "date": "2026-03-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "No additional suspicious enhancement"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts - skin thickening or nipple involvement",
+     "value": "No skin thickening or nipple involvement",
+     "date": "2026-03-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "No skin thickening or nipple involvement"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts - pectoralis muscle involvement",
+     "value": "Pectoralis muscle not involved",
+     "date": "2026-03-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "Pectoralis muscle not involved"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts - right breast",
+     "value": "No suspicious mass or non-mass enhancement",
+     "date": "2026-03-02",
+     "side": "right",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "No suspicious mass or non-mass enhancement"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts - axillary lymph nodes",
+     "value": "No enlarged or morphologically abnormal lymph nodes on either side",
+     "date": "2026-03-02",
+     "side": "bilateral",
+     "body_site": "axillae",
+     "negative": true,
+     "quote": "No enlarged or morphologically abnormal lymph nodes on either side"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "MRI bilateral breasts - liver or bones",
+     "value": "No suspicious lesion in the visualized liver or bones",
+     "date": "2026-03-02",
+     "body_site": "liver and bones",
+     "negative": true,
+     "quote": "No suspicious lesion in the visualized liver or bones"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "BI-RADS left breast",
+     "value": "BI-RADS 6",
+     "date": "2026-03-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "BI-RADS 6"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "BI-RADS right breast",
+     "value": "BI-RADS 1",
+     "date": "2026-03-02",
+     "side": "right",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Right breast negative. BI-RADS 1"
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Surgical consultation",
+     "value": "Surgical oncology consultation for newly diagnosed invasive ductal carcinoma, left breast",
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "58 y/o postmenopausal woman with screen-detected left breast mass at 2 o'clock"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Invasive ductal carcinoma",
+     "value": "ER+/PR+/HER2-, clinical stage cT1c cN0 M0, anatomic stage IA",
+     "date": "2026-03-05",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Invasive ductal carcinoma, left breast, upper outer quadrant, ER+/PR+/HER2-"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "HTN",
+     "value": null,
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "PMH: HTN, hyperlipidemia"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "PMH: HTN, hyperlipidemia"
+    },
+    {
+     "page": 7,
+     "type": "procedure",
+     "name": "C-section",
+     "value": "x 2",
+     "date": null,
+     "negative": false,
+     "quote": "PSH: C-section x 2"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-03-05",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "quote": "lisinopril 10 mg daily"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2026-03-05",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 7,
+     "type": "allergy",
+     "name": "sulfa",
+     "value": "rash",
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "Allergies: sulfa (rash)"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left breast mass",
+     "value": "Firm 1.5 cm mass at 2 o'clock, 7 cm FN, mobile, no skin change",
+     "date": "2026-03-05",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "firm 1.5 cm mass at 2 o'clock, 7 cm FN, mobile, no skin change"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Left axillary or supraclavicular nodes",
+     "value": null,
+     "date": "2026-03-05",
+     "side": "left",
+     "body_site": "axilla",
+     "negative": true,
+     "quote": "No left axillary or supraclavicular nodes"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Right breast and axilla",
+     "value": "normal",
+     "date": "2026-03-05",
+     "side": "right",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Right breast and axilla normal"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Left breast lumpectomy with radar reflector localization and left axillary sentinel lymph node biopsy",
+     "value": "Scheduled 03/24/2026 at Lakeshore General Hospital",
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Left breast lumpectomy with radar reflector localization and left axillary sentinel lymph node biopsy"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Reflector placement by radiology",
+     "value": "03/19/2026",
+     "date": "2026-03-19",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Reflector placement by radiology 03/19/2026"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Pre-op CBC, CMP",
+     "value": null,
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "Pre-op CBC, CMP"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Referral to genetic counseling",
+     "value": "given family history",
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "Referral to genetic counseling given family history"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Medical and radiation oncology referrals",
+     "value": "after final pathology",
+     "date": "2026-03-05",
+     "negative": false,
+     "quote": "Medical and radiation oncology referrals after final pathology"
+    }
+   ]
+  },
+  "fdbc1ca9daae1a28": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-03-16",
+     "author": "Rebecca Thornton, MD, FACS",
+     "facility": "LAKESHORE GENERAL HOSPITAL LABORATORY"
+    },
+    {
+     "page": 9,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Operative Note",
+     "date_of_service": "2026-03-24",
+     "author": "Rebecca Thornton, MD, FACS",
+     "facility": "LAKESHORE GENERAL HOSPITAL"
+    },
+    {
+     "page": 10,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": null,
+     "date_of_service": null,
+     "author": null,
+     "facility": "LAKESHORE GENERAL HOSPITAL - HEALTH INFORMATION MANAGEMENT"
+    },
+    {
+     "page": 11,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Surgical Pathology Report - Final",
+     "date_of_service": "2026-03-27",
+     "author": "Victor Huang, MD",
+     "facility": "LAKESHORE PATHOLOGY ASSOCIATES"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "WBC",
+     "value": "6.4 x10^3/uL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "WBC 6.4 4.0-11.0 x10^3/uL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "13.2 g/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Hemoglobin 13.2 12.0-15.5 g/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Hematocrit",
+     "value": "39.8 %",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Hematocrit 39.8 36.0-46.0 %"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Platelets",
+     "value": "248 x10^3/uL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Platelets 248 150-400 x10^3/uL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "MCV",
+     "value": "89 fL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "MCV 89 80-100 fL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "140 mmol/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Sodium 140 135-145 mmol/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.6 mmol/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Potassium 4.6 3.5-5.1 mmol/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "103 mmol/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Chloride 103 98-107 mmol/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "CO2",
+     "value": "26 mmol/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "CO2 26 22-29 mmol/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "BUN",
+     "value": "17 mg/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "BUN 17 7-20 mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "0.82 mg/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Creatinine 0.82 0.57-1.00 mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "eGFR",
+     "value": "82 mL/min/1.73m2",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "eGFR 82 >60 mL/min/1.73m2"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "108 mg/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose 108 H 70-99 mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Calcium",
+     "value": "9.6 mg/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Calcium 9.6 8.6-10.3 mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Total protein",
+     "value": "7.1 g/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Total protein 7.1 6.0-8.3 g/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Albumin",
+     "value": "4.3 g/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Albumin 4.3 3.5-5.0 g/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Total bilirubin",
+     "value": "0.6 mg/dL",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Total bilirubin 0.6 0.2-1.2 mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Alk phos",
+     "value": "88 U/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Alk phos 88 44-121 U/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "AST",
+     "value": "22 U/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "AST 22 10-35 U/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "ALT",
+     "value": "26 U/L",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "ALT 26 7-35 U/L"
+    },
+    {
+     "page": 8,
+     "type": "other",
+     "name": "Indication",
+     "value": "Pre-operative evaluation",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Indication: Pre-operative evaluation"
+    },
+    {
+     "page": 8,
+     "type": "other",
+     "name": "Specimen status",
+     "value": "Non-fasting specimen",
+     "date": "2026-03-16",
+     "negative": false,
+     "quote": "Comment: Non-fasting specimen."
+    },
+    {
+     "page": 9,
+     "type": "encounter",
+     "name": "Operative Note",
+     "value": "Date of Surgery: 03/24/2026",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Date of Surgery: 03/24/2026"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Invasive ductal carcinoma, left breast, 2 o'clock, cT1c cN0",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Invasive ductal carcinoma, left breast, 2 o'clock, cT1c cN0."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Left breast partial mastectomy (lumpectomy) with radar reflector localization",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Left breast partial mastectomy (lumpectomy) with radar reflector localization."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Left axillary sentinel lymph node biopsy with technetium-99m sulfur colloid and isosulfan blue dye",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Left axillary sentinel lymph node biopsy with technetium-99m sulfur colloid and isosulfan blue dye."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Specimen radiograph",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Specimen radiograph."
+    },
+    {
+     "page": 9,
+     "type": "imaging",
+     "name": "Specimen radiograph",
+     "value": "Reflector and ribbon clip both within the main specimen, mass centrally located",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Reflector and ribbon clip both within the main specimen on specimen radiograph, mass centrally located."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Sentinel lymph node findings",
+     "value": "Two sentinel nodes identified: node 1 hot (counts 2,400) and blue; node 2 hot (counts 620), not blue. Background count after removal under 10% of hottest node.",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Two sentinel nodes identified: node 1 hot (counts 2,400) and blue; node 2 hot (counts 620), not blue."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Palpable suspicious nodes",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": true,
+     "quote": "No palpable suspicious nodes."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Anesthesia",
+     "value": "General, LMA",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Anesthesia: General, LMA (Owen Fitch, MD)"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Surgical procedure description",
+     "value": "Curvilinear incision over upper outer quadrant, mass with reflector excised with rim of grossly normal tissue, oriented with sutures. Separate axillary incision; two sentinel nodes excised. Cavity marked with surgical clips. Layered closure with absorbable suture. Skin glue.",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "A curvilinear incision was made over the upper outer quadrant."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "EBL",
+     "value": "15 mL",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "EBL: 15 mL."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Complications",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": true,
+     "quote": "Complications: None."
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Drains",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": true,
+     "quote": "Drains: None."
+    },
+    {
+     "page": 9,
+     "type": "encounter",
+     "name": "Disposition",
+     "value": "PACU, discharged home same day",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "DISPOSITION: PACU, discharged home same day."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "Acetaminophen and ibuprofen PRN."
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "med_status": "active",
+     "dose": "PRN",
+     "quote": "Acetaminophen and ibuprofen PRN."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Follow up",
+     "value": "Follow up in 1 week",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Follow up in 1 week."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Invasive ductal carcinoma (no special type), left breast",
+     "value": "Nottingham histologic grade 3 of 3 (tubules 3, nuclear pleomorphism 3, mitoses 2; total score 8 of 9). Tumor size: 1.7 cm",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "INVASIVE DUCTAL CARCINOMA (no special type) Nottingham histologic grade 3 of 3"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Margins",
+     "value": "Negative for invasive carcinoma. Closest margin posterior, 3 mm. All other margins 6 mm or more.",
+     "date": "2026-03-27",
+     "negative": true,
+     "quote": "Margins: Negative for invasive carcinoma. Closest margin posterior, 3 mm."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "DCIS",
+     "value": "present, intermediate nuclear grade, cribriform, about 10% of tumor. DCIS margins negative, closest 5 mm (anterior).",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "DCIS: present, intermediate nuclear grade, cribriform, about 10% of tumor."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Lymphovascular invasion",
+     "value": null,
+     "date": "2026-03-27",
+     "negative": true,
+     "quote": "Lymphovascular invasion: Not identified"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Sentinel lymph node #1, left axilla",
+     "value": "One lymph node, negative for carcinoma (0/1)",
+     "date": "2026-03-27",
+     "negative": true,
+     "quote": "Sentinel lymph node #1, left axilla, excision: One lymph node, negative for carcinoma (0/1)."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Sentinel lymph node #2, left axilla",
+     "value": "One lymph node, negative for carcinoma (0/1)",
+     "date": "2026-03-27",
+     "negative": true,
+     "quote": "Sentinel lymph node #2, left axilla, excision: One lymph node, negative for carcinoma (0/1)."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Lymph node summary",
+     "value": "0 of 2 sentinel lymph nodes positive. No isolated tumor cells on cytokeratin stain.",
+     "date": "2026-03-27",
+     "negative": true,
+     "quote": "0 of 2 sentinel lymph nodes positive. No isolated tumor cells on cytokeratin stain."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Pathologic stage (AJCC 8th)",
+     "value": "pT1c pN0(sn)",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "PATHOLOGIC STAGE (AJCC 8th): pT1c pN0(sn)."
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Biomarkers (from core biopsy LP26-01874)",
+     "value": "ER positive, PR positive, HER2 negative by IHC 1+, Ki-67 15%",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "ER positive, PR positive, HER2 negative by IHC 1+, Ki-67 15%"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Recurrence score testing",
+     "value": "Block A3 sent for recurrence score testing at request of Dr. Achebe",
+     "date": "2026-03-27",
+     "negative": false,
+     "quote": "Block A3 is representative and has been sent for recurrence score testing"
+    }
+   ]
+  },
+  "241e50a67ced95ac": {
+   "pages": [
+    {
+     "page": 12,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Post-operative Visit",
+     "date_of_service": "2026-04-02",
+     "author": "Rebecca Thornton, MD, FACS",
+     "facility": "Lakeshore Breast Surgery"
+    },
+    {
+     "page": 13,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "21-Gene Breast Recurrence Score Report",
+     "date_of_service": "2026-04-09",
+     "author": "Irene Castillo, MD, PhD",
+     "facility": "Meridian Genomic Laboratory"
+    },
+    {
+     "page": 14,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Medical Oncology Consultation",
+     "date_of_service": "2026-04-14",
+     "author": "Samuel Achebe, MD",
+     "facility": "Lakeshore Cancer Care"
+    }
+   ],
+   "facts": [
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Post-operative visit",
+     "value": "9 days s/p left breast lumpectomy and left axillary sentinel lymph node biopsy",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "9 days s/p left breast lumpectomy and left axillary sentinel lymph node biopsy"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Soreness",
+     "value": "Mild",
+     "date": "2026-04-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild soreness, using ibuprofen once a day"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No fever"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Shoulder motion",
+     "value": "Full shoulder motion",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": "shoulder",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "other",
+     "quote": "Full shoulder motion"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Left breast and axillary incisions",
+     "value": "healing well, no erythema",
+     "date": "2026-04-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Left breast and axillary incisions healing well, no erythema"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Seroma at lumpectomy site",
+     "value": "small soft seroma, not tender, no aspiration needed",
+     "date": "2026-04-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "small soft seroma at lumpectomy site, not tender, no aspiration needed"
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Lymphedema of the left arm",
+     "value": null,
+     "date": "2026-04-02",
+     "side": "left",
+     "body_site": "arm",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No lymphedema of the left arm"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Invasive ductal carcinoma",
+     "value": "1.7 cm, grade 3 on final pathology, pT1c pN0(sn)",
+     "date": "2026-04-02",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Invasive ductal carcinoma, 1.7 cm, grade 3 on final pathology"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Margins",
+     "value": "negative (closest 3 mm posterior)",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "margins negative (closest 3 mm posterior)"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Sentinel lymph node biopsy",
+     "value": "0 of 2 sentinel nodes positive",
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "axillary",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "0 of 2 sentinel nodes positive"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "ER/PR",
+     "value": "ER/PR positive",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ER/PR positive"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "HER2",
+     "value": "negative",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "HER2 negative"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "once a day",
+     "topic": null,
+     "quote": "using ibuprofen once a day"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Referral to medical oncology",
+     "value": "Dr. Achebe",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Referral to medical oncology (Dr. Achebe)"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Referral to radiation oncology",
+     "value": "Dr. Kim",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Referral to medical oncology (Dr. Achebe) and radiation oncology (Dr. Kim)"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Recurrence score testing",
+     "value": "sent on block A3",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Recurrence score testing sent on block A3"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Arm and shoulder exercises",
+     "value": null,
+     "date": "2026-04-02",
+     "side": "left",
+     "body_site": "arm",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "other",
+     "quote": "Arm and shoulder exercises; lymphedema precautions for the left arm reviewed"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Follow up",
+     "value": "in 6 months with diagnostic mammogram 6 months after radiation",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Follow up in 6 months with diagnostic mammogram 6 months after radiation"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Negative margins, no re-excision needed",
+     "value": "no re-excision needed",
+     "date": "2026-04-02",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Negative margins, no re-excision needed"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Left breast lumpectomy",
+     "value": null,
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "s/p left breast lumpectomy and left axillary sentinel lymph node biopsy"
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Left axillary sentinel lymph node biopsy",
+     "value": null,
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "axillary",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "left breast lumpectomy and left axillary sentinel lymph node biopsy"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "RECURRENCE SCORE",
+     "value": "18",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "RECURRENCE SCORE: 18"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "ER score",
+     "value": "10.8 (Positive, cutoff 6.5 units)",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ER score: 10.8 (Positive, cutoff 6.5 units)"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "PR score",
+     "value": "7.4 (Positive, cutoff 5.5 units)",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "PR score: 7.4 (Positive, cutoff 5.5 units)"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "HER2 score",
+     "value": "9.1 (Negative, below 10.7 units)",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "HER2 score: 9.1 (Negative, below 10.7 units)"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "Estimated 9-year distant recurrence risk with endocrine therapy alone",
+     "value": "about 4% (95% CI 3%-5%)",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Estimated 9-year distant recurrence risk with endocrine therapy alone: about 4%"
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "Estimated absolute chemotherapy benefit",
+     "value": "under 1%",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Estimated absolute chemotherapy benefit: under 1%"
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Medical oncology consultation",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "58 y/o postmenopausal woman with left breast invasive ductal carcinoma"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Invasive ductal carcinoma",
+     "value": "pT1c pN0(sn) M0, ER+/PR+/HER2-, Recurrence Score 18, AJCC 8th prognostic stage IA",
+     "date": "2026-04-14",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Left breast IDC, pT1c pN0(sn) M0, ER+/PR+/HER2-, Recurrence Score 18"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "LVI",
+     "value": "not identified",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "LVI not identified"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "Core biopsy histologic grade",
+     "value": "grade 2",
+     "date": "2026-02-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Core biopsy 02/19/2026 had been reported as grade 2"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "ER",
+     "value": "95%",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ER 95%, PR 60%, HER2 negative (IHC 1+), Ki-67 15%"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "PR",
+     "value": "60%",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "ER 95%, PR 60%, HER2 negative (IHC 1+), Ki-67 15%"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "HER2",
+     "value": "negative (IHC 1+)",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "HER2 negative (IHC 1+)"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "Ki-67",
+     "value": "15%",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Ki-67 15%"
+    },
+    {
+     "page": 14,
+     "type": "lab",
+     "name": "Recurrence Score",
+     "value": "18",
+     "date": "2026-04-09",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Recurrence Score 18 (04/09/2026)"
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "ECOG",
+     "value": "0",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "other",
+     "quote": "ECOG 0"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": null,
+     "topic": null,
+     "quote": "Lisinopril, atorvastatin"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": null,
+     "topic": null,
+     "quote": "Lisinopril, atorvastatin"
+    },
+    {
+     "page": 14,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Sulfa (rash)"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "BP",
+     "value": "132/80",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BP 132/80, Wt 71.2 kg"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Wt",
+     "value": "71.2 kg",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BP 132/80, Wt 71.2 kg"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Left breast incisions",
+     "value": "healed",
+     "date": "2026-04-14",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Left breast incisions healed"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lymphadenopathy",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No lymphadenopathy"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Lungs clear"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Hepatomegaly",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No hepatomegaly"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "No adjuvant chemotherapy",
+     "value": "given RS 18 in a postmenopausal node-negative patient",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No adjuvant chemotherapy recommended, given RS 18"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Adjuvant whole breast radiation",
+     "value": "per Dr. Kim",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Adjuvant whole breast radiation per Dr. Kim"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "letrozole",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": "2.5 mg PO daily for 5 years",
+     "topic": null,
+     "quote": "letrozole 2.5 mg PO daily for 5 years, consider extended therapy later"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Baseline DEXA before letrozole",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Baseline DEXA before letrozole"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "calcium + vitamin D3",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": "calcium 600 mg + vitamin D3 800 IU daily",
+     "topic": null,
+     "quote": "Start calcium 600 mg + vitamin D3 800 IU daily"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Genetics results pending",
+     "value": null,
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Genetics results pending"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Follow up",
+     "value": "after radiation",
+     "date": "2026-04-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Follow up after radiation"
+    }
+   ]
+  },
+  "6611c0717bfaa7b6": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Radiation Oncology Consultation",
+     "date_of_service": "2026-04-21",
+     "author": "Laura Kim, MD",
+     "facility": "LAKESHORE RADIATION ONCOLOGY"
+    },
+    {
+     "page": 16,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Patient Portal Secure Message Thread",
+     "date_of_service": "2026-04-23",
+     "author": "Joan Peters, RN, Oncology Nurse Navigator",
+     "facility": "LAKESHORE CANCER CARE - PATIENT PORTAL"
+    },
+    {
+     "page": 17,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Genetic Counseling Results Visit",
+     "date_of_service": "2026-04-24",
+     "author": "Megan Fairley, MS, CGC (supervising physician Samuel Achebe, MD)",
+     "facility": "LAKESHORE CANCER CARE - CANCER GENETICS"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "invasive ductal carcinoma",
+     "value": "pT1c pN0(sn), ER+/PR+/HER2-, Grade 3, Recurrence Score 18",
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "left breast invasive ductal carcinoma, pT1c pN0(sn), ER+/PR+/HER2-"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "lumpectomy",
+     "value": "negative margins (closest 3 mm)",
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "s/p lumpectomy with negative margins (closest 3 mm)"
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "sentinel node biopsy",
+     "value": "0/2",
+     "date": "2026-03-24",
+     "side": "left",
+     "body_site": "axillary",
+     "negative": false,
+     "quote": "sentinel node biopsy (0/2) on 03/24/2026"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "no chemotherapy planned",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "Recurrence Score 18; no chemotherapy planned"
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "letrozole",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Endocrine therapy with letrozole planned after radiation"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "left breast and axillary incisions",
+     "value": "well-healed, good cosmesis",
+     "date": "2026-04-21",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Well-healed left breast and axillary incisions, good cosmesis"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "residual seroma",
+     "value": "mild",
+     "date": "2026-04-21",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "mild residual seroma"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "left shoulder range of motion",
+     "value": "full",
+     "date": "2026-04-21",
+     "side": "left",
+     "body_site": "shoulder",
+     "negative": false,
+     "quote": "Full range of motion of the left shoulder"
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "lymphedema",
+     "value": null,
+     "date": "2026-04-21",
+     "side": "left",
+     "body_site": "breast",
+     "negative": true,
+     "quote": "No lymphedema"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Early-stage left breast cancer",
+     "value": "after breast-conserving surgery",
+     "date": "2026-04-21",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Early-stage left breast cancer after breast-conserving surgery"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Hypofractionated whole breast radiation",
+     "value": "40.05 Gy in 15 fractions",
+     "date": null,
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Hypofractionated whole breast radiation to the left breast: 40.05 Gy in 15 fractions"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "tumor bed boost",
+     "value": "10 Gy in 4 fractions given grade 3 histology",
+     "date": null,
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "tumor bed boost of 10 Gy in 4 fractions given grade 3 histology"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "regional nodal irradiation",
+     "value": "pN0",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "quote": "No regional nodal irradiation (pN0)"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Deep inspiration breath hold technique",
+     "value": "for heart sparing (left-sided treatment)",
+     "date": null,
+     "side": "left",
+     "body_site": null,
+     "negative": false,
+     "quote": "Deep inspiration breath hold technique for heart sparing (left-sided treatment)"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "CT simulation",
+     "value": "05/05/2026",
+     "date": "2026-05-05",
+     "negative": false,
+     "quote": "CT simulation 05/05/2026"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "radiation start",
+     "value": "Anticipated start 05/18/2026",
+     "date": "2026-05-18",
+     "negative": false,
+     "quote": "Anticipated start 05/18/2026"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "radiation side effects discussed",
+     "value": "fatigue, skin reaction, breast swelling, rare rib or lung effects. Consent signed",
+     "date": "2026-04-21",
+     "negative": false,
+     "quote": "fatigue, skin reaction, breast swelling, rare rib or lung effects. Consent signed"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "letrozole",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Letrozole is planned to start after you finish radiation"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "calcium",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Yes, you can keep taking calcium and vitamin D during radiation"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "vitamin D",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Yes, you can keep taking calcium and vitamin D during radiation"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "records release to Northshore Cancer Institute",
+     "value": "once patient signs release form in the portal",
+     "date": "2026-04-23",
+     "negative": false,
+     "quote": "I will send your records to Northshore Cancer Institute once you sign the release form in the portal"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Radiation simulation",
+     "value": "scheduled for 05/05/2026",
+     "date": "2026-05-05",
+     "negative": false,
+     "quote": "Radiation simulation is still scheduled for 05/05/2026"
+    },
+    {
+     "page": 17,
+     "type": "diagnosis",
+     "name": "Left breast cancer",
+     "value": "diagnosed at 58",
+     "date": "2026-04-24",
+     "side": "left",
+     "body_site": "breast",
+     "negative": false,
+     "quote": "Left breast cancer diagnosed at 58"
+    },
+    {
+     "page": 17,
+     "type": "other",
+     "name": "Family history: maternal aunt with breast cancer",
+     "value": "at 62",
+     "date": null,
+     "negative": false,
+     "quote": "maternal aunt with breast cancer at 62"
+    },
+    {
+     "page": 17,
+     "type": "other",
+     "name": "Family history: father with colon cancer",
+     "value": "at 74",
+     "date": null,
+     "negative": false,
+     "quote": "father with colon cancer at 74"
+    },
+    {
+     "page": 17,
+     "type": "lab",
+     "name": "Germline multigene hereditary cancer panel (47 genes)",
+     "value": "NEGATIVE. No pathogenic or likely pathogenic variants identified. Blood sample collected 04/02/2026",
+     "date": "2026-04-02",
+     "negative": true,
+     "quote": "No pathogenic or likely pathogenic variants identified"
+    },
+    {
+     "page": 17,
+     "type": "lab",
+     "name": "Variant of uncertain significance (VUS): CHEK2 c.1036C>T (p.Arg346Cys)",
+     "value": "VUS results should not be used for medical management",
+     "date": "2026-04-24",
+     "negative": false,
+     "quote": "VUS results should not be used for medical management"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "change to surgical or oncologic plan based on genetics",
+     "value": null,
+     "date": null,
+     "negative": true,
+     "quote": "No change to surgical or oncologic plan based on genetics"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Breast surveillance",
+     "value": "per oncology",
+     "date": null,
+     "negative": false,
+     "quote": "Breast surveillance per oncology"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "screening colonoscopy",
+     "value": "every 5 years recommended by her PCP; last colonoscopy 2024, normal",
+     "date": null,
+     "negative": false,
+     "quote": "screening colonoscopy every 5 years recommended by her PCP; last colonoscopy 2024, normal"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Laboratory will reclassify the VUS if new evidence emerges",
+     "value": "patient will be recontacted",
+     "date": null,
+     "negative": false,
+     "quote": "Laboratory will reclassify the VUS if new evidence emerges; patient will be recontacted"
+    }
+   ]
+  },
+  "a30a4cdc9bcaebc5": {
+   "pages": [
+    {
+     "page": 18,
+     "patient_name": "Patricia Vance",
+     "dob": "1967-06-11",
+     "document_type": "Bone Densitometry (DXA) Report",
+     "date_of_service": "2026-04-28",
+     "author": "Miriam Cole, MD",
+     "facility": "LAKESHORE WOMEN'S IMAGING CENTER"
+    }
+   ],
+   "facts": [
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "DXA lumbar spine L1-L4",
+     "value": "BMD 0.962 g/cm2, T-score -1.4, Z-score -0.3",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "lumbar spine",
+     "negative": false,
+     "flag": null,
+     "quote": "Lumbar spine L1-L4     0.962         -1.4      -0.3"
+    },
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "DXA left femoral neck",
+     "value": "BMD 0.701 g/cm2, T-score -1.8, Z-score -0.6",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "femoral neck",
+     "negative": false,
+     "flag": null,
+     "quote": "Left femoral neck      0.701         -1.8      -0.6"
+    },
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "DXA left total hip",
+     "value": "BMD 0.851 g/cm2, T-score -1.2, Z-score -0.4",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "quote": "Left total hip         0.851         -1.2      -0.4"
+    },
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "DXA right femoral neck",
+     "value": "BMD 0.712 g/cm2, T-score -1.7, Z-score -0.5",
+     "date": "2026-04-28",
+     "side": "right",
+     "body_site": "femoral neck",
+     "negative": false,
+     "flag": null,
+     "quote": "Right femoral neck     0.712         -1.7      -0.5"
+    },
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "DXA right total hip",
+     "value": "BMD 0.866 g/cm2, T-score -1.1, Z-score -0.3",
+     "date": "2026-04-28",
+     "side": "right",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "quote": "Right total hip        0.866         -1.1      -0.3"
+    },
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "FRAX 10-year probability of major osteoporotic fracture",
+     "value": "9.8%",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "10-year probability of major osteoporotic fracture 9.8%"
+    },
+    {
+     "page": 18,
+     "type": "imaging",
+     "name": "FRAX 10-year probability of hip fracture",
+     "value": "1.4%",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "hip fracture 1.4%"
+    },
+    {
+     "page": 18,
+     "type": "diagnosis",
+     "name": "Osteopenia (low bone mass)",
+     "value": "Lowest T-score -1.8 at the left femoral neck",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "femoral neck",
+     "negative": false,
+     "flag": null,
+     "quote": "Osteopenia (low bone mass). Lowest T-score -1.8 at the left femoral neck"
+    },
+    {
+     "page": 18,
+     "type": "diagnosis",
+     "name": "Breast cancer",
+     "value": "Baseline bone density before aromatase inhibitor therapy (letrozole)",
+     "date": null,
+     "side": null,
+     "body_site": "breast",
+     "negative": false,
+     "flag": null,
+     "quote": "Baseline bone density before aromatase inhibitor therapy (letrozole) for breast cancer"
+    },
+    {
+     "page": 18,
+     "type": "medication",
+     "name": "letrozole",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": null,
+     "quote": "aromatase inhibitor therapy (letrozole) for breast cancer"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Calcium and vitamin D",
+     "value": "Recommend calcium and vitamin D",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Recommend calcium and vitamin D"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Weight-bearing exercise",
+     "value": "Recommend weight-bearing exercise",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "weight-bearing exercise, and repeat DXA in 1-2 years"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Repeat DXA in 1-2 years",
+     "value": "On aromatase inhibitor therapy",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "repeat DXA in 1-2 years on aromatase inhibitor therapy"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "care": {
+   "sections": [
+    {
+     "key": "overview",
+     "sentences": [
+      {
+       "text": "A 58-year-old postmenopausal woman with screen-detected left breast invasive ductal carcinoma, ER+/PR+/HER2-, clinical stage cT1c cN0 M0, and a history of hypertension and hyperlipidemia.",
+       "facts": [
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F201"
+       ]
+      },
+      {
+       "text": "Care proceeded from diagnostic mammography through ultrasound-guided biopsy, breast-conserving surgery with sentinel lymph node biopsy, and multidisciplinary oncology consultation.",
+       "facts": [
+        "F1",
+        "F12",
+        "F76",
+        "F137"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "hospital",
+     "sentences": [
+      {
+       "text": "On February 9, 2026, bilateral screening tomosynthesis with same-day left diagnostic mammogram and targeted left ultrasound showed an irregular spiculated mass at 2 o'clock, 7 cm from the nipple, upper outer quadrant, measuring 1.2 cm on tomosynthesis and 1.3 x 1.1 x 1.0 cm on ultrasound with internal vascularity, BI-RADS 4C; the right breast was negative and left axillary lymph nodes were normal.",
+       "facts": [
+        "F1",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+       ]
+      },
+      {
+       "text": "On February 17, 2026, ultrasound-guided core needle biopsy of the left breast mass with clip placement under 1% lidocaine local anesthesia yielded 4 cores sent to Lakeshore Pathology Associates; post-procedure mammogram confirmed the ribbon clip in good position, with no complications and minimal EBL.",
+       "facts": [
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+       ]
+      },
+      {
+       "text": "Biopsy on February 17, 2026 showed invasive ductal carcinoma (no special type) with DCIS, intermediate nuclear grade, cribriform type, minor component; ER positive 95% strong, PR positive 60% moderate, HER2 negative (score 1+), Ki-67 15%.",
+       "facts": [
+        "F19",
+        "F22",
+        "F24",
+        "F25",
+        "F26",
+        "F27"
+       ]
+      },
+      {
+       "text": "The core biopsy histologic grade differs across records: Grade 2 of 3, total score 6 of 9 on pages 5 and 14, versus Grade 3, Recurrence Score 18 on pages 11, 12, and 15.",
+       "facts": [
+        "F20",
+        "F29",
+        "F97",
+        "F100",
+        "F117"
+       ]
+      },
+      {
+       "text": "Bilateral breast MRI with contrast on March 2, 2026 showed an irregular enhancing mass with spiculated margins at 2 o'clock, middle depth, measuring 1.6 x 1.3 x 1.2 cm with washout kinetics, biopsy clip artifact, no additional suspicious enhancement, no skin or nipple involvement, no pectoralis involvement, no enlarged axillary nodes, and no suspicious liver or bone lesions; BI-RADS 6 left, BI-RADS 1 right.",
+       "facts": [
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36",
+        "F37",
+        "F38"
+       ]
+      },
+      {
+       "text": "Surgical oncology consultation on March 5, 2026 documented a firm 1.5 cm left breast mass at 2 o'clock, mobile, no skin change; prior surgeries include C-section x 2; medications lisinopril 10 mg daily and atorvastatin 20 mg daily; allergy to sulfa (rash).",
+       "facts": [
+        "F39",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47"
+       ]
+      },
+      {
+       "text": "Pre-operative labs on March 16, 2026 were within normal limits except glucose 108 mg/dL (high, non-fasting specimen).",
+       "facts": [
+        "F53",
+        "F54",
+        "F55",
+        "F56",
+        "F57",
+        "F58",
+        "F59",
+        "F60",
+        "F61",
+        "F62",
+        "F63",
+        "F64",
+        "F65",
+        "F66",
+        "F67",
+        "F68",
+        "F69",
+        "F70",
+        "F71",
+        "F72",
+        "F73",
+        "F74"
+       ]
+      },
+      {
+       "text": "On March 24, 2026, the patient underwent left breast partial mastectomy with radar reflector localization and left axillary sentinel lymph node biopsy under general anesthesia with LMA, using technetium-99m sulfur colloid and isosulfan blue dye; two sentinel nodes were identified, specimen radiograph confirmed reflector and clip within the main specimen, EBL was 15 mL, no complications, no drains, and the patient was discharged home same day.",
+       "facts": [
+        "F76",
+        "F77",
+        "F78",
+        "F79",
+        "F80",
+        "F81",
+        "F82",
+        "F83",
+        "F84",
+        "F86",
+        "F87",
+        "F88",
+        "F89",
+        "F90",
+        "F91"
+       ]
+      },
+      {
+       "text": "The left breast lumpectomy and left axillary sentinel lymph node biopsy on March 24, 2026 showed negative margins (closest 3 mm) and 0 of 2 sentinel nodes positive.",
+       "facts": [
+        "F95",
+        "F96",
+        "F98",
+        "F99"
+       ]
+      },
+      {
+       "text": "Final pathology on March 27, 2026 showed invasive ductal carcinoma (no special type), Nottingham grade 3 of 3, total score 8 of 9, tumor size 1.7 cm, DCIS intermediate nuclear grade cribriform about 10% of tumor, negative margins (closest posterior 3 mm), DCIS margins negative (closest 5 mm anterior), no lymphovascular invasion, 0 of 2 sentinel lymph nodes positive with no isolated tumor cells on cytokeratin stain, pathologic stage pT1c pN0(sn). See conflict C2.",
+       "facts": [
+        "F100",
+        "F101",
+        "F102",
+        "F103",
+        "F104",
+        "F105",
+        "F106",
+        "F107"
+       ]
+      },
+      {
+       "text": "At the post-operative visit on April 2, 2026, the patient reported mild soreness using ibuprofen once a day, had full shoulder motion, a small soft non-tender seroma at the lumpectomy site not requiring aspiration, and well-healed incisions; margins were negative with no re-excision needed. See conflict C2.",
+       "facts": [
+        "F110",
+        "F111",
+        "F113",
+        "F115",
+        "F117",
+        "F118",
+        "F119",
+        "F120",
+        "F121",
+        "F122",
+        "F128"
+       ]
+      },
+      {
+       "text": "Medical oncology consultation on April 14, 2026 confirmed left IDC pT1c pN0(sn) M0, ER+/PR+/HER2-, Recurrence Score 18, AJCC 8th prognostic stage IA, ECOG 0, no lymphovascular invasion; no adjuvant chemotherapy was recommended, adjuvant whole breast radiation per Dr. Kim was planned, and letrozole 2.5 mg PO daily for 5 years was planned with consideration of extended therapy later.",
+       "facts": [
+        "F137",
+        "F138",
+        "F139",
+        "F144",
+        "F154",
+        "F155",
+        "F156"
+       ]
+      },
+      {
+       "text": "Calcium carbonate 600 mg plus vitamin D3 800 IU daily was started on April 14, 2026, and a baseline DEXA before letrozole was ordered.",
+       "facts": [
+        "F136",
+        "F157",
+        "F158"
+       ]
+      },
+      {
+       "text": "Radiation oncology planning on April 21, 2026 outlined hypofractionated whole breast radiation to the left breast, 40.05 Gy in 15 fractions, with a tumor bed boost of 10 Gy in 4 fractions given grade 3 histology, no regional nodal irradiation (pN0), and deep inspiration breath hold technique for heart sparing; consent was signed.",
+       "facts": [
+        "F167",
+        "F168",
+        "F169",
+        "F170",
+        "F171",
+        "F172"
+       ]
+      },
+      {
+       "text": "Genetic testing results on April 24, 2026 showed a negative 47-gene germline panel with a CHEK2 c.1036C>T variant of uncertain significance not to be used for medical management, and no change to the surgical or oncologic plan based on genetics.",
+       "facts": [
+        "F129",
+        "F177",
+        "F178",
+        "F179",
+        "F180",
+        "F181",
+        "F182"
+       ]
+      },
+      {
+       "text": "Baseline DXA on April 28, 2026 showed osteopenia with the lowest T-score of -1.8 at the left femoral neck, FRAX 10-year major osteoporotic fracture probability 9.8% and hip fracture probability 1.4%, with recommendations for calcium, vitamin D, weight-bearing exercise, and repeat DXA in 1-2 years on aromatase inhibitor therapy.",
+       "facts": [
+        "F185",
+        "F186",
+        "F187",
+        "F188",
+        "F189",
+        "F190",
+        "F191",
+        "F192",
+        "F193",
+        "F195",
+        "F196",
+        "F197"
+       ]
+      },
+      {
+       "text": "Records as of April 30, 2026 list essential hypertension, hyperlipidemia, postmenopausal status since age 52, prior cesarean section x 2, medications lisinopril 10 mg PO daily and atorvastatin 20 mg PO daily, and sulfa (sulfamethoxazole) allergy with rash.",
+       "facts": [
+        "F199",
+        "F200",
+        "F201",
+        "F202",
+        "F203",
+        "F204",
+        "F205"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "followup",
+     "sentences": [
+      {
+       "text": "CT simulation for radiation is scheduled for May 5, 2026, with anticipated radiation start on May 18, 2026.",
+       "facts": [
+        "F206",
+        "F207",
+        "F208"
+       ]
+      },
+      {
+       "text": "Letrozole is planned to start after completion of radiation, and the patient may continue calcium and vitamin D during radiation.",
+       "facts": [
+        "F162",
+        "F173",
+        "F174",
+        "F175"
+       ]
+      },
+      {
+       "text": "Surgical follow-up is planned in 6 months with a diagnostic mammogram 6 months after radiation, and medical oncology follow-up after radiation.",
+       "facts": [
+        "F127",
+        "F160"
+       ]
+      },
+      {
+       "text": "Records release to Northshore Cancer Institute is pending the patient signing a release form in the portal, and the laboratory will reclassify the CHEK2 VUS and recontact the patient if new evidence emerges.",
+       "facts": [
+        "F176",
+        "F184"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

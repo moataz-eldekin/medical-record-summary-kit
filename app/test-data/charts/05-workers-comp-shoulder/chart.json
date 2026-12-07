@@ -1,0 +1,8 @@
+{
+  "title": "Workers' comp shoulder injury",
+  "description": "Electrician's right shoulder rotator cuff tear from a ladder fall at work, through surgery, PT and return to full duty; tests a single page that says left shoulder, a negative X-ray that must stay negative, an undated PT note and a scanned operative report.",
+  "purpose": "review",
+  "patient": { "name": "Marcus Delgado", "dob": "1980-02-14", "sex": "male" },
+  "scanned": [8],
+  "accident_date": "2026-05-06"
+}

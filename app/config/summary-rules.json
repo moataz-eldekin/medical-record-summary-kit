@@ -1,0 +1,162 @@
+{
+  "_about": "Plain-code rules for the record summary. Edit them here; no model reads this file except the section rules, which go into the M1 prompt.",
+  "gapDays": 90,
+  "_gapDays": "Two dated encounters more than this many days apart are flagged as a gap in care.",
+  "doseWindowDays": 120,
+  "_doseWindowDays": "A medicine listed with a different dose within this many days, with no documented change, is flagged as a conflict.",
+  "stableFindings": [
+    {
+      "name": "tumor grade",
+      "match": "\\b(tumou?r |histologic |nottingham |overall )?grade\\b",
+      "inValue": true
+    },
+    {
+      "name": "ER status",
+      "match": "\\b(ER|estrogen receptor)\\b"
+    },
+    {
+      "name": "PR status",
+      "match": "\\b(PR|progesterone receptor)\\b"
+    },
+    {
+      "name": "HER2 status",
+      "match": "\\bHER-?2\\b"
+    },
+    {
+      "name": "histologic type",
+      "match": "\\b(histologic type|histology)\\b"
+    },
+    {
+      "name": "blood type",
+      "match": "\\b(blood type|ABO)\\b"
+    }
+  ],
+  "keyResults": "\\b(recurrence score|oncotype|mammaprint|ki-?67|estrogen receptor|progesterone receptor|ER|PR|HER-?2|germline|genetic|BRCA|ejection fraction|LVEF|EF|BNP|NT-?proBNP|troponin|A1c|hemoglobin a1c|eGFR|MoCA|MMSE|spirometry|FEV1|INR|PSA)\\b",
+  "_stableFindings": "Findings that should not change between documents. Two different values are flagged as a conflict (the reviewer decides which is right; the app never picks one).",
+  "purposes": {
+    "care": {
+      "label": "Taking over care",
+      "reader": "a clinician taking over this patient's care",
+      "required": [
+        "diagnosis",
+        "allergy",
+        "procedure",
+        "imaging",
+        "medication",
+        "abnormal_lab",
+        "hospital_encounter"
+      ],
+      "sections": [
+        {
+          "key": "overview",
+          "title": "Overview",
+          "rule": "Who the patient is and the main reasons for care.",
+          "maxSentences": 3
+        },
+        {
+          "key": "problems",
+          "title": "Problems and diagnoses",
+          "list": "diagnoses"
+        },
+        {
+          "key": "medications",
+          "title": "Medications",
+          "list": "medications"
+        },
+        {
+          "key": "allergies",
+          "title": "Allergies",
+          "list": "allergies"
+        },
+        {
+          "key": "results",
+          "title": "Imaging and abnormal results",
+          "list": "results"
+        },
+        {
+          "key": "hospital",
+          "title": "Visits, hospital stays and procedures",
+          "rule": "Visits, emergency visits, admissions and procedures in date order: the date, the setting and the main finding, decision or change.",
+          "maxSentences": 8
+        },
+        {
+          "key": "followup",
+          "title": "Open items",
+          "rule": "Pending tests, referrals and follow-up the latest records ask for, with dates.",
+          "maxSentences": 4
+        },
+        {
+          "key": "check",
+          "title": "Points to check in the records",
+          "list": "flags"
+        }
+      ]
+    },
+    "review": {
+      "label": "Claim or legal review",
+      "reader": "a claims, legal or insurance reviewer who must check every statement against the records",
+      "required": [
+        "diagnosis",
+        "procedure",
+        "imaging",
+        "function",
+        "encounter",
+        "medication_change",
+        "abnormal_lab"
+      ],
+      "sections": [
+        {
+          "key": "overview",
+          "title": "Overview",
+          "rule": "Who the patient is, what the records cover (first and last date) and the event, if there is one.",
+          "maxSentences": 3
+        },
+        {
+          "key": "prior",
+          "title": "Before the event",
+          "rule": "Only facts dated before the event date: earlier visits, complaints, imaging or diagnoses. Empty if there is no event date or no such facts.",
+          "maxSentences": 4
+        },
+        {
+          "key": "course",
+          "title": "Course of care",
+          "rule": "One sentence per visit, test or procedure in date order: its date, the setting and the main new finding or decision. Leave out routine normal findings and exam details.",
+          "maxSentences": 14
+        },
+        {
+          "key": "diagnoses",
+          "title": "Diagnoses",
+          "list": "diagnoses"
+        },
+        {
+          "key": "results",
+          "title": "Imaging and abnormal results",
+          "list": "results"
+        },
+        {
+          "key": "treatment",
+          "title": "Procedures and medicine changes",
+          "list": "treatment"
+        },
+        {
+          "key": "function",
+          "title": "Work status and restrictions",
+          "list": "work"
+        },
+        {
+          "key": "current",
+          "title": "Status at the last record",
+          "rule": "The last record: its date, the symptoms and findings it records and the plan.",
+          "maxSentences": 3
+        },
+        {
+          "key": "check",
+          "title": "Points to check in the records",
+          "list": "flags"
+        }
+      ]
+    }
+  },
+  "_maxSentences": "The most sentences M1 may write in a section. Keeps the summary to a readable length.",
+  "_sections": "Sections with a rule are written by M1 (at most maxSentences). Sections with a list are built from the facts by plain code: diagnoses, medications, allergies, results, treatment, work or flags (the conflicts, gaps and excluded pages the app found)."
+}

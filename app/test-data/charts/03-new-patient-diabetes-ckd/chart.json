@@ -1,0 +1,7 @@
+{
+  "title": "New patient: diabetes and CKD",
+  "description": "Records sent to a new primary care doctor for a 67-year-old with type 2 diabetes, CKD 3a, hypertension and hyperlipidemia; tests a copied-forward A1c, an NKDA vs sulfa allergy conflict, dose changes over time and a misfiled lab for another patient.",
+  "purpose": "care",
+  "patient": { "name": "Margaret Ellison", "dob": "1959-04-17", "sex": "female" },
+  "scanned": [14]
+}

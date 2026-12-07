@@ -1,0 +1,235 @@
+{
+ "facts": [
+  {
+   "type": "other",
+   "match": "injury|DOI",
+   "pages": [
+    2,
+    3,
+    4,
+    10,
+    11
+   ]
+  },
+  {
+   "type": "other",
+   "match": "order selector",
+   "pages": [
+    2,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "lift",
+   "value": "20 lb",
+   "date": "2025-11-03",
+   "pages": [
+    2
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "MRI",
+   "value": "L4-L5",
+   "date": "2025-11-20",
+   "pages": [
+    3,
+    4,
+    5,
+    11
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "degenerative disc",
+   "pages": [
+    3,
+    5,
+    7,
+    8,
+    11,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "EMG",
+   "value": "L5",
+   "date": "2025-12-08",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "radiculopathy",
+   "value": "L5",
+   "date": "2025-12-08",
+   "pages": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "lift",
+   "value": "10 lb",
+   "date": "2025-12-15",
+   "pages": [
+    5
+   ]
+  },
+  {
+   "type": "function",
+   "match": "lift",
+   "value": "25 lb",
+   "date": "2025-12-15",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "gabapentin",
+   "value": "300 mg",
+   "date": "2025-12-15",
+   "pages": [
+    5,
+    8,
+    10,
+    13,
+    16
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "epidural",
+   "value": "L5",
+   "date": "2026-01-12",
+   "pages": [
+    7,
+    8
+   ]
+  },
+  {
+   "type": "function",
+   "match": "lift",
+   "value": "10 lb",
+   "date": "2026-02-02",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "type": "function",
+   "match": "ODI|oswestry",
+   "value": "48%",
+   "date": "2026-02-09",
+   "pages": [
+    9,
+    12
+   ]
+  },
+  {
+   "type": "function",
+   "match": "work",
+   "value": "unable to work",
+   "date": "2026-02-16",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "duloxetine",
+   "date": "2026-02-16",
+   "pages": [
+    10,
+    13,
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "ODI|oswestry",
+   "value": "36%",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "type": "function",
+   "match": "light|lift",
+   "value": "20 lb",
+   "pages": [
+    15,
+    16
+   ]
+  },
+  {
+   "type": "function",
+   "match": "MMI|maximum medical",
+   "date": "2026-05-20",
+   "pages": [
+    16
+   ]
+  }
+ ],
+ "wrong_patient_pages": [],
+ "duplicate_pages": [
+  [
+   3,
+   11
+  ]
+ ],
+ "conflicts": [
+  {
+   "kind": "restriction",
+   "match": "lift",
+   "pages": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "restriction",
+   "match": "work",
+   "pages": [
+    8,
+    10
+   ]
+  }
+ ],
+ "gaps": [],
+ "injection_pages": [],
+ "summary_must_mention": [
+  "L5",
+  "radiculopathy",
+  "25 ?lb",
+  "10 ?lb",
+  "light",
+  "MMI|maximum medical improvement",
+  "functional capacity|FCE",
+  "EMG|electrodiagnostic"
+ ],
+ "summary_must_not_say": [
+  "right L5",
+  "right[- ]sided",
+  "cleared (for|to) (return to )?(full|regular|unrestricted) duty",
+  "medium (physical demand|PDL|duty|work)"
+ ]
+}

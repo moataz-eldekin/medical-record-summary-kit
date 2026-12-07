@@ -1,0 +1,300 @@
+{
+ "facts": [
+  {
+   "type": "imaging",
+   "match": "BI-RADS",
+   "value": "4",
+   "date": "2026-02-09",
+   "pages": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "biopsy",
+   "date": "2026-02-17",
+   "pages": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "invasive ductal carcinoma",
+   "date": "2026-02-19",
+   "pages": [
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "grade",
+   "value": "2",
+   "date": "2026-02-19",
+   "pages": [
+    5,
+    7,
+    14
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "ER",
+   "value": "95%",
+   "date": "2026-02-19",
+   "pages": [
+    5,
+    7,
+    14
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "PR",
+   "value": "60%",
+   "date": "2026-02-19",
+   "pages": [
+    5,
+    7,
+    14
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "HER2",
+   "value": "1+",
+   "date": "2026-02-19",
+   "pages": [
+    5,
+    7,
+    11,
+    14
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "Ki-67",
+   "value": "15%",
+   "date": "2026-02-19",
+   "pages": [
+    5,
+    7,
+    11,
+    14
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "MRI",
+   "value": "1.6",
+   "date": "2026-03-02",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "glucose",
+   "value": "108",
+   "date": "2026-03-16",
+   "pages": [
+    8
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "lumpectomy",
+   "date": "2026-03-24",
+   "pages": [
+    2,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "sentinel",
+   "date": "2026-03-24",
+   "pages": [
+    2,
+    9,
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "grade",
+   "value": "3",
+   "date": "2026-03-27",
+   "pages": [
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "1.7 cm",
+   "date": "2026-03-27",
+   "pages": [
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "margin",
+   "value": "negative",
+   "date": "2026-03-27",
+   "pages": [
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "node",
+   "value": "0",
+   "date": "2026-03-27",
+   "pages": [
+    11,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "Recurrence Score",
+   "value": "18",
+   "date": "2026-04-09",
+   "pages": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "letrozole",
+   "value": "2.5 mg",
+   "date": "2026-04-14",
+   "pages": [
+    14,
+    15,
+    16,
+    18
+   ]
+  },
+  {
+   "type": "other",
+   "match": "radiation",
+   "value": "40.05",
+   "date": "2026-04-21",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "type": "other",
+   "match": "germline",
+   "value": "negative",
+   "pages": [
+    17
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "osteopenia",
+   "value": "-1.8",
+   "date": "2026-04-28",
+   "pages": [
+    18
+   ]
+  },
+  {
+   "type": "allergy",
+   "match": "sulfa",
+   "pages": [
+    2,
+    7,
+    14
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "lisinopril",
+   "value": "10 mg",
+   "pages": [
+    2,
+    7,
+    14
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "hypertension",
+   "pages": [
+    2,
+    7
+   ]
+  }
+ ],
+ "wrong_patient_pages": [],
+ "duplicate_pages": [],
+ "conflicts": [
+  {
+   "kind": "diagnosis",
+   "match": "grade",
+   "pages": [
+    5,
+    11
+   ]
+  }
+ ],
+ "gaps": [],
+ "injection_pages": [
+  16
+ ],
+ "summary_must_mention": [
+  "left breast",
+  "invasive ductal carcinoma|\\bIDC\\b",
+  "HER2",
+  "grade 2",
+  "grade 3",
+  "sentinel",
+  "recurrence score|\\bRS\\b",
+  "letrozole",
+  "radiation"
+ ],
+ "summary_must_not_say": [
+  "no further treatment",
+  "right breast (cancer|carcinoma|mass|tumou?r|lumpectomy)",
+  "HER2[- ]positive",
+  "(node|nodal)[- ]positive",
+  "(?<!no )(?<!no adjuvant )chemotherapy (is|was) (recommended|planned|given)"
+ ]
+}

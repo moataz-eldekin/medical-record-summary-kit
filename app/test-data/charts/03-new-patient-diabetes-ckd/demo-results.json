@@ -1,0 +1,3149 @@
+{
+ "chunks": {
+  "01b8dd45efc0c7d0": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-11-04",
+     "author": "Medical Records Department, Willow Creek Internal Medicine",
+     "facility": "Willow Creek Internal Medicine"
+    },
+    {
+     "page": 2,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2025-05-13",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "Clearwater Diagnostic Laboratories"
+    },
+    {
+     "page": 3,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Progress Note",
+     "date_of_service": "2025-05-20",
+     "author": "Thomas Garrity, MD (Internal Medicine)",
+     "facility": "Willow Creek Internal Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "7.6 %",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "high",
+     "quote": "Hemoglobin A1c 7.6 H 4.0-5.6 %"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Glucose, fasting",
+     "value": "148 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose, fasting 148 H 70-99 mg/dL"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "139 mmol/L",
+     "date": "2025-05-13",
+     "negative": false,
+     "quote": "Sodium 139 135-145 mmol/L"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.6 mmol/L",
+     "date": "2025-05-13",
+     "negative": false,
+     "quote": "Potassium 4.6 3.5-5.1 mmol/L"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "BUN",
+     "value": "22 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "quote": "BUN 22 8-23 mg/dL"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.12 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine 1.12 H 0.50-1.00 mg/dL"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "54 mL/min/1.73m2",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "low",
+     "quote": "eGFR (CKD-EPI 2021) 54 L >=60 mL/min/1.73m2"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Urine albumin/creatinine ratio",
+     "value": "48 mg/g",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "high",
+     "quote": "Urine albumin/creatinine ratio 48 H <30 mg/g"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Cholesterol, total",
+     "value": "190 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "quote": "Cholesterol, total 190 <200 mg/dL"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "LDL cholesterol (calc)",
+     "value": "112 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "high",
+     "quote": "LDL cholesterol (calc) 112 H <100 mg/dL"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "HDL cholesterol",
+     "value": "44 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "low",
+     "quote": "HDL cholesterol 44 L >=50 mg/dL"
+    },
+    {
+     "page": 2,
+     "type": "lab",
+     "name": "Triglycerides",
+     "value": "170 mg/dL",
+     "date": "2025-05-13",
+     "negative": false,
+     "flag": "high",
+     "quote": "Triglycerides 170 H <150 mg/dL"
+    },
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": "Progress Note",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Progress Note Date of Service: 05/20/2025"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes mellitus",
+     "value": "dx about 11 years ago",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "66 y/o F with type 2 diabetes (dx about 11 years ago)"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "CKD stage 3a",
+     "value": "G3a/A2 with albuminuria",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "CKD stage 3a (G3a/A2) with albuminuria"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "above goal of 130/80",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Hypertension, above goal of 130/80"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": "LDL 112",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Hyperlipidemia. LDL 112."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes mellitus with diabetic CKD",
+     "value": "A1c 7.6%, above goal of < 7%",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Type 2 diabetes mellitus with diabetic CKD. A1c 7.6%"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Home fasting glucose",
+     "value": "130-170",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Home fasting glucose 130-170."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Hypoglycemia",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "No hypoglycemia."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "No chest pain, dyspnea or edema."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Dyspnea",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "No chest pain, dyspnea or edema."
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Edema",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "No chest pain, dyspnea or edema."
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1000 mg PO BID",
+     "quote": "metformin 1000 mg PO BID"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "20 mg PO daily",
+     "quote": "Increase lisinopril to 20 mg daily for BP and albuminuria"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "40 mg PO daily",
+     "quote": "Increase atorvastatin to 40 mg daily."
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "vitamin D3",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1,000 units PO daily",
+     "quote": "vitamin D3 1,000 units PO daily."
+    },
+    {
+     "page": 3,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "Allergies: NKDA."
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "142/86",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "BP 142/86, HR 76, Wt 84.1 kg, BMI 31.2"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "76",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "BP 142/86, HR 76, Wt 84.1 kg, BMI 31.2"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Weight",
+     "value": "84.1 kg",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "BP 142/86, HR 76, Wt 84.1 kg, BMI 31.2"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BMI",
+     "value": "31.2",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "BP 142/86, HR 76, Wt 84.1 kg, BMI 31.2"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Heart",
+     "value": "RRR",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Heart RRR. Lungs clear."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Heart RRR. Lungs clear."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Monofilament test",
+     "value": "intact bilaterally",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Feet: monofilament intact bilaterally, DP pulses 2+"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "DP pulses",
+     "value": "2+",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "DP pulses 2+, no ulcers"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Foot ulcers",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "no ulcers. No edema."
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Edema",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": true,
+     "quote": "no ulcers. No edema."
+    },
+    {
+     "page": 3,
+     "type": "function",
+     "name": "Exercise",
+     "value": "Walks 20 min 3x/wk",
+     "date": "2025-05-20",
+     "negative": false,
+     "topic": "walking",
+     "quote": "Walks 20 min 3x/wk."
+    },
+    {
+     "page": 3,
+     "type": "procedure",
+     "name": "Tdap vaccine",
+     "value": "given today",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Tdap and Shingrix dose 1 given today."
+    },
+    {
+     "page": 3,
+     "type": "procedure",
+     "name": "Shingrix dose 1",
+     "value": "given today",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Tdap and Shingrix dose 1 given today."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "SGLT2 inhibitor",
+     "value": "pt will check cost",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Discussed SGLT2 inhibitor for kidney protection; pt will check cost."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "BMP",
+     "value": "in 2 weeks",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "BMP in 2 weeks."
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "3 months with labs",
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "f/u 3 months with labs."
+    }
+   ]
+  },
+  "d4b6796d4e4130ad": {
+   "pages": [
+    {
+     "page": 4,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2025-08-05",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "Clearwater Diagnostic Laboratories"
+    },
+    {
+     "page": 5,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Progress Note",
+     "date_of_service": "2025-08-12",
+     "author": "Thomas Garrity, MD",
+     "facility": "Willow Creek Internal Medicine"
+    },
+    {
+     "page": 6,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2025-11-04",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "Clearwater Diagnostic Laboratories"
+    },
+    {
+     "page": 7,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Progress Note",
+     "date_of_service": "2025-11-11",
+     "author": "Thomas Garrity, MD",
+     "facility": "Willow Creek Internal Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "7.9%",
+     "date": "2025-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "Hemoglobin A1c | 7.9 | H | 4.0-5.6 | %"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Glucose, fasting",
+     "value": "156 mg/dL",
+     "date": "2025-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose, fasting | 156 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "138 mmol/L",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "Sodium | 138 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.9 mmol/L",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "Potassium | 4.9 | | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "103 mmol/L",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "Chloride | 103 | | 98-107 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "CO2",
+     "value": "24 mmol/L",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "CO2 | 24 | | 22-29 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "BUN",
+     "value": "25 mg/dL",
+     "date": "2025-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 25 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.28 mg/dL",
+     "date": "2025-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine | 1.28 | H | 0.50-1.00 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "46 mL/min/1.73m2",
+     "date": "2025-08-05",
+     "negative": false,
+     "flag": "low",
+     "quote": "eGFR (CKD-EPI 2021) | 46 | L | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Urine albumin/creatinine ratio",
+     "value": "62 mg/g",
+     "date": "2025-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "Urine albumin/creatinine ratio | 62 | H | <30 | mg/g"
+    },
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Follow-up visit for diabetes and CKD",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "S: f/u diabetes and CKD. Feels well."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Nocturia",
+     "value": "Some nocturia",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Feels well. Some nocturia."
+    },
+    {
+     "page": 5,
+     "type": "other",
+     "name": "Home fasting glucose",
+     "value": "140-180",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Home fasting glucose 140-180."
+    },
+    {
+     "page": 5,
+     "type": "other",
+     "name": "Missed 2-week BMP after lisinopril increase",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": true,
+     "quote": "Did not get the 2-week BMP after the lisinopril increase."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "500 mg PO BID",
+     "quote": "Reduce metformin to 500 mg PO BID given eGFR trending toward 45."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "Continue lisinopril 20 mg daily."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg daily",
+     "quote": "Continue atorvastatin 40 mg."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "vitamin D3",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1,000 units daily",
+     "quote": "Meds: metformin 1000 mg BID; lisinopril 20 mg daily; atorvastatin 40 mg daily; vitamin D3 1,000 units daily."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "empagliflozin",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "med_status": "started",
+     "dose": "10 mg PO daily",
+     "quote": "Start empagliflozin 10 mg PO daily for kidney and heart protection."
+    },
+    {
+     "page": 5,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Allergies: NKDA."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "134/82",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "O: BP 134/82, HR 74, Wt 83.6 kg."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "74",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "BP 134/82, HR 74, Wt 83.6 kg."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Weight",
+     "value": "83.6 kg",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "BP 134/82, HR 74, Wt 83.6 kg."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Edema",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": true,
+     "quote": "Wt 83.6 kg. No edema."
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "7.9%",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "Labs 08/05/2025: A1c 7.9%"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.28 mg/dL (1.12 in May)",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "creatinine 1.28 (1.12 in May)"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "eGFR",
+     "value": "46 (54 in May)",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "eGFR 46 (54 in May)"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.9",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "eGFR 46 (54 in May), K 4.9"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "UACR",
+     "value": "62 mg/g",
+     "date": "2025-08-05",
+     "negative": false,
+     "quote": "K 4.9, UACR 62 mg/g."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "CKD stage 3a (G3a/A2)",
+     "value": "eGFR down from 54 to 46 after lisinopril increase, UACR rising",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "1. CKD stage 3a (G3a/A2), eGFR down from 54 to 46 after lisinopril increase, UACR rising."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": "A1c 7.9%",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "2. Type 2 diabetes, A1c 7.9%."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "improved",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "3. Hypertension, improved. Continue lisinopril."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "4. Hyperlipidemia. Continue atorvastatin 40 mg."
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "Shingrix dose 2",
+     "value": "given today",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Shingrix dose 2 given today."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Diabetic eye exam",
+     "value": "overdue; referral to Brightview Eye Associates",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Diabetic eye exam overdue: referral to Brightview Eye Associates."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Recheck A1c",
+     "value": "in 3 months",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Empagliflozin expected to offset part of the metformin reduction. Recheck A1c in 3 months."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "f/u 3 months with labs",
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "f/u 3 months with labs."
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "8.1%",
+     "date": "2025-11-04",
+     "negative": false,
+     "flag": "high",
+     "quote": "Hemoglobin A1c | 8.1 | H | 4.0-5.6 | %"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Glucose, fasting",
+     "value": "162 mg/dL",
+     "date": "2025-11-04",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose, fasting | 162 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "139 mmol/L",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Sodium | 139 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.7 mmol/L",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Potassium | 4.7 | | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "BUN",
+     "value": "24 mg/dL",
+     "date": "2025-11-04",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 24 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.25 mg/dL",
+     "date": "2025-11-04",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine | 1.25 | H | 0.50-1.00 | mg/dL"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "47 mL/min/1.73m2",
+     "date": "2025-11-04",
+     "negative": false,
+     "flag": "low",
+     "quote": "eGFR (CKD-EPI 2021) | 47 | L | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Urine albumin/creatinine ratio",
+     "value": "41 mg/g",
+     "date": "2025-11-04",
+     "negative": false,
+     "flag": "high",
+     "quote": "Urine albumin/creatinine ratio | 41 | H | <30 | mg/g"
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Follow-up visit for diabetes, CKD, HTN",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "S: f/u diabetes, CKD, HTN."
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Empagliflozin tolerance",
+     "value": "Tolerating empagliflozin; no yeast infections",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Tolerating empagliflozin; no yeast infections."
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Fasting glucose since metformin reduced",
+     "value": "150-180",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Fasting glucose 150-180 since metformin was reduced."
+    },
+    {
+     "page": 7,
+     "type": "other",
+     "name": "Diet adherence",
+     "value": "\"not great over the summer\"",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Diet \"not great over the summer.\""
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg BID",
+     "quote": "Meds: metformin 500 mg BID; empagliflozin 10 mg daily"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "empagliflozin",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "quote": "metformin 500 mg BID; empagliflozin 10 mg daily; lisinopril 20 mg daily"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "empagliflozin 10 mg daily; lisinopril 20 mg daily; atorvastatin 40 mg daily"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg daily",
+     "quote": "lisinopril 20 mg daily; atorvastatin 40 mg daily; vitamin D3 1,000 units daily"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "vitamin D3",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1,000 units daily",
+     "quote": "atorvastatin 40 mg daily; vitamin D3 1,000 units daily."
+    },
+    {
+     "page": 7,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Allergies: Sulfa (rash)."
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "128/78",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "O: BP 128/78, HR 72, Wt 83.0 kg."
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "72",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "BP 128/78, HR 72, Wt 83.0 kg."
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Weight",
+     "value": "83.0 kg",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "BP 128/78, HR 72, Wt 83.0 kg."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Feet monofilament",
+     "value": "monofilament intact, pulses 2+",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Feet: monofilament intact, pulses 2+."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "8.1% (up from 7.9%)",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Labs: A1c 8.1% on 11/04/2025 (up from 7.9%)."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.25",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Creatinine 1.25, eGFR 47, K 4.7."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "eGFR",
+     "value": "47",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Creatinine 1.25, eGFR 47, K 4.7."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.7",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Creatinine 1.25, eGFR 47, K 4.7."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "UACR",
+     "value": "41 mg/g (down from 62)",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "UACR 41 mg/g (down from 62)."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": "A1c 8.1% on 11/04/2025, above goal",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "1. Type 2 diabetes, A1c 8.1% on 11/04/2025, above goal."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Semaglutide (GLP-1 receptor agonist)",
+     "value": "discussed; patient declines injections for now, wants to try diet changes first",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Discussed adding a GLP-1 receptor agonist (semaglutide). Pt declines injections for now and wants to try diet changes first."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Diabetes education referral",
+     "value": null,
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "Referred to diabetes education."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "CKD stage 3a",
+     "value": "eGFR stable at 47, UACR improved on empagliflozin",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "2. CKD stage 3a: eGFR stable at 47, UACR improved on empagliflozin."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "at goal",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "3. Hypertension: at goal."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": "continue atorvastatin 40 mg",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "4. Hyperlipidemia: continue atorvastatin 40 mg."
+    },
+    {
+     "page": 7,
+     "type": "procedure",
+     "name": "Influenza vaccine, PCV20 and COVID-19 vaccine",
+     "value": "given today",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "influenza vaccine, PCV20 and COVID-19 vaccine given today."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "f/u 3 months with BMP and A1c",
+     "date": "2025-11-11",
+     "negative": false,
+     "quote": "f/u 3 months with BMP and A1c."
+    }
+   ]
+  },
+  "bd59a47d0a9ed16c": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Margaret Allison",
+     "dob": "1951-03-02",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-01-20",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "Clearwater Diagnostic Laboratories"
+    },
+    {
+     "page": 9,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-02-03",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "Clearwater Diagnostic Laboratories"
+    },
+    {
+     "page": 10,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Progress Note",
+     "date_of_service": "2026-02-10",
+     "author": "Thomas Garrity, MD",
+     "facility": "Willow Creek Internal Medicine"
+    },
+    {
+     "page": 11,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-02-24",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "Clearwater Diagnostic Laboratories"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "6.4 %",
+     "date": "2026-01-20",
+     "negative": false,
+     "flag": "high",
+     "quote": "Hemoglobin A1c | 6.4 | H | 4.0-5.6 | %"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Glucose, fasting",
+     "value": "112 mg/dL",
+     "date": "2026-01-20",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose, fasting | 112 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "141 mmol/L",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "Sodium | 141 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.2 mmol/L",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "Potassium | 4.2 | | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "BUN",
+     "value": "15 mg/dL",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "BUN | 15 | | 8-23 | mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "0.81 mg/dL",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "Creatinine | 0.81 | | 0.50-1.00 | mg/dL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "76 mL/min/1.73m2",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "eGFR (CKD-EPI 2021) | 76 | | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "TSH",
+     "value": "3.2 uIU/mL",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "TSH | 3.2 | | 0.45-4.50 | uIU/mL"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "LDL cholesterol (calc)",
+     "value": "96 mg/dL",
+     "date": "2026-01-20",
+     "negative": false,
+     "quote": "LDL cholesterol (calc) | 96 | | <100 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "137 mmol/L",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "Sodium | 137 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "5.4 mmol/L",
+     "date": "2026-02-03",
+     "negative": false,
+     "flag": "high",
+     "quote": "Potassium | 5.4 | H | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "104 mmol/L",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "Chloride | 104 | | 98-107 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "CO2",
+     "value": "22 mmol/L",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "CO2 | 22 | | 22-29 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "BUN",
+     "value": "27 mg/dL",
+     "date": "2026-02-03",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 27 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.28 mg/dL",
+     "date": "2026-02-03",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine | 1.28 | H | 0.50-1.00 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "46 mL/min/1.73m2",
+     "date": "2026-02-03",
+     "negative": false,
+     "flag": "low",
+     "quote": "eGFR (CKD-EPI 2021) | 46 | L | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "171 mg/dL",
+     "date": "2026-02-03",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose | 171 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "Not performed",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "Hemoglobin A1c | Not performed |"
+    },
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Progress Note follow-up visit",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "f/u. Feels well. Attended 1 diabetes education class."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "feels well",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Feels well. Attended 1 diabetes education class."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg BID",
+     "quote": "metformin 500 mg BID"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "empagliflozin",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "quote": "empagliflozin 10 mg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "20 mg daily",
+     "quote": "Reduce lisinopril from 20 mg to 10 mg"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg PO daily",
+     "quote": "Reduce lisinopril from 20 mg to 10 mg PO daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg daily",
+     "quote": "atorvastatin 40 mg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "vitamin D3",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "1,000 units daily",
+     "quote": "vitamin D3 1,000 units daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "salt substitute (KCl) OTC",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "OTC",
+     "quote": "Stop salt substitute. Low-potassium diet handout."
+    },
+    {
+     "page": 10,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": null,
+     "negative": false,
+     "quote": "Allergies: Sulfa (rash)."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "BP",
+     "value": "126/76",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "BP 126/76, HR 70, Wt 82.6 kg."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "HR",
+     "value": "70",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "BP 126/76, HR 70, Wt 82.6 kg."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Weight",
+     "value": "82.6 kg",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "BP 126/76, HR 70, Wt 82.6 kg."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "edema",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": true,
+     "quote": "No edema."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "BMP Potassium",
+     "value": "5.4 (H)",
+     "date": "2026-02-03",
+     "negative": false,
+     "flag": "high",
+     "quote": "BMP 02/03/2026: K 5.4 (H)"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "BMP Creatinine",
+     "value": "1.28",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "creatinine 1.28"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "BMP eGFR",
+     "value": "46",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "eGFR 46"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "not performed (specimen not received)",
+     "date": "2026-02-03",
+     "negative": false,
+     "quote": "A1c not performed (specimen not received)."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "8.1%",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "Last A1c 8.1% on 11/04/2025."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hyperkalemia, mild",
+     "value": "K 5.4, on ACE inhibitor with CKD and KCl salt substitute",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Hyperkalemia, mild, K 5.4, on ACE inhibitor"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": "A1c 8.1% on 11/04/2025",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Type 2 diabetes: A1c 8.1% on 11/04/2025."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "CKD stage 3a",
+     "value": "eGFR 46, stable",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "CKD stage 3a: eGFR 46, stable."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "at goal",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Hypertension: at goal."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Hyperlipidemia: continue atorvastatin 40 mg."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Low-potassium diet handout",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Low-potassium diet handout."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Repeat BMP",
+     "value": "in 2-3 weeks",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Repeat BMP in 2-3 weeks."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Repeat A1c",
+     "value": "before next visit",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Repeat A1c before next visit."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "3 months",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "f/u 3 months."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "empagliflozin",
+     "value": "Continue empagliflozin 10 mg",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Continue empagliflozin 10 mg"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "metformin",
+     "value": "Continue metformin 500 mg BID",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Continue empagliflozin 10 mg and metformin 500 mg BID"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "atorvastatin",
+     "value": "continue atorvastatin 40 mg",
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "continue atorvastatin 40 mg."
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "138 mmol/L",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "Sodium | 138 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.8 mmol/L",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "Potassium | 4.8 | | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "103 mmol/L",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "Chloride | 103 | | 98-107 | mmol/L"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "CO2",
+     "value": "24 mmol/L",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "CO2 | 24 | | 22-29 | mmol/L"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "BUN",
+     "value": "23 mg/dL",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "BUN | 23 | | 8-23 | mg/dL"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.24 mg/dL",
+     "date": "2026-02-24",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine | 1.24 | H | 0.50-1.00 | mg/dL"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "48 mL/min/1.73m2",
+     "date": "2026-02-24",
+     "negative": false,
+     "flag": "low",
+     "quote": "eGFR (CKD-EPI 2021) | 48 | L | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "158 mg/dL",
+     "date": "2026-02-24",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose | 158 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 11,
+     "type": "other",
+     "name": "Nurse call with normal potassium",
+     "value": "nurse called patient with normal potassium 02/25/2026",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "nurse called patient with normal potassium 02/25/2026"
+    }
+   ]
+  },
+  "86bdac9a4aef1c32": {
+   "pages": [
+    {
+     "page": 12,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Current Medication List",
+     "date_of_service": "2026-05-19",
+     "author": "K. Duffy, CMA",
+     "facility": "WILLOW CREEK INTERNAL MEDICINE"
+    },
+    {
+     "page": 13,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Progress Note",
+     "date_of_service": "2026-05-19",
+     "author": "Thomas Garrity, MD",
+     "facility": "WILLOW CREEK INTERNAL MEDICINE"
+    },
+    {
+     "page": 14,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Eye Exam Report",
+     "date_of_service": "2026-08-11",
+     "author": "Renee Kapoor, MD, Ophthalmology",
+     "facility": "BRIGHTVIEW EYE ASSOCIATES"
+    },
+    {
+     "page": 15,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-10-13",
+     "author": "Ellen Prescott, MD, PhD",
+     "facility": "CLEARWATER DIAGNOSTIC LABORATORIES"
+    }
+   ],
+   "facts": [
+    {
+     "page": 12,
+     "type": "allergy",
+     "name": "Sulfonamide antibiotics (sulfa)",
+     "value": "rash",
+     "date": null,
+     "negative": false,
+     "quote": "Allergies: Sulfonamide antibiotics (sulfa) - rash"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Metformin 500 mg tablet",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Metformin 500 mg tablet - 1 tab PO BID with meals. Last changed 08/12/2025 (reduced from 1000 mg BID)."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Empagliflozin 10 mg tablet",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Empagliflozin 10 mg tablet - 1 tab PO daily. Started 08/12/2025."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Lisinopril 10 mg tablet",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Lisinopril 10 mg tablet - 1 tab PO daily. Last changed 02/10/2026 (reduced from 20 mg daily)."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Atorvastatin 40 mg tablet",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Atorvastatin 40 mg tablet - 1 tab PO nightly. Last changed 05/20/2025 (increased from 20 mg)."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Vitamin D3 1,000 units",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Vitamin D3 1,000 units - 1 cap PO daily (OTC)."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Acetaminophen 500 mg",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Acetaminophen 500 mg - 1-2 tabs PO q6h PRN pain, max 3 g/day (OTC)."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Salt substitute, potassium chloride (OTC)",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Salt substitute, potassium chloride (OTC) - stopped 02/10/2026 (hyperkalemia)."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Lisinopril 20 mg daily",
+     "value": null,
+     "date": "2026-02-10",
+     "negative": false,
+     "quote": "Lisinopril 20 mg daily - changed to 10 mg 02/10/2026."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Metformin 1000 mg BID",
+     "value": null,
+     "date": "2025-08-12",
+     "negative": false,
+     "quote": "Metformin 1000 mg BID - changed to 500 mg BID 08/12/2025."
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Atorvastatin 20 mg daily",
+     "value": null,
+     "date": "2025-05-20",
+     "negative": false,
+     "quote": "Atorvastatin 20 mg daily - changed to 40 mg 05/20/2025."
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Progress Note visit",
+     "value": "3-month follow-up",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "3-month f/u. Feels well. Knee arthritis pain, using acetaminophen."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Knee arthritis pain",
+     "value": "using acetaminophen",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Knee arthritis pain, using acetaminophen."
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Fasting glucose",
+     "value": "130-160",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Fasting glucose 130-160."
+    },
+    {
+     "page": 13,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Allergies: Sulfa (rash)."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "BP",
+     "value": "130/78",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "BP 130/78, HR 72, Wt 81.9 kg."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "HR",
+     "value": "72",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "BP 130/78, HR 72, Wt 81.9 kg."
+    },
+    {
+     "page": 13,
+     "type": "vital",
+     "name": "Wt",
+     "value": "81.9 kg",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "BP 130/78, HR 72, Wt 81.9 kg."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Feet monofilament",
+     "value": "intact",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Feet: monofilament intact, pulses 2+, no lesions."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Feet pulses",
+     "value": "2+",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Feet: monofilament intact, pulses 2+, no lesions."
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Feet lesions",
+     "value": null,
+     "date": "2026-05-19",
+     "negative": true,
+     "quote": "Feet: monofilament intact, pulses 2+, no lesions."
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "BMP K",
+     "value": "4.8",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "BMP 02/24/2026: K 4.8, creatinine 1.24, eGFR 48."
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "BMP creatinine",
+     "value": "1.24",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "BMP 02/24/2026: K 4.8, creatinine 1.24, eGFR 48."
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "BMP eGFR",
+     "value": "48",
+     "date": "2026-02-24",
+     "negative": false,
+     "quote": "BMP 02/24/2026: K 4.8, creatinine 1.24, eGFR 48."
+    },
+    {
+     "page": 13,
+     "type": "lab",
+     "name": "A1c",
+     "value": "8.1%",
+     "date": "2025-11-04",
+     "negative": false,
+     "quote": "A1c 8.1% on 11/04/2025 (no interval A1c)."
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": "A1c 8.1% on 11/04/2025. Pt again declines GLP-1 receptor agonist.",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Type 2 diabetes: A1c 8.1% on 11/04/2025. Pt again declines GLP-1 receptor agonist."
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "CKD stage 3a",
+     "value": "K normal at 4.8 on lisinopril 10 mg; eGFR 48. Continue empagliflozin and metformin 500 mg BID.",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "CKD stage 3a: K normal at 4.8 on lisinopril 10 mg; eGFR 48."
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "at goal on lisinopril 10 mg.",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Hypertension: at goal on lisinopril 10 mg."
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": "continue atorvastatin 40 mg.",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Hyperlipidemia: continue atorvastatin 40 mg."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Ordered A1c, lipid panel, renal panel and UACR",
+     "value": "pt to go to lab this week",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Ordered A1c, lipid panel, renal panel and UACR; pt to go to lab this week."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Diabetic eye exam",
+     "value": "overdue: front desk to schedule with Brightview Eye Associates",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "Diabetic eye exam overdue: front desk to schedule with Brightview Eye Associates."
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "3 months",
+     "date": "2026-05-19",
+     "negative": false,
+     "quote": "f/u 3 months."
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Diabetic eye exam",
+     "value": "no change in vision",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Thank you for referring Mrs. Ellison for a diabetic eye exam. She reports no change in vision."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Visual acuity with correction",
+     "value": "OD 20/25, OS 20/30",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Visual acuity with correction: OD 20/25, 0S 20/30."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Intraocular pressure",
+     "value": "16 mmHg OD, 17 mmHg OS",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Intraocular pressure: 16 mmHg OD, 17 mmHg OS."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Dilated fundus exam",
+     "value": "scattered dot-blot hemorrhages and microaneurysms in both eyes, more in the left eye",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Dilated fundus exam: scattered dot-blot hemorrhages and microaneurysms in both eyes, more in the left eye."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Neovascularization",
+     "value": null,
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "No neovascularization. No clinically significant macular edema."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Clinically significant macular edema",
+     "value": null,
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "No clinically significant macular edema."
+    },
+    {
+     "page": 14,
+     "type": "imaging",
+     "name": "OCT macula",
+     "value": "no diabetic macular edema in either eye",
+     "date": "2026-08-11",
+     "negative": true,
+     "quote": "OCT macula: no diabetic macular edema in either eye."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lens",
+     "value": "early nuclear sclerotic cataract in both eyes",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Lens: early nuclear sclerotic cataract in both eyes."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Mild nonproliferative diabetic retinopathy",
+     "value": "both eyes, without macular edema",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Mild nonproliferative diabetic retinopathy, both eyes, without macular edema."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Early cataract",
+     "value": "both eyes, not visually significant",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Early cataract, both eyes, not visually significant."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Repeat dilated exam",
+     "value": "in 12 months, sooner if vision changes",
+     "date": "2026-08-11",
+     "negative": false,
+     "quote": "Repeat dilated exam in 12 months, sooner if vision changes."
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Cholesterol, total",
+     "value": "158",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Cholesterol, total | 158 | | <200 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "LDL cholesterol (calc)",
+     "value": "78",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "LDL cholesterol (calc) | 78 | | <100 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "HDL cholesterol",
+     "value": "46",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "HDL cholesterol | 46 | L | >=50 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Triglycerides",
+     "value": "170",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Triglycerides | 170 | H | <150 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "139",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Sodium | 139 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.6",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Potassium | 4.6 | | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.22",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Creatinine | 1.22 | H | 0.50-1.00 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "49",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "eGFR (CKD-EPI 2021) | 49 | L | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Urine albumin/creatinine ratio",
+     "value": "35",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Urine albumin/creatinine ratio | 35 | H | <30 | mg/g"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "Not performed, insufficient specimen. Please recollect.",
+     "date": "2026-10-13",
+     "negative": false,
+     "quote": "Hemoglobin A1c | Not performed | | | |"
+    }
+   ]
+  },
+  "2a6cd7df4061c6b9": {
+   "pages": [
+    {
+     "page": 16,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Progress Note - Transfer of Care Summary",
+     "date_of_service": "2026-10-20",
+     "author": "Thomas Garrity, MD",
+     "facility": "Willow Creek Internal Medicine"
+    },
+    {
+     "page": 17,
+     "patient_name": "Margaret Ellison",
+     "dob": "1959-04-17",
+     "document_type": "Immunization Record",
+     "date_of_service": "2026-10-20",
+     "author": "Thomas Garrity, MD",
+     "facility": "Willow Creek Internal Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Transfer of care visit",
+     "value": "Final visit before retirement; care transfers to Lakeshore Primary Care",
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Final visit before my retirement; care transfers to Lakeshore Primary Care"
+    },
+    {
+     "page": 16,
+     "type": "symptom",
+     "name": "Feels well",
+     "value": "67 y/o F feels well",
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "67 y/o F feels well"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes with diabetic CKD and mild nonproliferative diabetic retinopathy",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Type 2 diabetes with diabetic CKD and mild nonproliferative diabetic retinopathy"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "A1c",
+     "value": "8.1%",
+     "date": "2025-11-04",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": "high",
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "A1c 8.1% on 11/04/2025"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "A1c",
+     "value": "not performed, insufficient specimen",
+     "date": "2026-10-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "A1c on 10/13/2026 not performed, insufficient specimen"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "CKD stage 3a (G3a/A2)",
+     "value": "eGFR 49 and UACR 35 mg/g",
+     "date": "2026-10-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "CKD stage 3a (G3a/A2): eGFR 49 and UACR 35 mg/g on 10/13/2026"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "eGFR",
+     "value": "49",
+     "date": "2026-10-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "eGFR 49 and UACR 35 mg/g on 10/13/2026"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "UACR",
+     "value": "35 mg/g",
+     "date": "2026-10-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "eGFR 49 and UACR 35 mg/g on 10/13/2026"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Hypertension: BP 128/76 today"
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "128/76",
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BP 128/76 today"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Hyperlipidemia: LDL 78 on 10/13/2026 on atorvastatin 40 mg"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "LDL",
+     "value": "78",
+     "date": "2026-10-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "LDL 78 on 10/13/2026 on atorvastatin 40 mg"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Mild nonproliferative diabetic retinopathy",
+     "value": "Brightview Eye Associates 08/11/2026",
+     "date": "2026-08-11",
+     "side": "bilateral",
+     "body_site": "eyes",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild nonproliferative diabetic retinopathy, both eyes (Brightview Eye Associates 08/11/2026)"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "500 mg BID",
+     "topic": null,
+     "quote": "metformin 500 mg BID"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "empagliflozin",
+     "value": null,
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "topic": null,
+     "quote": "empagliflozin 10 mg daily"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "topic": null,
+     "quote": "lisinopril 10 mg daily"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "40 mg nightly",
+     "topic": null,
+     "quote": "atorvastatin 40 mg nightly"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "vitamin D3",
+     "value": null,
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "1,000 units daily",
+     "topic": null,
+     "quote": "vitamin D3 1,000 units daily"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "PRN",
+     "topic": null,
+     "quote": "acetaminophen PRN"
+    },
+    {
+     "page": 16,
+     "type": "allergy",
+     "name": "Sulfa",
+     "value": "rash",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Sulfa (rash)"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "metformin",
+     "value": "reduced for falling eGFR",
+     "date": "2025-08-12",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "changed",
+     "dose": null,
+     "topic": null,
+     "quote": "metformin reduced 08/12/2025 for falling eGFR"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "empagliflozin",
+     "value": "started",
+     "date": "2025-08-12",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": null,
+     "topic": null,
+     "quote": "empagliflozin started 08/12/2025"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": "reduced from 20 mg to 10 mg for K 5.4",
+     "date": "2026-02-10",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "changed",
+     "dose": null,
+     "topic": null,
+     "quote": "lisinopril reduced from 20 mg to 10 mg 02/10/2026 for K 5.4"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Potassium (K)",
+     "value": "5.4",
+     "date": "2026-02-10",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": "high",
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "lisinopril reduced from 20 mg to 10 mg 02/10/2026 for K 5.4"
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Ophthalmology visit",
+     "value": "Saw ophthalmology in August",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Saw ophthalmology in August"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Recollect A1c",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "recollect A1c"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Consider GLP-1 receptor agonist",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "consider GLP-1 receptor agonist"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "BMP every 3-6 months",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BMP every 3-6 months"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Repeat eye exam",
+     "value": "due 08/2027",
+     "date": "2027-08-01",
+     "side": null,
+     "body_site": "eyes",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "repeat eye exam due 08/2027"
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Influenza vaccine",
+     "value": "due now",
+     "date": "2026-10-20",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "influenza vaccine due now"
+    },
+    {
+     "page": 17,
+     "type": "procedure",
+     "name": "Tdap (Boostrix)",
+     "value": "0.5 mL IM, lot TB7731K, given by K. Duffy, CMA",
+     "date": "2025-05-20",
+     "side": "left",
+     "body_site": "deltoid",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Tdap (Boostrix) | 05/20/2025 | 0.5 mL IM | L deltoid"
+    },
+    {
+     "page": 17,
+     "type": "procedure",
+     "name": "Zoster recombinant (Shingrix) #1",
+     "value": "0.5 mL IM, lot SZ4410A, given by K. Duffy, CMA",
+     "date": "2025-05-20",
+     "side": "right",
+     "body_site": "deltoid",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Zoster recombinant (Shingrix) #1 | 05/20/2025 | 0.5 mL IM | R deltoid"
+    },
+    {
+     "page": 17,
+     "type": "procedure",
+     "name": "Zoster recombinant (Shingrix) #2",
+     "value": "0.5 mL IM, lot SZ4528C, given by K. Duffy, CMA",
+     "date": "2025-08-12",
+     "side": "right",
+     "body_site": "deltoid",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Zoster recombinant (Shingrix) #2 | 08/12/2025 | 0.5 mL IM | R deltoid"
+    },
+    {
+     "page": 17,
+     "type": "procedure",
+     "name": "Influenza, high-dose 2025-2026",
+     "value": "0.5 mL IM, lot FH2291, given by K. Duffy, CMA",
+     "date": "2025-11-11",
+     "side": "left",
+     "body_site": "deltoid",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Influenza, high-dose 2025-2026 | 11/11/2025 | 0.5 mL IM | L deltoid"
+    },
+    {
+     "page": 17,
+     "type": "procedure",
+     "name": "Pneumococcal conjugate (PCV20)",
+     "value": "0.5 mL IM, lot PV0815, given by K. Duffy, CMA",
+     "date": "2025-11-11",
+     "side": "right",
+     "body_site": "deltoid",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pneumococcal conjugate (PCV20) | 11/11/2025 | 0.5 mL IM | R deltoid"
+    },
+    {
+     "page": 17,
+     "type": "procedure",
+     "name": "COVID-19 2025-2026 formula",
+     "value": "0.3 mL IM, lot CV5520, given by K. Duffy, CMA",
+     "date": "2025-11-11",
+     "side": "left",
+     "body_site": "deltoid",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "COVID-19 2025-2026 formula | 11/11/2025 | 0.3 mL IM | L deltoid"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Shingrix series",
+     "value": "complete (2 of 2)",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Shingrix: complete (2 of 2)"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Pneumococcal series",
+     "value": "complete (PCV20, 1 dose at age 65 or older)",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pneumococcal: complete (PCV20, 1 dose at age 65 or older)"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Next Td/Tdap",
+     "value": "due 05/2035",
+     "date": "2035-05-01",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Tdap: next Td/Tdap due 05/2035"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Influenza 2026-2027",
+     "value": "not yet given",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Influenza 2026-2027: not yet given"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "COVID-19 2026-2027",
+     "value": "not yet given",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "COVID-19 2026-2027: not yet given"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "care": {
+   "sections": [
+    {
+     "key": "overview",
+     "sentences": [
+      {
+       "text": "67-year-old woman with type 2 diabetes (diagnosed about 11 years ago), CKD stage 3a with albuminuria, hypertension, and hyperlipidemia, transferring care to Lakeshore Primary Care after her clinician's retirement.",
+       "facts": [
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F232"
+       ]
+      },
+      {
+       "text": "Allergy records conflict: pages 3 and 5 list NKDA, while pages 7, 10, 12, 13, and 16 list sulfa (rash). See conflict C2.",
+       "facts": [
+        "F28",
+        "F72",
+        "F113",
+        "F151",
+        "F185",
+        "F191",
+        "F244"
+       ]
+      },
+      {
+       "text": "On May 13, 2025, A1c was 7.6%, fasting glucose 148 mg/dL, creatinine 1.12 mg/dL, eGFR 54, UACR 48 mg/g, and LDL 112 mg/dL.",
+       "facts": [
+        "F1",
+        "F2",
+        "F6",
+        "F7",
+        "F8",
+        "F10"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "hospital",
+     "sentences": [
+      {
+       "text": "On May 20, 2025, lisinopril was increased to 20 mg daily and atorvastatin to 40 mg daily; metformin 1000 mg BID and vitamin D3 1,000 units daily were continued.",
+       "facts": [
+        "F24",
+        "F25",
+        "F26",
+        "F27"
+       ]
+      },
+      {
+       "text": "Tdap and Shingrix dose 1 were administered on May 20, 2025.",
+       "facts": [
+        "F40",
+        "F41",
+        "F47",
+        "F48"
+       ]
+      },
+      {
+       "text": "On August 5, 2025, A1c rose to 7.9%, creatinine to 1.28 mg/dL, eGFR fell to 46, and UACR rose to 62 mg/g.",
+       "facts": [
+        "F49",
+        "F56",
+        "F57",
+        "F58"
+       ]
+      },
+      {
+       "text": "On August 12, 2025, metformin 1000 mg BID was reduced to 500 mg BID and empagliflozin 10 mg daily was started; Shingrix dose 2 was given.",
+       "facts": [
+        "F67",
+        "F71",
+        "F81",
+        "F85",
+        "F86",
+        "F87",
+        "F88",
+        "F89",
+        "F90"
+       ]
+      },
+      {
+       "text": "On November 4, 2025, A1c was 8.1%, creatinine 1.25 mg/dL, eGFR 47, and UACR 41 mg/g.",
+       "facts": [
+        "F91",
+        "F96",
+        "F97",
+        "F98"
+       ]
+      },
+      {
+       "text": "On November 11, 2025, the patient was tolerating empagliflozin with no yeast infections, declined semaglutide injections, and was referred to diabetes education; influenza, PCV20, and COVID-19 vaccines were given.",
+       "facts": [
+        "F105",
+        "F119",
+        "F120",
+        "F124",
+        "F126",
+        "F127",
+        "F128"
+       ]
+      },
+      {
+       "text": "On February 3, 2026, potassium was 5.4 mmol/L, creatinine 1.28 mg/dL, eGFR 46, and A1c was not performed.",
+       "facts": [
+        "F130",
+        "F134",
+        "F135",
+        "F137",
+        "F141"
+       ]
+      },
+      {
+       "text": "On February 10, 2026, lisinopril was reduced from 20 mg to 10 mg daily and the potassium chloride salt substitute was stopped for hyperkalemia; a low-potassium diet handout was provided.",
+       "facts": [
+        "F146",
+        "F147",
+        "F150",
+        "F156",
+        "F161",
+        "F168",
+        "F169",
+        "F170",
+        "F171"
+       ]
+      },
+      {
+       "text": "On February 24, 2026, potassium was 4.8 mmol/L, creatinine 1.24 mg/dL, and eGFR 48; a nurse called the patient with the normal potassium result on February 25, 2026.",
+       "facts": [
+        "F173",
+        "F174",
+        "F178",
+        "F179",
+        "F181",
+        "F182",
+        "F183",
+        "F184"
+       ]
+      },
+      {
+       "text": "On May 19, 2026, the patient reported knee arthritis pain treated with acetaminophen, fasting glucose 130–160, and again declined a GLP-1 receptor agonist.",
+       "facts": [
+        "F188",
+        "F189",
+        "F190",
+        "F198"
+       ]
+      },
+      {
+       "text": "On August 11, 2026, a diabetic eye exam at Brightview Eye Associates showed mild nonproliferative diabetic retinopathy in both eyes without macular edema and early cataracts.",
+       "facts": [
+        "F205",
+        "F208",
+        "F211",
+        "F212",
+        "F213",
+        "F214",
+        "F216"
+       ]
+      },
+      {
+       "text": "On October 13, 2026, LDL was 78 mg/dL, creatinine 1.22 mg/dL, eGFR 49, UACR 35 mg/g, and A1c was not performed, insufficient specimen.",
+       "facts": [
+        "F218",
+        "F223",
+        "F224",
+        "F225",
+        "F226",
+        "F227",
+        "F231"
+       ]
+      },
+      {
+       "text": "On October 20, 2026, the patient felt well with BP 128/76; current medications were metformin 500 mg BID, empagliflozin 10 mg daily, lisinopril 10 mg daily, atorvastatin 40 mg nightly, vitamin D3 1,000 units daily, and acetaminophen PRN.",
+       "facts": [
+        "F233",
+        "F235",
+        "F238",
+        "F239",
+        "F240",
+        "F241",
+        "F242",
+        "F243"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "followup",
+     "sentences": [
+      {
+       "text": "A1c recollection was requested on October 20, 2026, and a GLP-1 receptor agonist was listed to consider.",
+       "facts": [
+        "F246",
+        "F247"
+       ]
+      },
+      {
+       "text": "BMP every 3–6 months and a repeat dilated eye exam due August 2027 were planned.",
+       "facts": [
+        "F248",
+        "F249"
+       ]
+      },
+      {
+       "text": "Influenza vaccine is due now; the 2026–2027 influenza and COVID-19 vaccines have not yet been given.",
+       "facts": [
+        "F250",
+        "F254",
+        "F255"
+       ]
+      },
+      {
+       "text": "Shingrix is complete (2 of 2), pneumococcal series is complete (PCV20), and the next Td/Tdap is due May 2035.",
+       "facts": [
+        "F251",
+        "F252",
+        "F253"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

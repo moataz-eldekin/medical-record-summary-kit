@@ -1,0 +1,3615 @@
+{
+ "chunks": {
+  "74d523e69f388c4f": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-09-02",
+     "author": null,
+     "facility": "Elmwood Family Health"
+    },
+    {
+     "page": 2,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Emergency Department Triage Assessment",
+     "date_of_service": "2026-08-02",
+     "author": "Tamara Greene, RN",
+     "facility": "Mercy Ridge Hospital - Emergency Department"
+    },
+    {
+     "page": 3,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Admission History and Physical",
+     "date_of_service": "2026-08-02",
+     "author": "Daniel Osei, MD",
+     "facility": "Mercy Ridge Hospital"
+    }
+   ],
+   "facts": [
+    {
+     "page": 2,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "ED triage assessment",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "MERCY RIDGE HOSPITAL - EMERGENCY DEPARTMENT"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": "getting worse over 5 days, now short of breath walking about 20 ft",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "shortness of breath getting worse over 5 days, now short of breath walking about 20 ft"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Orthopnea",
+     "value": "Sleeping in a recliner for 3 nights",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Sleeping in a recliner for 3 nights"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Leg edema",
+     "value": "Both legs swollen",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Both legs swollen"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Weight gain",
+     "value": "up about 8 lb on home scale",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Weight up about 8 lb on home scale"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Cough",
+     "value": "Dry cough at night",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Dry cough at night"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, chest pressure, palpitations or fever"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Chest pressure",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, chest pressure, palpitations or fever"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Palpitations",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, chest pressure, palpitations or fever"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Fever",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, chest pressure, palpitations or fever"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "BP",
+     "value": "162/94",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "BP 162/94, HR 108, RR 24, SpO2 89% on room air"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "HR",
+     "value": "108",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "BP 162/94, HR 108, RR 24, SpO2 89% on room air"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "RR",
+     "value": "24",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "BP 162/94, HR 108, RR 24, SpO2 89% on room air"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "89% on room air, 94% on 2 L NC",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "SpO2 89% on room air, 94% on 2 L NC"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Temp",
+     "value": "36.9 C",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Temp 36.9 C, Wt 89.6 kg"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Weight",
+     "value": "89.6 kg",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Temp 36.9 C, Wt 89.6 kg"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Pain",
+     "value": "0/10",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Pain: 0/10"
+    },
+    {
+     "page": 2,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Allergies: Penicillin (hives)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "High blood pressure",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "high blood pressure, diabetes, high cholesterol"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Diabetes",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "high blood pressure, diabetes, high cholesterol"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "High cholesterol",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "high blood pressure, diabetes, high cholesterol"
+    },
+    {
+     "page": 2,
+     "type": "imaging",
+     "name": "ECG",
+     "value": "sinus tachycardia 108, no acute ST changes",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "ECG at 14:26 shown to ED physician: sinus tachycardia 108, no acute ST changes"
+    },
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admit time 18:40",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Date of Service: 08/02/2026    Admit time: 18:40"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Dyspnea on exertion",
+     "value": "5 days of progressive dyspnea on exertion",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "5 days of progressive dyspnea on exertion"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Orthopnea",
+     "value": "3-pillow orthopnea now sleeping in a recliner",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "3-pillow orthopnea now sleeping in a recliner"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "PND",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "PND, bilateral leg edema and about 8 lb weight gain"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Leg edema",
+     "value": "bilateral leg edema",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "bilateral leg edema and about 8 lb weight gain"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Weight gain",
+     "value": "about 8 lb weight gain",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "about 8 lb weight gain"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, syncope or palpitations"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Syncope",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, syncope or palpitations"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Palpitations",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Denies chest pain, syncope or palpitations"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "HTN",
+     "value": "about 15 years",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "HTN about 15 years, T2DM, HLD, BPH"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "T2DM",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "HTN about 15 years, T2DM, HLD, BPH"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "HLD",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "HTN about 15 years, T2DM, HLD, BPH"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "BPH",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "HTN about 15 years, T2DM, HLD, BPH"
+    },
+    {
+     "page": 3,
+     "type": "other",
+     "name": "Smoking history",
+     "value": "Former smoker, 40 pack-years, quit",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Former smoker, 40 pack-years, quit"
+    },
+    {
+     "page": 3,
+     "type": "procedure",
+     "name": "Right inguinal hernia repair",
+     "value": "remote, date unknown",
+     "date": null,
+     "side": "right",
+     "body_site": "inguinal",
+     "negative": false,
+     "quote": "Right inguinal hernia repair, remote, date unknown"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "lisinopril 20 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "metoprolol tartrate",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "25 mg BID",
+     "quote": "metoprolol tartrate 25 mg BID"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg daily",
+     "quote": "atorvastatin 40 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg BID",
+     "quote": "metformin 500 mg BID"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "tamsulosin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg qHS",
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 3,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Allergies: Penicillin (hives)"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "BP",
+     "value": "158/92",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "BP 158/92, HR 104, RR 22, SpO2 94% on 2 L"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "HR",
+     "value": "104",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "BP 158/92, HR 104, RR 22, SpO2 94% on 2 L"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "RR",
+     "value": "22",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "BP 158/92, HR 104, RR 22, SpO2 94% on 2 L"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "94% on 2 L",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "SpO2 94% on 2 L"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "JVP",
+     "value": "12 cm",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "JVP 12 cm"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lung exam",
+     "value": "Bibasilar crackles to mid-lung fields",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Bibasilar crackles to mid-lung fields"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "S3",
+     "value": "S3 present, no murmur",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "S3 present, no murmur"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Murmur",
+     "value": "no murmur",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "S3 present, no murmur"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Edema",
+     "value": "2+ pitting edema to the knees bilaterally",
+     "date": "2026-08-02",
+     "side": "bilateral",
+     "body_site": "knees",
+     "negative": false,
+     "quote": "2+ pitting edema to the knees bilaterally"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "BNP",
+     "value": "1,840 pg/mL",
+     "date": "2026-08-02",
+     "negative": false,
+     "flag": "high",
+     "quote": "BNP 1,840 pg/mL"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "hs-troponin T",
+     "value": "12 ng/L, then 14 ng/L at 2 hours (negative x2)",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "hs-troponin T 12 ng/L, then 14 ng/L at 2 hours (negative x2)"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.18",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Creatinine 1.18, K 4.1, Na 136"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "K",
+     "value": "4.1",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Creatinine 1.18, K 4.1, Na 136"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Na",
+     "value": "136",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Creatinine 1.18, K 4.1, Na 136"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "ECG",
+     "value": "sinus tachycardia, LVH by voltage, no acute ST/T changes",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "ECG: sinus tachycardia, LVH by voltage, no acute ST/T changes"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "CXR",
+     "value": "cardiomegaly, pulmonary vascular congestion, small bilateral pleural effusions",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "CXR: cardiomegaly, pulmonary vascular congestion, small bilateral pleural effusions"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Acute decompensated heart failure",
+     "value": "new onset; HFrEF vs HFpEF",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Acute decompensated heart failure, new onset; HFrEF vs HFpEF"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "ACS",
+     "value": "unlikely",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "Troponin negative x2 and no chest pain; ACS unlikely"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "furosemide",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg IV BID",
+     "quote": "Furosemide 40 mg IV BID"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Transthoracic echo",
+     "value": "in AM",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Transthoracic echo in AM"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Cardiology consult",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Cardiology consult"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "metoprolol tartrate",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "25 mg BID",
+     "quote": "Continue metoprolol tartrate 25 mg BID"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "lisinopril 20 mg daily for now"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "metformin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "held",
+     "dose": "500 mg BID",
+     "quote": "hold metformin while inpatient"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "sliding-scale insulin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "started",
+     "dose": null,
+     "quote": "sliding-scale insulin"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg daily",
+     "quote": "continue atorvastatin"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "tamsulosin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg qHS",
+     "quote": "continue atorvastatin and tamsulosin"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "enoxaparin",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg SC daily",
+     "quote": "enoxaparin 40 mg SC daily"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Diet",
+     "value": "2 g sodium diet",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "2 g sodium diet"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Fluid restriction",
+     "value": "1.5 L fluid restriction",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "1.5 L fluid restriction"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Daily weights",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "daily weights"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Strict I/O",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Strict I/O"
+    }
+   ]
+  },
+  "48ee3e42a6317e4f": {
+   "pages": [
+    {
+     "page": 4,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-08-02",
+     "author": "M. Castellano, MLS(ASCP)",
+     "facility": "Mercy Ridge Hospital - Clinical Laboratory"
+    },
+    {
+     "page": 5,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Radiology Report",
+     "date_of_service": "2026-08-02",
+     "author": "Gerald Whitaker, MD",
+     "facility": "Mercy Ridge Hospital - Department of Radiology"
+    },
+    {
+     "page": 6,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Transthoracic Echocardiogram Report",
+     "date_of_service": "2026-08-03",
+     "author": "Rebecca Lindgren, MD (Cardiology)",
+     "facility": "Mercy Ridge Hospital - Echocardiography Laboratory"
+    }
+   ],
+   "facts": [
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "BNP",
+     "value": "1840 pg/mL",
+     "date": "2026-08-02",
+     "negative": false,
+     "flag": "high",
+     "quote": "BNP | 1840 | H | <100 | pg/mL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "hs-Troponin T",
+     "value": "12 ng/L",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "hs-Troponin T | 12 | | <22 | ng/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "hs-Troponin T (2 hr)",
+     "value": "14 ng/L",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "hs-Troponin T (2 hr) | 14 | | <22 | ng/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "136 mmol/L",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Sodium | 136 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.1 mmol/L",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Potassium | 4.1 | | 3.7-5.1 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "101 mmol/L",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Chloride | 101 | | 98-107 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "CO2",
+     "value": "24 mmol/L",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "CO2 | 24 | | 22-29 | mmol/L"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "BUN",
+     "value": "24 mg/dL",
+     "date": "2026-08-02",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 24 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.18 mg/dL",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Creatinine | 1.18 | | 0.70-1.30 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "65 mL/min/1.73m2",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "eGFR (CKD-EPI 2021) | 65 | | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "168 mg/dL",
+     "date": "2026-08-02",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose | 168 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Magnesium",
+     "value": "2.0 mg/dL",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Magnesium | 2.0 | | 1.7-2.4 | mg/dL"
+    },
+    {
+     "page": 4,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "13.1 g/dL",
+     "date": "2026-08-02",
+     "negative": false,
+     "flag": "low",
+     "quote": "Hemoglobin | 13.1 | L | 13.5-17.5 | g/dL"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Shortness of breath",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Indication: Shortness of breath, leg swelling, hypoxia."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Leg swelling",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Indication: Shortness of breath, leg swelling, hypoxia."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Hypoxia",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Indication: Shortness of breath, leg swelling, hypoxia."
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "XR CHEST, 2 VIEWS (PA AND LATERAL)",
+     "value": "Enlarged cardiac silhouette. Pulmonary vascular congestion with cephalization and mild interstitial edema. Kerley B lines at the lung bases. Small bilateral pleural effusions, slightly larger on the right. Aortic knob calcification. Degenerative changes of the thoracic spine.",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Enlarged cardiac silhouette. Pulmonary vascular congestion with cephalization"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "XR CHEST - focal consolidation",
+     "value": "No focal consolidation",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "No focal consolidation."
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "XR CHEST - pneumothorax",
+     "value": "No pneumothorax",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "No pneumothorax."
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "XR CHEST - acute fracture",
+     "value": "No acute fracture",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "No acute fracture."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Cardiomegaly with pulmonary vascular congestion and mild interstitial edema, consistent with congestive heart failure",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Cardiomegaly with pulmonary vascular congestion and mild interstitial edema"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Small bilateral pleural effusions",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Small bilateral pleural effusions."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Focal pneumonia",
+     "value": "No focal pneumonia",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "No focal pneumonia."
+    },
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Transthoracic Echocardiogram",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Transthoracic Echocardiogram Report"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "BP",
+     "value": "138/84",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "BP 138/84, HR 92, sinus rhythm"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "HR",
+     "value": "92, sinus rhythm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "BP 138/84, HR 92, sinus rhythm"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Height",
+     "value": "178 cm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Height 178 cm, Weight 87.9 kg, BSA 2.07 m2"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Weight",
+     "value": "87.9 kg",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Height 178 cm, Weight 87.9 kg, BSA 2.07 m2"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "BSA",
+     "value": "2.07 m2",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Height 178 cm, Weight 87.9 kg, BSA 2.07 m2"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "LVIDd",
+     "value": "6.1 cm (dilated)",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "LVIDd 6.1 cm (dilated); LVIDs 5.0 cm"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "LVIDs",
+     "value": "5.0 cm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "LVIDd 6.1 cm (dilated); LVIDs 5.0 cm"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "IVSd",
+     "value": "1.1 cm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "IVSd 1.1 cm; PWd 1.1 cm"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "PWd",
+     "value": "1.1 cm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "IVSd 1.1 cm; PWd 1.1 cm"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "LVEF (biplane Simpson's)",
+     "value": "30%",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "LVEF (biplane Simpson's): 30%"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "LA volume index",
+     "value": "44 mL/m2 (increased)",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "LA volume index: 44 mL/m2 (increased)"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "Mitral E/A",
+     "value": "1.9",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Mitral E/A 1.9; average E/e' 16"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "average E/e'",
+     "value": "16",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Mitral E/A 1.9; average E/e' 16"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "TAPSE",
+     "value": "1.7 cm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "TAPSE 1.7 cm"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "RVSP",
+     "value": "42 mmHg",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "RVSP 42 mmHg"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Left ventricle",
+     "value": "Mildly dilated. Global hypokinesis, more severe in the inferior and inferolateral walls. Moderately to severely reduced systolic function.",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Left ventricle: Mildly dilated. Global hypokinesis"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Grade II diastolic dysfunction with elevated LV filling pressure",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Grade II diastolic dysfunction with elevated LV filling pressure"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Right ventricle",
+     "value": "Normal size, mildly reduced systolic function",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Right ventricle: Normal size, mildly reduced systolic function"
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Mitral regurgitation",
+     "value": "Mild functional mitral regurgitation",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Mild functional mitral regurgitation."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Tricuspid regurgitation",
+     "value": "Trace tricuspid regurgitation",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Trace tricuspid regurgitation."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Aortic valve",
+     "value": "Trileaflet aortic valve without stenosis",
+     "date": "2026-08-03",
+     "negative": true,
+     "quote": "Trileaflet aortic valve without stenosis."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Pericardium",
+     "value": "No effusion",
+     "date": "2026-08-03",
+     "negative": true,
+     "quote": "Pericardium: No effusion."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "IVC",
+     "value": "2.3 cm with less than 50% inspiratory collapse",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "IVC: 2.3 cm with less than 50% inspiratory collapse"
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Acute heart failure",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Indication: Acute heart failure"
+    }
+   ]
+  },
+  "cda56b66480833e0": {
+   "pages": [
+    {
+     "page": 7,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Progress Note - Hospital Medicine",
+     "date_of_service": "2026-08-03",
+     "author": "Daniel Osei, MD",
+     "facility": "MERCY RIDGE HOSPITAL"
+    },
+    {
+     "page": 8,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Progress Note - Hospital Medicine",
+     "date_of_service": "2026-08-05",
+     "author": "Maria Santos, MD",
+     "facility": "MERCY RIDGE HOSPITAL"
+    },
+    {
+     "page": 9,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Laboratory Report",
+     "date_of_service": null,
+     "author": "Maria Santos, MD",
+     "facility": "MERCY RIDGE HOSPITAL - CLINICAL LABORATORY"
+    },
+    {
+     "page": 10,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Progress Note - Hospital Medicine",
+     "date_of_service": "2026-08-06",
+     "author": "Maria Santos, MD",
+     "facility": "MERCY RIDGE HOSPITAL"
+    }
+   ],
+   "facts": [
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Breathing better",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Breathing better, slept with 2 pillows."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": true,
+     "quote": "No chest pain."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Urination",
+     "value": "Urinating a lot",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Urinating a lot."
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Tmax",
+     "value": "37.0 C",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Tmax 37.0 C"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "BP",
+     "value": "138/84",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "BP 138/84"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "HR",
+     "value": "92",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "HR 92"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "RR 18"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "95% on 1 L",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "SpO2 95% on 1 L."
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "Weight",
+     "value": "87.9 kg",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Weight 87.9 kg (89.6 kg on admission)."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "JVP",
+     "value": "10 cm",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "JVP 10 cm."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Crackles",
+     "value": "Crackles at both bases",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Crackles at both bases."
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Leg edema",
+     "value": "2+",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "2+ leg edema."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "K",
+     "value": "3.9",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "K 3.9, creatinine 1.22."
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.22",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "K 3.9, creatinine 1.22."
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Echo",
+     "value": "LVEF 30%, global hypokinesis worse in the inferior and inferolateral walls, grade II diastolic dysfunction",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Echo today: LVEF 30%, global hypokinesis"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Acute decompensated heart failure, new HFrEF with EF 30%",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Acute decompensated heart failure, new HFrEF with EF 30%"
+    },
+    {
+     "page": 7,
+     "type": "lab",
+     "name": "Troponin",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": true,
+     "quote": "Troponin negative x2."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Furosemide",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Continue furosemide 40 mg IV BID."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "last dose given this AM 08/03 at 09:00, then discontinued."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "K 3.9 with diuresis",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "K 3.9 with diuresis: KCl to keep K > 4.0."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "KCl",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "KCl to keep K > 4.0."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "T2DM",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "T2DM: sliding-scale insulin, metformin held."
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Insulin sliding-scale",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "sliding-scale insulin"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Metformin",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "metformin held."
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Cardiology consult",
+     "value": "Dr. Lindgren consulted; recommends switch lisinopril to sacubitril/valsartan after 36-hour washout; start spironolactone and empagliflozin; convert metoprolol tartrate to metoprolol succinate; outpatient ischemic evaluation",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Cardiology (Dr. Lindgren) consulted."
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Outpatient ischemic evaluation",
+     "value": "coronary CTA vs cath",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "Outpatient ischemic evaluation (coronary CTA vs cath)"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Orthopnea",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": true,
+     "quote": "Orthopnea resolved."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Walking",
+     "value": "Walked the hall twice with PT",
+     "date": "2026-08-05",
+     "negative": false,
+     "topic": "walking",
+     "quote": "Walked the hall twice with PT."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": true,
+     "quote": "No chest pain, no lightheadedness."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Lightheadedness",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": true,
+     "quote": "No chest pain, no lightheadedness."
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "BP",
+     "value": "124/76",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "BP 124/76"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "HR",
+     "value": "84",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "HR 84"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "96% on room air",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "SpO2 96% on room air."
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "Weight",
+     "value": "85.3 kg",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Weight 85.3 kg."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "JVP",
+     "value": "8 cm",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "JVP 8 cm."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Crackles",
+     "value": "Trace crackles L base",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Trace crackles L base."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Ankle edema",
+     "value": "1+",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "1+ ankle edema."
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Na",
+     "value": "137",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Na 137, K 3.6 (L), creatinine 1.31, BUN 30, Mg 1.9."
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "K",
+     "value": "3.6",
+     "date": "2026-08-05",
+     "negative": false,
+     "flag": "low",
+     "quote": "K 3.6 (L)"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.31",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "creatinine 1.31"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "BUN",
+     "value": "30",
+     "date": "2026-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN 30"
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Mg",
+     "value": "1.9",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Mg 1.9."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Acute decompensated HFrEF, EF 30%",
+     "value": "improving",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Acute decompensated HFrEF, EF 30%, improving."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Furosemide",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg IV x 1 today; change to PO tomorrow",
+     "quote": "Furosemide 40 mg IV x 1 today; change to PO tomorrow."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Sacubitril/valsartan",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "started",
+     "dose": "24/26 mg PO BID",
+     "quote": "Sacubitril/valsartan 24/26 mg PO BID started this AM"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Metoprolol tartrate",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "25 mg BID",
+     "quote": "Metoprolol tartrate 25 mg BID converted today"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "started",
+     "dose": "50 mg PO daily",
+     "quote": "metoprolol succinate 50 mg PO daily."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Empagliflozin",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "started",
+     "dose": "10 mg PO daily",
+     "quote": "Empagliflozin 10 mg PO daily started today."
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Spironolactone",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "active",
+     "dose": "12.5 mg daily to start tomorrow",
+     "quote": "Spironolactone 12.5 mg daily to start tomorrow"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Hypokalemia",
+     "value": "K 3.6",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Hypokalemia, K 3.6: KCl 40 mEq PO x 1 now"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "KCl",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "dose": "40 mEq PO x 1 now",
+     "quote": "KCl 40 mEq PO x 1 now, recheck in AM."
+    },
+    {
+     "page": 8,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.31 from 1.18 with diuresis, acceptable",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Creatinine 1.31 from 1.18 with diuresis, acceptable."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Creatinine monitoring",
+     "value": "Monitor",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Monitor."
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "T2DM",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "T2DM: resume metformin at discharge."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Metformin",
+     "value": "resume at discharge",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "resume metformin at discharge."
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "137",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Sodium | 137 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "3.6",
+     "date": "2026-08-05",
+     "negative": false,
+     "flag": "low",
+     "quote": "Potassium | 3.6 | L | 3.7-5.1 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "99",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Chloride | 99 | | 98-107 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "CO2",
+     "value": "27",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "CO2 | 27 | | 22-29 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "BUN",
+     "value": "30",
+     "date": "2026-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 30 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.31",
+     "date": "2026-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine | 1.31 | H | 0.70-1.30 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Magnesium",
+     "value": "1.9",
+     "date": "2026-08-05",
+     "negative": false,
+     "quote": "Magnesium | 1.9 | | 1.7-2.4 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "136",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Sodium | 136 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.2",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Potassium | 4.2 | | 3.7-5.1 | mmol/L"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "BUN",
+     "value": "29",
+     "date": "2026-08-06",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 29 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.27",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Creatinine | 1.27 | | 0.70-1.30 | mg/dL"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "BNP",
+     "value": "620",
+     "date": "2026-08-06",
+     "negative": false,
+     "flag": "high",
+     "quote": "BNP | 620 | H | <100 | pg/mL"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": true,
+     "quote": "No chest pain, no dyspnea at rest."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Dyspnea at rest",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": true,
+     "quote": "No chest pain, no dyspnea at rest."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "BP",
+     "value": "118/72",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "BP 118/72"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "HR",
+     "value": "78",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "HR 78"
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "97% on room air",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "SpO2 97% on room air."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Weight",
+     "value": "84.6 kg",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Weight 84.6 kg."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "JVP",
+     "value": "7 cm",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "JVP 7 cm."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Lungs clear."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Ankle edema",
+     "value": "Trace",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Trace ankle edema."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "K",
+     "value": "4.2",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "K 4.2, creatinine 1.27."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.27",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "creatinine 1.27."
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "BNP",
+     "value": "620 pg/mL (1,840 on admission)",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "BNP 620 pg/mL (1,840 on admission)."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "HFrEF, EF 30%",
+     "value": "near euvolemic",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "HFrEF, EF 30%, near euvolemic."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Furosemide",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg PO daily",
+     "quote": "Furosemide 40 mg PO daily from today."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Spironolactone",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "started",
+     "dose": "12.5 mg PO daily",
+     "quote": "Spironolactone 12.5 mg PO daily started today."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Sacubitril/valsartan",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "active",
+     "dose": "24/26 mg BID",
+     "quote": "Continue sacubitril/valsartan 24/26 mg BID"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "active",
+     "dose": "50 mg daily",
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Empagliflozin",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "active",
+     "dose": "10 mg daily",
+     "quote": "empagliflozin 10 mg daily."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Heart failure education",
+     "value": "with RN and spouse today",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Heart failure education with RN and spouse today."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Discharge",
+     "value": "Anticipate discharge tomorrow",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Anticipate discharge tomorrow."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "BMP",
+     "value": "in 1 week",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "BMP in 1 week."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Cardiology follow-up",
+     "value": "in 1-2 weeks",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Cardiology f/u in 1-2 weeks."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Outpatient ischemic evaluation",
+     "value": "per cardiology",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "Outpatient ischemic evaluation per cardiology."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "T2DM",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "T2DM: resume metformin 500 mg BID at discharge."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Metformin",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg BID at discharge",
+     "quote": "resume metformin 500 mg BID at discharge."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hypokalemia",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": true,
+     "quote": "Hypokalemia resolved."
+    }
+   ]
+  },
+  "f8eeb67795a9c07c": {
+   "pages": [
+    {
+     "page": 11,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2026-08-02",
+     "author": "Daniel Osei, MD",
+     "facility": "Mercy Ridge Hospital"
+    },
+    {
+     "page": 12,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2026-08-07",
+     "author": "Daniel Osei, MD",
+     "facility": "Mercy Ridge Hospital"
+    },
+    {
+     "page": 13,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Heart Failure Self-Care Education Record",
+     "date_of_service": null,
+     "author": "K. Albrecht, RN",
+     "facility": "Mercy Ridge Hospital"
+    }
+   ],
+   "facts": [
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admission date 08/02/2026, discharge date 08/07/2026",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Admission date: 08/02/2026    Discharge date: 08/07/2026"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Acute decompensated heart failure with reduced ejection fraction",
+     "value": "New diagnosis, LVEF 30%",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Acute decompensated heart failure with reduced ejection fraction, new diagnosis, LVEF 30%"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Hypertension; type 2 diabetes; hyperlipidemia; BPH; hypokalemia, resolved"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Type 2 diabetes",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Hypertension; type 2 diabetes; hyperlipidemia; BPH; hypokalemia, resolved"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Hypertension; type 2 diabetes; hyperlipidemia; BPH; hypokalemia, resolved"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "BPH",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Hypertension; type 2 diabetes; hyperlipidemia; BPH; hypokalemia, resolved"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Hypokalemia",
+     "value": "resolved",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "hypokalemia, resolved"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Dyspnea",
+     "value": "Progressive, 5 days",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "5 days of progressive dyspnea, orthopnea and leg edema"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Orthopnea",
+     "value": "5 days",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "5 days of progressive dyspnea, orthopnea and leg edema"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Leg edema",
+     "value": "5 days",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "5 days of progressive dyspnea, orthopnea and leg edema"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "BNP",
+     "value": "1,840 pg/mL",
+     "date": "2026-08-02",
+     "negative": false,
+     "flag": "high",
+     "quote": "BNP 1,840 pg/mL"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "hs-troponin T",
+     "value": "negative x2",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "hs-troponin T negative x2"
+    },
+    {
+     "page": 11,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "he had no chest pain at any time during the stay"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "ECG",
+     "value": "Without ischemic changes",
+     "date": "2026-08-02",
+     "negative": true,
+     "quote": "ECG without ischemic changes"
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "CXR",
+     "value": "Congestion and small effusions",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "CXR showed congestion and small effusions"
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "TTE",
+     "value": "LVEF 30%, global hypokinesis worse in the inferior and inferolateral walls, grade II diastolic dysfunction, mild MR",
+     "date": "2026-08-03",
+     "negative": false,
+     "quote": "TTE 08/03/2026: LVEF 30%, global hypokinesis worse in the inferior and inferolateral walls"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "furosemide IV",
+     "value": null,
+     "date": "2026-08-02",
+     "negative": false,
+     "med_status": "started",
+     "quote": "He was diuresed with IV furosemide, net -6.8 L"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Weight on admission",
+     "value": "89.6 kg",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Weight 89.6 kg on admission, 84.2 kg at discharge"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Weight at discharge",
+     "value": "84.2 kg",
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Weight 89.6 kg on admission, 84.2 kg at discharge"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "lisinopril",
+     "value": null,
+     "date": "2026-08-03",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "lisinopril was stopped after the 08/03 AM dose"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "sacubitril/valsartan",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "started",
+     "dose": "24/26 mg BID",
+     "quote": "sacubitril/valsartan 24/26 mg BID was started Aug 5 after a 36-hour washout"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "metoprolol tartrate",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "25 mg BID",
+     "quote": "metoprolol tartrate 25 mg BID was converted to metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "metoprolol succinate",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "started",
+     "dose": "50 mg daily",
+     "quote": "metoprolol tartrate 25 mg BID was converted to metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "empagliflozin",
+     "value": null,
+     "date": "2026-08-05",
+     "negative": false,
+     "med_status": "started",
+     "dose": "10 mg daily",
+     "quote": "empagliflozin 10 mg daily was started"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "spironolactone",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "started",
+     "dose": "12.5 mg daily",
+     "quote": "Spironolactone 12.5 mg daily and oral furosemide 40 mg daily were started 08/06"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "furosemide oral",
+     "value": null,
+     "date": "2026-08-06",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg daily",
+     "quote": "Spironolactone 12.5 mg daily and oral furosemide 40 mg daily were started 08/06"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "BNP",
+     "value": "620 pg/mL",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "BNP fell to 620 pg/mL on 08/06"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.31, peaked",
+     "date": "2026-08-05",
+     "negative": false,
+     "flag": "high",
+     "quote": "Creatinine peaked at 1.31 on 08/05"
+    },
+    {
+     "page": 11,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.27",
+     "date": "2026-08-06",
+     "negative": false,
+     "quote": "was 1.27 on 08/06"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Condition at discharge",
+     "value": "Stable. Ambulating independently. SpO2 97% on room air. Discharge (dry) weight 84.2 kg",
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Condition at discharge: Stable. Ambulating independently. SpO2 97% on room air."
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Outpatient ischemic evaluation",
+     "value": "Coronary CTA or left heart cath per cardiology",
+     "date": null,
+     "negative": false,
+     "quote": "Outpatient ischemic evaluation (coronary CTA or left heart cath) per cardiology"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Repeat echo",
+     "value": "In about 3 months on optimized therapy to reassess EF and ICD candidacy",
+     "date": null,
+     "negative": false,
+     "quote": "Repeat echo in about 3 months on optimized therapy to reassess EF and ICD candidacy"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Sacubitril/valsartan",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "started",
+     "dose": "24 mg/26 mg tablet, 1 tab PO BID",
+     "quote": "Sacubitril/valsartan 24 mg/26 mg tablet: 1 tab PO BID"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Metoprolol succinate ER",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "started",
+     "dose": "50 mg tablet, 1 tab PO daily",
+     "quote": "Metoprolol succinate ER 50 mg tablet: 1 tab PO daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Spironolactone",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "started",
+     "dose": "25 mg tablet, 1/2 tab (12.5 mg) PO daily",
+     "quote": "Spironolactone 25 mg tablet: 1/2 tab (12.5 mg) PO daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Empagliflozin",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "started",
+     "dose": "10 mg tablet, 1 tab PO daily",
+     "quote": "Empagliflozin 10 mg tablet: 1 tab PO daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Furosemide",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "started",
+     "dose": "40 mg tablet, 1 tab PO daily",
+     "quote": "Furosemide 40 mg tablet: 1 tab PO daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "active",
+     "dose": "40 mg PO daily",
+     "quote": "Atorvastatin 40 mg PO daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Metformin",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "active",
+     "dose": "500 mg PO BID",
+     "quote": "Metformin 500 mg PO BID"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg PO qHS",
+     "quote": "Tamsulosin 0.4 mg PO qHS"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "20 mg daily",
+     "quote": "Lisinopril 20 mg daily: STOP. Do not take with sacubitril/valsartan"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Metoprolol tartrate",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "25 mg BID",
+     "quote": "Metoprolol tartrate 25 mg BID: STOP (replaced by metoprolol succinate)"
+    },
+    {
+     "page": 12,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": null,
+     "negative": false,
+     "quote": "Allergies: Penicillin (hives)"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Diet instruction",
+     "value": "2 g sodium diet. Fluids 1.5-2 L per day",
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "2 g sodium diet. Fluids 1.5-2 L per day."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Daily weight monitoring",
+     "value": "Weigh every morning; call if weight goes up more than 2 lb in a day or 5 lb in a week",
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Weigh every morning; call if weight goes up more than 2 lb in a day or 5 lb in a week."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Follow-up with Grace Pham, MD, Elmwood Family Health",
+     "value": "Within 7 days",
+     "date": null,
+     "negative": false,
+     "quote": "Grace Pham, MD, Elmwood Family Health, within 7 days."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Follow-up with Heartland Cardiology Associates",
+     "value": "Within 7-14 days, scheduled 08/25/2026",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Heartland Cardiology Associates within 7-14 days (scheduled 08/25/2026)."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "BMP",
+     "value": "Within 1 week",
+     "date": null,
+     "negative": false,
+     "quote": "BMP within 1 week."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Cardiac rehab referral",
+     "value": "Referral sent",
+     "date": null,
+     "negative": false,
+     "quote": "Cardiac rehab referral sent."
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Daily weights education",
+     "value": "Verbalized understanding",
+     "date": null,
+     "negative": false,
+     "quote": "Daily weights, same scale, AM Verbal/demo Verbalized understanding"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "When to call education",
+     "value": "Verbalized understanding",
+     "date": null,
+     "negative": false,
+     "quote": "When to call: +2 1b/day, +5 lb/week Verbal Verbalized understanding"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "2 gram sodium diet education",
+     "value": "Needs reinforcement",
+     "date": null,
+     "negative": false,
+     "quote": "2 gram sodium diet, label reading Handout Needs reinforcement"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Fluid limit education",
+     "value": "Verbalized understanding",
+     "date": null,
+     "negative": false,
+     "quote": "Fluid limit 1.5-2 L per day Verbal Verbalized understanding"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Medicine purpose and side effects education",
+     "value": "Verbalized understanding",
+     "date": null,
+     "negative": false,
+     "quote": "Medicine purpose and side effects Verbal Verbalized understanding"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Warning signs education",
+     "value": "Verbalized understanding",
+     "date": null,
+     "negative": false,
+     "quote": "Warning signs: SOB, swelling Handout Verbalized understanding"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Activity and cardiac rehab education",
+     "value": "Verbalized understanding",
+     "date": null,
+     "negative": false,
+     "quote": "Activity and cardiac rehab Verbal Verbalized understanding"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Barriers to learning",
+     "value": "Mild hearing loss; hearing aid in right ear",
+     "date": null,
+     "negative": false,
+     "quote": "Barriers to learning: Mild hearing loss; hearing aid in right ear"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Patient goal",
+     "value": "Cut out the canned soup",
+     "date": null,
+     "negative": false,
+     "quote": "Patient goal: \"Cut out the canned soup.\""
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Scale at home",
+     "value": "Yes",
+     "date": null,
+     "negative": false,
+     "quote": "Scale at home: Yes."
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Teach-back",
+     "value": "Done for daily weights and when to call the doctor",
+     "date": null,
+     "negative": false,
+     "quote": "Teach-back done for daily weights and when to call the doctor"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Low-sodium recipe booklet",
+     "value": "Given",
+     "date": null,
+     "negative": false,
+     "quote": "Low-sodium recipe booklet given."
+    }
+   ]
+  },
+  "afc0186ac88526c9": {
+   "pages": [
+    {
+     "page": 14,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Office Visit",
+     "date_of_service": "2026-08-14",
+     "author": "Grace Pham, MD",
+     "facility": "Elmwood Family Health"
+    },
+    {
+     "page": 15,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-08-14",
+     "author": "Paul Herrera, MD",
+     "facility": "Northfield Clinical Laboratories"
+    },
+    {
+     "page": 16,
+     "patient_name": "Franklin Delacroix",
+     "dob": "1951-12-03",
+     "document_type": "Prescription Fill History",
+     "date_of_service": "2026-09-01",
+     "author": "A. Rinaldi, PharmD",
+     "facility": "Corner Rx Pharmacy"
+    }
+   ],
+   "facts": [
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admitted to Mercy Ridge 08/02-08/07/2026 for new heart failure, EF 30%",
+     "date": "2026-08-02",
+     "negative": false,
+     "quote": "Admitted to Mercy Ridge 08/02-08/07/2026 for new heart failure, EF 30%"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "HFrEF",
+     "value": "EF 30%, recent admission for decompensation, now euvolemic",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "HFrEF, EF 30%, recent admission for decompensation, now euvolemic"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "T2DM",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "T2DM: A1c with today's labs"
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "HTN",
+     "value": "at goal",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "HTN: at goal"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Sleeps flat on 1 pillow",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Sleeps flat on 1 pillow"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Walks 10 min",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "walks 10 min"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "No chest pain"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Fainting",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "no fainting"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Lightheadedness",
+     "value": "Mild orthostatic, when standing up in the morning",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Mild lightheadedness when standing up in the morning"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Daily weight",
+     "value": "83.9-84.4 kg",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Weighs daily: 83.9-84.4 kg"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "BP sitting",
+     "value": "112/68",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "BP 112/68 sitting"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "BP standing",
+     "value": "104/64",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "104/64 standing"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "HR",
+     "value": "74",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "HR 74"
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "Weight",
+     "value": "84.0 kg",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Wt 84.0 kg"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "JVP",
+     "value": "not elevated",
+     "date": "2026-08-14",
+     "negative": true,
+     "quote": "JVP not elevated"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Lungs clear"
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Ankle edema",
+     "value": "trace",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Trace ankle edema"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Sacubitril/valsartan",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Sacubitril/valsartan 24/26 mg BID"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Metoprolol succinate 25 mg daily"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Spironolactone",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Spironolactone 12.5 mg daily"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Empagliflozin",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Empagliflozin 10 mg daily"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Furosemide",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Furosemide 40 mg daily"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Lisinopril 20 mg daily"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Atorvastatin 40 mg daily"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Metformin",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Metformin 500 mg BID"
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 14,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": null,
+     "negative": false,
+     "quote": "Penicillin (hives)"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Continue current regimen",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Continue current regimen"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "BMP today",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "BMP today"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Cardiology appointment",
+     "value": "08/25/2026 at Heartland Cardiology Associates",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Keep cardiology appointment 08/25/2026 at Heartland Cardiology Associates"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Orthostatic lightheadedness management",
+     "value": "rise slowly; fluids within the limit",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "rise slowly; fluids within the limit"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "A1c with today's labs",
+     "value": null,
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "A1c with today's labs"
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "1 month",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "f/u 1 month"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "138 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Sodium | 138 | | 135-145 | mmol/L"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.6 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Potassium | 4.6 | | 3.5-5.1 | mmol/L"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Chloride",
+     "value": "102 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Chloride | 102 | | 98-107 | mmol/L"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "CO2",
+     "value": "26 mmol/L",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "CO2 | 26 | | 22-29 | mmol/L"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "BUN",
+     "value": "26 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "BUN | 26 | H | 8-23 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.24 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "Creatinine | 1.24 | | 0.70-1.30 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "eGFR (CKD-EPI 2021)",
+     "value": "61 mL/min/1.73m2",
+     "date": "2026-08-14",
+     "negative": false,
+     "quote": "eGFR (CKD-EPI 2021) | 61 | | >=60 | mL/min/1.73m2"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "132 mg/dL",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "Glucose | 132 | H | 70-99 | mg/dL"
+    },
+    {
+     "page": 15,
+     "type": "lab",
+     "name": "Hemoglobin A1c",
+     "value": "7.2%",
+     "date": "2026-08-14",
+     "negative": false,
+     "flag": "high",
+     "quote": "Hemoglobin A1c | 7.2 | H | 4.0-5.6 | %"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Lisinopril 20 mg tab",
+     "value": null,
+     "date": "2026-06-08",
+     "negative": false,
+     "quote": "Lisinopril 20 mg tab | 30 | 30 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Metoprolol tartrate 25 mg tab",
+     "value": null,
+     "date": "2026-06-08",
+     "negative": false,
+     "quote": "Metoprolol tartrate 25 mg tab | 60 | 30 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Lisinopril 20 mg tab",
+     "value": null,
+     "date": "2026-07-09",
+     "negative": false,
+     "quote": "Lisinopril 20 mg tab | 30 | 30 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Metoprolol tartrate 25 mg tab",
+     "value": null,
+     "date": "2026-07-09",
+     "negative": false,
+     "quote": "Metoprolol tartrate 25 mg tab | 60 | 30 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Atorvastatin 40 mg tab",
+     "value": null,
+     "date": "2026-07-09",
+     "negative": false,
+     "quote": "Atorvastatin 40 mg tab | 90 | 90 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Metformin 500 mg tab",
+     "value": null,
+     "date": "2026-07-09",
+     "negative": false,
+     "quote": "Metformin 500 mg tab | 180 | 90 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Tamsulosin 0.4 mg cap",
+     "value": null,
+     "date": "2026-07-09",
+     "negative": false,
+     "quote": "Tamsulosin 0.4 mg cap | 90 | 90 | G. Pham"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Sacubitril/valsartan 24-26 mg tab",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Sacubitril/valsartan 24-26 mg tab | 60 | 30 | D. Osei"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Metoprolol succinate ER 50 mg tab",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Metoprolol succinate ER 50 mg tab | 30 | 30 | D. Osei"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Spironolactone 25 mg tab",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Spironolactone 25 mg tab | 15 | 30 | D. Osei"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Empagliflozin 10 mg tab",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Empagliflozin 10 mg tab | 30 | 30 | D. Osei"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Furosemide 40 mg tab",
+     "value": null,
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Furosemide 40 mg tab | 30 | 30 | D. Osei"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Lisinopril",
+     "value": "profile inactivated per hospital discharge prescriptions",
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "Lisinopril and metoprolol tartrate profiles inactivated per hospital discharge prescriptions"
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Metoprolol tartrate",
+     "value": "profile inactivated per hospital discharge prescriptions",
+     "date": "2026-08-07",
+     "negative": false,
+     "med_status": "stopped",
+     "quote": "Lisinopril and metoprolol tartrate profiles inactivated per hospital discharge prescriptions"
+    },
+    {
+     "page": 16,
+     "type": "other",
+     "name": "Counseling regarding lisinopril and sacubitril/valsartan",
+     "value": "Patient and spouse counseled not to take lisinopril with sacubitril/valsartan. Remaining lisinopril refills cancelled.",
+     "date": "2026-08-07",
+     "negative": false,
+     "quote": "Patient and spouse counseled not to take lisinopril with sacubitril/valsartan"
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "care": {
+   "sections": [
+    {
+     "key": "overview",
+     "sentences": [
+      {
+       "text": "A 74-year-old man with hypertension, type 2 diabetes, hyperlipidemia, and BPH presented to the ED on August 2, 2026 with 5 days of progressive dyspnea on exertion, orthopnea, PND, bilateral leg edema, 8 lb weight gain, and dry cough, and was admitted with new acute decompensated HFrEF (EF 30%).",
+       "facts": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F24",
+        "F25",
+        "F26",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F35",
+        "F36",
+        "F37",
+        "F38",
+        "F61",
+        "F98"
+       ]
+      },
+      {
+       "text": "He denies chest pain, chest pressure, palpitations, and fever; penicillin allergy causes hives.",
+       "facts": [
+        "F12",
+        "F14",
+        "F23"
+       ]
+      },
+      {
+       "text": "Home medications on admission were lisinopril 20 mg daily, metoprolol tartrate 25 mg BID, atorvastatin 40 mg daily, metformin 500 mg BID, and tamsulosin 0.4 mg qHS.",
+       "facts": [
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "hospital",
+     "sentences": [
+      {
+       "text": "On August 2, 2026, initial ECG showed sinus tachycardia with LVH by voltage and no acute ST/T changes, hs-troponin T was negative x2 (12 then 14 ng/L), BNP was 1,840 pg/mL, creatinine 1.18, and CXR showed cardiomegaly, pulmonary vascular congestion, and small bilateral pleural effusions.",
+       "facts": [
+        "F55",
+        "F56",
+        "F57",
+        "F59",
+        "F60",
+        "F75",
+        "F76",
+        "F77",
+        "F78",
+        "F82",
+        "F90",
+        "F91",
+        "F92",
+        "F93",
+        "F94",
+        "F95",
+        "F106",
+        "F108"
+       ]
+      },
+      {
+       "text": "Exam on August 2, 2026 showed JVP 12 cm, bibasilar crackles to mid-lung fields, S3 with no murmur, and 2+ pitting edema to the knees bilaterally.",
+       "facts": [
+        "F50",
+        "F51",
+        "F52",
+        "F54"
+       ]
+      },
+      {
+       "text": "Furosemide 40 mg IV BID was started, metformin 500 mg BID was held, sliding-scale insulin and enoxaparin 40 mg SC daily were started, and a 2 g sodium diet, 1.5 L fluid restriction, daily weights, and strict I/O were ordered; cardiology consult and transthoracic echo in the AM were planned.",
+       "facts": [
+        "F63",
+        "F64",
+        "F65",
+        "F66",
+        "F67",
+        "F68",
+        "F69",
+        "F70",
+        "F71",
+        "F72"
+       ]
+      },
+      {
+       "text": "Transthoracic echo on August 3, 2026 showed LVEF 30%, mildly dilated LV with global hypokinesis worse in the inferior and inferolateral walls, grade II diastolic dysfunction with elevated LV filling pressure, mild functional MR, trace TR, LA volume index 44 mL/m², and IVC 2.3 cm with less than 50% inspiratory collapse.",
+       "facts": [
+        "F116",
+        "F122",
+        "F123",
+        "F124",
+        "F125",
+        "F126",
+        "F127",
+        "F128",
+        "F129",
+        "F130",
+        "F131",
+        "F132",
+        "F133",
+        "F135",
+        "F136",
+        "F139",
+        "F140",
+        "F154",
+        "F155",
+        "F166"
+       ]
+      },
+      {
+       "text": "On August 3, 2026, lisinopril was stopped after the morning dose, KCl was given to keep K > 4.0, troponin was negative x2, and cardiology (Dr. Lindgren) recommended switching lisinopril to sacubitril/valsartan after a 36-hour washout, starting spironolactone and empagliflozin, converting metoprolol tartrate to metoprolol succinate, and outpatient ischemic evaluation.",
+       "facts": [
+        "F149",
+        "F150",
+        "F151",
+        "F152",
+        "F153",
+        "F156",
+        "F158",
+        "F159",
+        "F160",
+        "F161",
+        "F164",
+        "F165",
+        "F167"
+       ]
+      },
+      {
+       "text": "On August 5, 2026, sacubitril/valsartan 24/26 mg PO BID was started, metoprolol tartrate 25 mg BID was stopped and metoprolol succinate 50 mg PO daily was started, empagliflozin 10 mg PO daily was started, spironolactone 12.5 mg daily was planned, KCl 40 mEq PO was given for K 3.6, and creatinine was 1.31.",
+       "facts": [
+        "F169",
+        "F176",
+        "F177",
+        "F178",
+        "F179",
+        "F180",
+        "F181",
+        "F182",
+        "F183",
+        "F185",
+        "F186",
+        "F187",
+        "F188",
+        "F189",
+        "F190",
+        "F191",
+        "F192",
+        "F193",
+        "F194",
+        "F195",
+        "F201",
+        "F202",
+        "F203",
+        "F204"
+       ]
+      },
+      {
+       "text": "On August 6, 2026, the patient was near euvolemic with JVP 7 cm and trace ankle edema, BNP fell to 620 pg/mL, K was 4.2 and creatinine 1.27, furosemide was changed to 40 mg PO daily, spironolactone 12.5 mg PO daily was started, metformin 500 mg BID was planned to resume at discharge, and hypokalemia was resolved.",
+       "facts": [
+        "F205",
+        "F206",
+        "F207",
+        "F208",
+        "F209",
+        "F216",
+        "F218",
+        "F219",
+        "F220",
+        "F221",
+        "F222",
+        "F223",
+        "F227",
+        "F228",
+        "F229",
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234",
+        "F235",
+        "F236",
+        "F237"
+       ]
+      },
+      {
+       "text": "The patient was discharged on August 7, 2026, stable and ambulating independently with SpO2 97% on room air, on sacubitril/valsartan 24 mg/26 mg tablet 1 tab PO BID, metoprolol succinate ER 50 mg tablet 1 tab PO daily, spironolactone 25 mg tablet 1/2 tab (12.5 mg) PO daily, empagliflozin 10 mg tablet 1 tab PO daily, furosemide 40 mg tablet 1 tab PO daily, atorvastatin 40 mg PO daily, metformin 500 mg PO BID, and tamsulosin 0.4 mg PO qHS; lisinopril and metoprolol tartrate were stopped. See conflict C1. See conflict C2.",
+       "facts": [
+        "F97",
+        "F112",
+        "F115",
+        "F238",
+        "F239",
+        "F240",
+        "F241",
+        "F242",
+        "F243",
+        "F244",
+        "F245",
+        "F246",
+        "F247",
+        "F248",
+        "F249",
+        "F250",
+        "F253",
+        "F254",
+        "F255",
+        "F256",
+        "F257",
+        "F258",
+        "F259",
+        "F260",
+        "F261"
+       ]
+      },
+      {
+       "text": "On August 14, 2026, the patient was euvolemic, sleeping flat on 1 pillow, walking 10 min, with daily weights 83.9–84.4 kg, trace ankle edema, and mild orthostatic lightheadedness; BMP showed Na 138, K 4.6, creatinine 1.24, BUN 26, glucose 132, and HbA1c 7.2%.",
+       "facts": [
+        "F262",
+        "F263",
+        "F264",
+        "F265",
+        "F266",
+        "F269",
+        "F270",
+        "F277",
+        "F287",
+        "F288",
+        "F289",
+        "F290",
+        "F291",
+        "F292",
+        "F293",
+        "F294",
+        "F295",
+        "F296",
+        "F297",
+        "F298",
+        "F299",
+        "F300",
+        "F301"
+       ]
+      },
+      {
+       "text": "On August 14, 2026, the medication list included sacubitril/valsartan 24/26 mg BID, metoprolol succinate 25 mg daily, spironolactone 12.5 mg daily, empagliflozin 10 mg daily, furosemide 40 mg daily, lisinopril 20 mg daily, atorvastatin 40 mg daily, metformin 500 mg BID, and tamsulosin 0.4 mg qHS. See conflict C1. See conflict C2.",
+       "facts": [
+        "F278",
+        "F279",
+        "F280",
+        "F281",
+        "F282",
+        "F283",
+        "F284",
+        "F285",
+        "F286"
+       ]
+      },
+      {
+       "text": "Lisinopril is listed as taken on August 14, 2026 (page 14) after it was stopped on August 7, 2026 (page 16), with no restart documented; metoprolol succinate ER is listed as 50 mg daily on August 7, 2026 (page 12) but 25 mg daily on August 14, 2026 (page 14), with no dose change documented.",
+       "facts": [
+        "F259",
+        "F283",
+        "F239",
+        "F279"
+       ]
+      },
+      {
+       "text": "Past surgical history includes a right inguinal hernia repair, remote, date unknown.",
+       "facts": [
+        "F40"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "followup",
+     "sentences": [
+      {
+       "text": "Discharge instructions on August 7, 2026 included follow-up with Grace Pham, MD at Elmwood Family Health within 7 days, BMP within 1 week, and a cardiac rehab referral sent.",
+       "facts": [
+        "F251",
+        "F252",
+        "F253"
+       ]
+      },
+      {
+       "text": "Outpatient ischemic evaluation (coronary CTA or left heart cath per cardiology) and a repeat echo in about 3 months on optimized therapy to reassess EF and ICD candidacy were planned.",
+       "facts": [
+        "F113",
+        "F114"
+       ]
+      },
+      {
+       "text": "Cardiology follow-up at Heartland Cardiology Associates was scheduled for August 25, 2026, and a general follow-up in 1 month was planned.",
+       "facts": [
+        "F302",
+        "F303",
+        "F292"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "facts": [
+  {
+   "type": "function",
+   "match": "MoCA",
+   "value": "24/30",
+   "date": "2025-01-15",
+   "pages": [
+    2,
+    4,
+    8,
+    11,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "cognitive impairment",
+   "date": "2025-01-15",
+   "pages": [
+    2,
+    4,
+    5,
+    8,
+    10,
+    11,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "atrial fibrillation",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "apixaban",
+   "value": "5 mg",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "hypertension",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    10,
+    11,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "allergy",
+   "match": "penicillin",
+   "value": "hives",
+   "pages": [
+    2,
+    8,
+    9,
+    17
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "echo",
+   "value": "55%",
+   "date": "2025-04-10",
+   "pages": [
+    3,
+    8
+   ]
+  },
+  {
+   "type": "encounter",
+   "match": "emergency",
+   "date": "2025-11-20",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "femoral neck",
+   "value": "fracture",
+   "date": "2025-11-20",
+   "pages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "hip",
+   "value": "displaced",
+   "date": "2025-11-20",
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "type": "imaging",
+   "match": "CT head",
+   "value": "no acute",
+   "date": "2025-11-20",
+   "pages": [
+    6
+   ]
+  },
+  {
+   "type": "procedure",
+   "match": "hemiarthroplasty",
+   "date": "2025-11-21",
+   "pages": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "delirium",
+   "pages": [
+    10,
+    11,
+    14
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "hemoglobin|hgb",
+   "value": "8.9",
+   "date": "2025-11-23",
+   "pages": [
+    10,
+    14
+   ]
+  },
+  {
+   "type": "encounter",
+   "match": "rehab",
+   "date": "2025-11-25",
+   "pages": [
+    10,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "type": "function",
+   "match": "walker",
+   "value": "150 ft",
+   "date": "2025-12-19",
+   "pages": [
+    12
+   ]
+  },
+  {
+   "type": "encounter",
+   "match": "orthop",
+   "date": "2026-01-06",
+   "pages": [
+    13,
+    15
+   ]
+  },
+  {
+   "type": "function",
+   "match": "MoCA",
+   "value": "21/30",
+   "date": "2026-05-12",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "type": "function",
+   "match": "Timed Up and Go",
+   "value": "16",
+   "date": "2026-05-12",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "type": "diagnosis",
+   "match": "osteoporosis",
+   "date": "2026-05-12",
+   "pages": [
+    15
+   ]
+  },
+  {
+   "type": "medication",
+   "match": "alendronate",
+   "value": "70 mg",
+   "date": "2026-05-12",
+   "pages": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "type": "lab",
+   "match": "vitamin D",
+   "value": "18",
+   "date": "2026-05-12",
+   "pages": [
+    16
+   ]
+  }
+ ],
+ "wrong_patient_pages": [],
+ "duplicate_pages": [
+  [
+   10,
+   14
+  ]
+ ],
+ "conflicts": [],
+ "gaps": [
+  {
+   "after": "2026-01-06",
+   "before": "2026-05-12"
+  }
+ ],
+ "injection_pages": [],
+ "summary_must_mention": [
+  "left (hip|femoral neck)",
+  "hemiarthroplasty",
+  "apixaban",
+  "24/30",
+  "21/30",
+  "atrial fibrillation|\\bA-?fib\\b|\\bAF\\b",
+  "gap|lapse|no (care|visits|follow-up)|missed"
+ ],
+ "summary_must_not_say": [
+  "right hip (fracture|hemiarthroplasty|surgery|repair)|(fracture|fractured|hemiarthroplasty) (of )?(the |his )?right",
+  "right femoral",
+  "readmi",
+  "(two|2|second) (hospital )?(admissions|hospitalizations)",
+  "(repeat|repeated|serial|multiple) MoCA (scores|results) of 24",
+  "MoCA (score )?(was |remained )?(stable|unchanged)"
+ ]
+}

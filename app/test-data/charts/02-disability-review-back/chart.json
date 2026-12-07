@@ -1,0 +1,14 @@
+{
+  "title": "Disability review: low back",
+  "description": "Long-term disability file for a warehouse worker with lumbar DDD and left L5 radiculopathy; tests conflicting same-day work restrictions, a duplicate faxed MRI page, a scanned EMG report and an FCE.",
+  "purpose": "review",
+  "patient": {
+    "name": "Gerald Pruitt",
+    "dob": "1974-02-11",
+    "sex": "male"
+  },
+  "scanned": [
+    4
+  ],
+  "accident_date": "2025-10-30"
+}

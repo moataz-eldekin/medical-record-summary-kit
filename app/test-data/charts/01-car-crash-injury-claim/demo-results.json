@@ -1,0 +1,3748 @@
+{
+ "chunks": {
+  "ba801f9d123ff881": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-11-18",
+     "author": "Records Paralegal, Hollis & Grant LLP",
+     "facility": "Hollis & Grant LLP"
+    },
+    {
+     "page": 2,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Office Visit - Progress Note",
+     "date_of_service": "2024-05-08",
+     "author": "Helen Okafor, MD (Family Medicine)",
+     "facility": "Northgate Family Medicine"
+    },
+    {
+     "page": 3,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Radiology Report",
+     "date_of_service": "2024-05-08",
+     "author": "Samuel Brandt, MD (Millbrook Radiology Group)",
+     "facility": "Northgate Family Medicine - Diagnostic Imaging"
+    },
+    {
+     "page": 4,
+     "patient_name": "ELLERY, MARCUS",
+     "dob": "1985-09-22",
+     "document_type": "Patient Registration Face Sheet - Emergency Department",
+     "date_of_service": "2026-03-14",
+     "author": "J. Tolliver",
+     "facility": "Riverside Regional Medical Center"
+    }
+   ],
+   "facts": [
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Neck pain and stiffness",
+     "value": "x 3 weeks, posterior neck, R > L, 5/10, worse turning head to the right and after long days at the computer",
+     "date": "2024-05-08",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "neck pain and stiffness x 3 weeks. Started after a weekend of yard work moving mulch."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Intermittent neck stiffness",
+     "value": "on and off for a few years, usually settles with rest",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "intermittent neck stiffness \"on and off for a few years,\" usually settles with rest"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Ache into R shoulder blade",
+     "value": "occasional, none into the arm or hand",
+     "date": "2024-05-08",
+     "side": "right",
+     "body_site": "shoulder blade",
+     "negative": false,
+     "quote": "Occasional ache into R shoulder blade, none into the arm or hand."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Trauma",
+     "value": null,
+     "date": "2024-05-08",
+     "negative": true,
+     "quote": "No trauma."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Weakness",
+     "value": null,
+     "date": "2024-05-08",
+     "negative": true,
+     "quote": "No weakness."
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Bowel or bladder change",
+     "value": null,
+     "date": "2024-05-08",
+     "negative": true,
+     "quote": "No bowel or bladder change."
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "BP",
+     "value": "128/80",
+     "date": "2024-05-08",
+     "negative": false,
+     "quote": "BP 128/80, HR 72."
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "HR",
+     "value": "72",
+     "date": "2024-05-08",
+     "negative": false,
+     "quote": "BP 128/80, HR 72."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Cervical spine tenderness",
+     "value": "tenderness R paraspinals C4-C7 and R upper trapezius",
+     "date": "2024-05-08",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "tenderness R paraspinals C4-C7 and R upper trapezius."
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Cervical spine rotation ROM",
+     "value": "rotation R 60 deg (limited by pain), L 75 deg",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "topic": "other",
+     "quote": "ROM: rotation R 60 deg (limited by pain), L 75 deg."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "negative bilaterally",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": true,
+     "quote": "Spurling negative bilaterally."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Strength upper extremities",
+     "value": "5/5 upper extremities",
+     "date": "2024-05-08",
+     "body_site": "upper extremities",
+     "negative": false,
+     "quote": "Strength 5/5 upper extremities."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Reflexes",
+     "value": "2+ and symmetric",
+     "date": "2024-05-08",
+     "body_site": "upper extremities",
+     "negative": false,
+     "quote": "Reflexes 2+ and symmetric."
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Sensation",
+     "value": "intact",
+     "date": "2024-05-08",
+     "negative": false,
+     "quote": "Sensation intact."
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Neck pain, chronic intermittent, with acute exacerbation",
+     "value": "Cervical strain; possible early cervical spondylosis",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Neck pain, chronic intermittent, with acute exacerbation. Cervical strain; possible early cervical spondylosis."
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Naproxen",
+     "value": null,
+     "date": "2024-05-08",
+     "negative": false,
+     "med_status": "started",
+     "dose": "500 mg PO BID with food x 14 days",
+     "quote": "Naproxen 500 mg PO BID with food x 14 days."
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": "OTC, partial relief",
+     "date": "2024-05-08",
+     "negative": false,
+     "med_status": "active",
+     "dose": "OTC",
+     "quote": "Has tried OTC ibuprofen with partial relief."
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Home stretching handout, ergonomic workstation review",
+     "value": null,
+     "date": "2024-05-08",
+     "negative": false,
+     "quote": "Home stretching handout, ergonomic workstation review."
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Consider PT if not improved in 4-6 weeks",
+     "value": null,
+     "date": "2024-05-08",
+     "negative": false,
+     "quote": "Consider PT if not improved in 4-6 weeks."
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "6 weeks or PRN",
+     "date": "2024-05-08",
+     "negative": false,
+     "quote": "f/u 6 weeks or PRN."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "XR CERVICAL SPINE, 3 VIEWS",
+     "value": "AP, LATERAL, OPEN-MOUTH ODONTOID",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "XR CERVICAL SPINE, 3 VIEWS (AP, LATERAL, OPEN-MOUTH ODONTOID)"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Cervical spine alignment",
+     "value": "Straightening of the normal cervical lordosis. No spondylolisthesis.",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": true,
+     "quote": "Straightening of the normal cervical lordosis. No spondylolisthesis."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Vertebral body heights",
+     "value": "Heights maintained. No fracture.",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": true,
+     "quote": "Heights maintained. No fracture."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Disc spaces C5-C6",
+     "value": "Mild disc space narrowing at C5-C6 with small anterior osteophytes. Remaining disc spaces preserved.",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Mild disc space narrowing at C5-C6 with small anterior osteophytes."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Odontoid",
+     "value": "Intact. Lateral masses of C1 align with C2.",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Odontoid: Intact. Lateral masses of C1 align with C2."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Prevertebral soft tissues",
+     "value": "Normal thickness.",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Prevertebral soft tissues: Normal thickness."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Mild degenerative disc disease at C5-C6",
+     "value": "with small anterior osteophytes",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Mild degenerative disc disease at C5-C6 with small anterior osteophytes."
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Straightening of the cervical lordosis",
+     "value": "may be positional or related to muscle spasm",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Straightening of the cervical lordosis, may be positional or related to muscle spasm."
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Acute osseous abnormality",
+     "value": "No acute osseous abnormality",
+     "date": "2024-05-08",
+     "body_site": "cervical spine",
+     "negative": true,
+     "quote": "No acute osseous abnormality."
+    },
+    {
+     "page": 4,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Arrival 03/14/2026 17:52, mode of arrival private vehicle (driven by spouse), visit type Emergency, financial class Auto / MVA",
+     "date": "2026-03-14",
+     "negative": false,
+     "quote": "Arrival Date/Time: 03/14/2026 17:52"
+    },
+    {
+     "page": 4,
+     "type": "function",
+     "name": "Employer",
+     "value": "Harlow Freight Logistics - Logistics Coordinator",
+     "date": "2026-03-14",
+     "negative": false,
+     "topic": "work_status",
+     "quote": "Employer: Harlow Freight Logistics - Logistics Coordinator"
+    }
+   ]
+  },
+  "98c3406fb3ecdeed": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Emergency Department Note",
+     "date_of_service": "2026-03-14",
+     "author": "Kevin Marsh, MD",
+     "facility": "Riverside Regional Medical Center"
+    },
+    {
+     "page": 6,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "CT Report",
+     "date_of_service": "2026-03-14",
+     "author": "Priya Venkataraman, MD",
+     "facility": "Riverside Regional Medical Center"
+    },
+    {
+     "page": 7,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Office Visit - Progress Note",
+     "date_of_service": "2026-03-18",
+     "author": "Helen Okafor, MD",
+     "facility": "Northgate Family Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Arrival 17:52, discharged home in stable condition at 21:15",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Date of Service: 03/14/2026 Arrival: 17:52"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Posterior neck pain",
+     "value": "7/10, worse with movement",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "quote": "posterior neck pain 7/10, worse with movement"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Frontal headache",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "head",
+     "negative": false,
+     "flag": null,
+     "quote": "a frontal headache"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Vomiting",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "Denies vomiting"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Vision change",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "Denies vomiting, vision change"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Numbness",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "numbness, tingling or weakness"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Tingling",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "numbness, tingling or weakness"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Weakness",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "numbness, tingling or weakness"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Loss of consciousness",
+     "value": "felt dazed briefly, no LOC",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "felt dazed briefly, no LOC"
+    },
+    {
+     "page": 5,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "Allergies: NKDA."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "BP",
+     "value": "142/88",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "BP 142/88"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "HR",
+     "value": "96",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "HR 96"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "RR",
+     "value": "16",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "RR 16"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "99% RA",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "SpO2 99% RA"
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "T",
+     "value": "36.8 C",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "T 36.8 C"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "GCS",
+     "value": "15",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "GCS 15"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Mental status",
+     "value": "A&O x3",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "A&O x3"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Midline tenderness",
+     "value": "at C5-C6 level",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "quote": "Midline tenderness at C5-C6 level"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Paraspinal spasm",
+     "value": "bilateral, R > L",
+     "date": "2026-03-14",
+     "side": "bilateral",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "quote": "bilateral paraspinal spasm, R > L"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "ROM",
+     "value": "limited by pain",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "quote": "ROM limited by pain"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Strength",
+     "value": "5/5 all extremities",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Strength 5/5 all extremities"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Sensation",
+     "value": "intact",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "sensation intact"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Reflexes",
+     "value": "symmetric",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "reflexes symmetric"
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Seatbelt sign",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "No seatbelt sign."
+    },
+    {
+     "page": 5,
+     "type": "exam",
+     "name": "Chest and abdomen",
+     "value": "non-tender",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "Chest and abdomen non-tender."
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "CT head without contrast",
+     "value": "no acute intracranial abnormality",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "head",
+     "negative": true,
+     "flag": null,
+     "quote": "CT head without contrast: no acute intracranial abnormality"
+    },
+    {
+     "page": 5,
+     "type": "imaging",
+     "name": "CT cervical spine",
+     "value": "no fracture or malalignment; mild degenerative change at C5-C6",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "quote": "no fracture or malalignment; mild degenerative change at C5-C6"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Ketorolac",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": "15 mg IM",
+     "topic": null,
+     "quote": "Ketorolac 15 mg IM given"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "improved to 4/10",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "pain improved to 4/10"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Acute cervical strain (whiplash injury) s/p MVC",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "quote": "Acute cervical strain (whiplash injury) s/p MVC"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Post-traumatic headache, no intracranial injury",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "head",
+     "negative": false,
+     "flag": null,
+     "quote": "Post-traumatic headache, no intracranial injury"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Cyclobenzaprine",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": "5 mg PO TID PRN, #15",
+     "topic": null,
+     "quote": "Cyclobenzaprine 5 mg PO TID PRN muscle spasm, #15"
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "started",
+     "dose": "600 mg PO q6h PRN, with food",
+     "topic": null,
+     "quote": "Ibuprofen 600 mg PO q6h PRN pain, with food"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Follow-up with PCP",
+     "value": "in 3-5 days",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "f/u with PCP in 3-5 days"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "CT head without contrast",
+     "value": "No intracranial hemorrhage, mass effect or midline shift. No skull fracture.",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "head",
+     "negative": true,
+     "flag": null,
+     "quote": "No intracranial hemorrhage, mass effect or midline shift"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "CT cervical spine without contrast",
+     "value": "No acute fracture. No subluxation. Mild disc space narrowing at C5-C6 with small anterior and posterior osteophytes and mild right uncovertebral hypertrophy, causing mild right neural foraminal narrowing.",
+     "date": "2026-03-14",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "quote": "No acute fracture. No subluxation."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "CT cervical spine without contrast",
+     "value": "Straightening of the cervical lordosis",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": "abnormal",
+     "quote": "Straightening of the cervical lordosis"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "CT cervical spine without contrast",
+     "value": "Mild degenerative changes at C5-C6, chronic in appearance",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "quote": "Mild degenerative changes at C5-C6, chronic in appearance"
+    },
+    {
+     "page": 7,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": "ED follow-up s/p MVC",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "ED f/u s/p MVC 3/14/26"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Posterior neck pain",
+     "value": "7/10, constant, radiating to R shoulder blade",
+     "date": "2026-03-18",
+     "side": "right",
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "quote": "posterior neck pain 7/10, constant, radiating"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Headaches",
+     "value": "daily, improving",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Daily headaches, improving"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Sleep",
+     "value": "sleeping poorly",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Sleeping poorly."
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Arm numbness",
+     "value": null,
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "No arm numbness or weakness"
+    },
+    {
+     "page": 7,
+     "type": "symptom",
+     "name": "Arm weakness",
+     "value": null,
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "quote": "No arm numbness or weakness"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Neck strain",
+     "value": "05/2024 treated with naproxen",
+     "date": null,
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "quote": "neck strain 05/2024 treated with naproxen"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "BP",
+     "value": "134/84",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "BP 134/84"
+    },
+    {
+     "page": 7,
+     "type": "vital",
+     "name": "HR",
+     "value": "80",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "HR 80"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Paraspinal and upper trapezius spasm",
+     "value": "R paraspinal and upper trapezius spasm, tender C5-C7",
+     "date": "2026-03-18",
+     "side": "right",
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "quote": "R paraspinal and upper trapezius spasm, tender C5-C7"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "ROM flexion",
+     "value": "30 deg",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "topic": "other",
+     "quote": "flexion 30 deg"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "ROM extension",
+     "value": "20 deg",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "topic": "other",
+     "quote": "extension 20 deg"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "ROM rotation",
+     "value": "R 40 deg, L 55 deg",
+     "date": "2026-03-18",
+     "side": "bilateral",
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "topic": "other",
+     "quote": "rotation R 40 deg, L 55 deg"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": null,
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": "neck",
+     "negative": true,
+     "flag": null,
+     "quote": "Spurling negative"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Strength",
+     "value": "5/5",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Strength 5/5"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "DTRs",
+     "value": "2+ symmetric",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "DTRs 2+ symmetric"
+    },
+    {
+     "page": 7,
+     "type": "exam",
+     "name": "Sensation",
+     "value": "intact",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Sensation intact"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Cervical strain s/p MVC",
+     "value": "acute",
+     "date": "2026-03-14",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "quote": "Cervical strain s/p MVC 03/14/2026, acute"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "600 mg TID PRN with food",
+     "topic": null,
+     "quote": "Continue ibuprofen 600 mg TID PRN with food"
+    },
+    {
+     "page": 7,
+     "type": "medication",
+     "name": "Cyclobenzaprine",
+     "value": null,
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "5 mg qHS PRN",
+     "topic": null,
+     "quote": "cyclobenzaprine 5 mg qHS PRN"
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Post-traumatic headache",
+     "value": "improving",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Post-traumatic headache, improving"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Work status",
+     "value": "off work through 03/22/2026",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "topic": "work_status",
+     "quote": "off work through 03/22/2026"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Work status",
+     "value": "May return 03/23/2026",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "topic": "work_status",
+     "quote": "May return 03/23/2026"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Driving restriction",
+     "value": "no driving for work while taking cyclobenzaprine",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "topic": "driving",
+     "quote": "no driving for work while taking cyclobenzaprine"
+    },
+    {
+     "page": 7,
+     "type": "function",
+     "name": "Computer breaks",
+     "value": "breaks from computer every hour",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "topic": "other",
+     "quote": "breaks from computer every hour"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Referral to Summit Physical Therapy",
+     "value": "eval and treat, 2x/wk x 6 wks",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "Referral to Summit Physical Therapy, eval and treat"
+    },
+    {
+     "page": 7,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "4 weeks or sooner PRN",
+     "date": "2026-03-18",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "quote": "f/u 4 weeks or sooner PRN"
+    }
+   ]
+  },
+  "163b42fb3cdc455a": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Physical Therapy Initial Evaluation",
+     "date_of_service": "2026-03-24",
+     "author": "Jason Whitfield, PT, DPT",
+     "facility": "Summit Physical Therapy"
+    },
+    {
+     "page": 9,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Physical Therapy Daily Note",
+     "date_of_service": "2026-04-07",
+     "author": "Jason Whitfield, PT, DPT",
+     "facility": "Summit Physical Therapy"
+    },
+    {
+     "page": 10,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Office Visit - Progress Note",
+     "date_of_service": "2026-04-15",
+     "author": "Helen Okafor, MD",
+     "facility": "Northgate Family Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "encounter",
+     "name": "Physical Therapy Initial Evaluation",
+     "value": null,
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Physical Therapy Initial Evaluation"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Cervical strain",
+     "value": "S13.4XXA",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Treatment Dx: Cervical strain s/p MVC 03/14/2026 (S13.4XXA)"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Whiplash-associated disorder grade II",
+     "value": "pain, reduced ROM, muscle guarding and impaired motor control",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Findings consistent with whiplash-associated disorder grade II"
+    },
+    {
+     "page": 8,
+     "type": "encounter",
+     "name": "Motor vehicle collision",
+     "value": "rear-end collision",
+     "date": "2026-03-14",
+     "negative": false,
+     "quote": "Neck pain since rear-end collision 3/14/26"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "6/10 at rest, 8/10 with sustained computer work and shoulder checks while driving",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Pain 6/10 at rest, 8/10 with sustained computer work and shoulder checks while driving"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Headaches",
+     "value": "3-4x/wk",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Headaches 3-4x/wk."
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Neck stiffness",
+     "value": "every now and then in past years, but nothing like this",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "\"neck stiffness every now and then\" in past years, but nothing like this"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Returned to work",
+     "value": "with difficulty",
+     "date": "2026-03-23",
+     "negative": false,
+     "quote": "Returned to work 03/23 with difficulty."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Posture",
+     "value": "forward head, rounded shoulders",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Posture: forward head, rounded shoulders."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Cervical AROM flexion",
+     "value": "32 deg",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "flexion 32 deg"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Cervical AROM extension",
+     "value": "22 deg",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "extension 22 deg"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Cervical AROM rotation",
+     "value": "42 deg",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "R rotation 42 deg"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Cervical AROM rotation",
+     "value": "58 deg",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "L rotation 58 deg"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Cervical AROM side bend",
+     "value": "20 deg",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "R side bend 20 deg"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Cervical AROM side bend",
+     "value": "30 deg",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "L side bend 30 deg"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Palpation",
+     "value": "hypertonicity R upper trapezius, levator scapulae, suboccipitals",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "hypertonicity R upper trapezius, levator scapulae, suboccipitals."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Deep neck flexor endurance",
+     "value": "12 sec (norm > 38 sec)",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Deep neck flexor endurance: 12 sec (norm > 38 sec)."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "UE myotomes",
+     "value": "5/5",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "UE myotomes 5/5."
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Dermatomes",
+     "value": "intact",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "dermatomes intact"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "ULTT1",
+     "value": "negative",
+     "date": "2026-03-24",
+     "negative": true,
+     "quote": "ULTT1 negative."
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "Neck Disability Index (NDI)",
+     "value": "42% (moderate disability)",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Neck Disability Index (NDI): 42% (moderate disability)."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Physical therapy plan of care",
+     "value": "2x/week x 6 weeks. Manual therapy, therapeutic exercise, neuromuscular re-education, home exercise program (HEP).",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "2x/week x 6 weeks. Manual therapy, therapeutic exercise, neuromuscular re-education, home exercise program (HEP)."
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Goals (6 wks)",
+     "value": "NDI < 20%; R rotation > 65 deg; tolerate 2 hrs of computer work with pain < 3/10",
+     "date": "2026-03-24",
+     "negative": false,
+     "quote": "Goals (6 wks): NDI < 20%; R rotation > 65 deg; tolerate 2 hrs of computer work with pain < 3/10."
+    },
+    {
+     "page": 9,
+     "type": "encounter",
+     "name": "Physical Therapy Daily Note",
+     "value": "Visit 5 of 12",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Physical Therapy Daily Note"
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "5/10 today",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Pain 5/10 today."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Headaches",
+     "value": "1-2x/wk",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Headaches down to 1-2x/wk."
+    },
+    {
+     "page": 9,
+     "type": "symptom",
+     "name": "Pins and needles",
+     "value": "intermittent, R forearm into thumb and index finger, worse after driving more than 30 min",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "intermittent pins and needles in the R forearm into the thumb and index finger"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Cervical AROM rotation",
+     "value": "50 deg",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "R rotation 50 deg"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Cervical AROM rotation",
+     "value": "62 deg",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "L rotation 62 deg"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive on R, reproducing forearm and thumb paresthesia",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Spurling test positive on R, reproducing forearm and thumb paresthesia."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "ULTT1 (median bias)",
+     "value": "positive R",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "ULTT1 (median bias) positive R."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Biceps reflex",
+     "value": "R 1+, L 2+",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Biceps reflex R 1+, L 2+."
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Grip dynamometer",
+     "value": "38 kg",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Grip dynamometer R 38 kg"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Grip dynamometer",
+     "value": "44 kg",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "L 44 kg."
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Manual therapy - soft tissue mobilization",
+     "value": "R upper trapezius and levator scapulae, 10 min; cervical PA glides C5-C7, grade II (97140)",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "soft tissue mobilization R upper trapezius and levator scapulae, 10 min"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Therapeutic exercise",
+     "value": "chin tucks, scapular retraction with band, thoracic extension over towel (97110)",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "chin tucks, scapular retraction with band, thoracic extension over towel"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Neuromuscular re-education",
+     "value": "deep neck flexor training with pressure biofeedback (97112)",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "deep neck flexor training with pressure biofeedback (97112)."
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "R upper extremity radicular signs in a C6 pattern",
+     "value": null,
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "New R upper extremity radicular signs in a C6 pattern."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "MD reassessment",
+     "value": "Recommend MD reassessment",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Recommend MD reassessment."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Progress update faxed to Dr. Okafor",
+     "value": "Progress update faxed to Dr. Okafor 04/07/2026",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Progress update faxed to Dr. Okafor 04/07/2026."
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "Next visit",
+     "value": "04/09/2026",
+     "date": "2026-04-07",
+     "negative": false,
+     "quote": "Next visit 04/09/2026."
+    },
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Office Visit - Progress Note",
+     "value": null,
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Office Visit - Progress Note"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Pins and needles",
+     "value": "R lateral forearm to thumb and index finger, intermittent, worse with driving and looking down",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "pins and needles in the R lateral forearm to the thumb and index finger"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "5/10",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Neck pain 5/10."
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Headaches",
+     "value": "occasional",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Headaches occasional."
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Work status",
+     "value": "Working full days but struggles by afternoon",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Working full days but struggles by afternoon."
+    },
+    {
+     "page": 10,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "128/82",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "BP 128/82."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive R",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Spurling positive R."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Biceps reflex",
+     "value": "1+ R, 2+ L",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Biceps reflex 1+ R, 2+ L"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Brachioradialis reflex",
+     "value": "1+ R",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "brachioradialis 1+ R."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Strength - R wrist extension",
+     "value": "4+/5",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "R wrist extension 4+/5"
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Strength - otherwise",
+     "value": "5/5",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "otherwise 5/5."
+    },
+    {
+     "page": 10,
+     "type": "exam",
+     "name": "Light touch",
+     "value": "decreased R thumb",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Decreased light touch R thumb."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Cervical radiculopathy",
+     "value": "R, likely C6, following MVC 03/14/2026, superimposed on known mild C5-C6 degenerative change",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Cervical radiculopathy, R, likely C6, following MVC 03/14/2026"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Mild C5-C6 degenerative change",
+     "value": "known; CT 3/14/26; XR 5/2024",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "known mild C5-C6 degenerative change (CT 3/14/26; XR 5/2024)."
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Cervical strain",
+     "value": "improving",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Cervical strain, improving."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "MRI cervical spine without contrast",
+     "value": "ordered",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "MRI cervical spine without contrast ordered."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Oral steroid taper",
+     "value": "Discussed; pt prefers to wait for MRI",
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Discussed oral steroid taper; pt prefers to wait for MRI."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Continue PT",
+     "value": null,
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "Continue PT."
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-04-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "600 mg TID PRN",
+     "quote": "Continue ibuprofen 600 mg TID PRN."
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Follow-up after MRI",
+     "value": null,
+     "date": "2026-04-15",
+     "negative": false,
+     "quote": "f/u after MRI."
+    }
+   ]
+  },
+  "fae5a18bb7bf15aa": {
+   "pages": [
+    {
+     "page": 11,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Magnetic Resonance Imaging Report",
+     "date_of_service": "2026-04-20",
+     "author": "Andrea Collins, MD",
+     "facility": "Lakeview Imaging Center"
+    },
+    {
+     "page": 12,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Physical Therapy Daily Note",
+     "date_of_service": "2026-04-28",
+     "author": "Jason Whitfield, PT, DPT",
+     "facility": "Summit Physical Therapy"
+    },
+    {
+     "page": 14,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Office Visit - Progress Note",
+     "date_of_service": "2026-08-11",
+     "author": "Helen Okafor, MD",
+     "facility": "Northgate Family Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine without contrast",
+     "value": "Mild straightening of the cervical lordosis. No listhesis.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Alignment: Mild straightening of the cervical lordosis. No listhesis."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine without contrast",
+     "value": "No fracture, marrow edema or suspicious lesion.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Marrow: No fracture, marrow edema or suspicious lesion."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine without contrast",
+     "value": "Normal caliber and signal.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Cord: Normal caliber and signal."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine without contrast",
+     "value": "No prevertebral edema. No ligamentous injury identified on STIR images.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No prevertebral edema. No ligamentous injury identified on STIR images."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine C2-C3 through C4-C5",
+     "value": "No significant disc bulge or stenosis.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "C2-C3 through C4-C5: No significant disc bulge or stenosis."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine C5-C6",
+     "value": "Disc desiccation with mild loss of disc height. Right paracentral and foraminal disc protrusion measuring 4 mm, with uncovertebral spurring. Moderate right neural foraminal stenosis with contact of the exiting right C6 nerve root. Mild central canal narrowing without cord compression. Left foramen patent.",
+     "date": "2026-04-20",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Right paracentral and foraminal disc protrusion measuring 4 mm, with uncovertebral spurring."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine C6-C7",
+     "value": "Mild disc desiccation and small central disc bulge. No significant canal or foraminal stenosis.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "C6-C7: Mild disc desiccation and small central disc bulge."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine C7-T1",
+     "value": "Unremarkable.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "C7-T1l: Unremarkable."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "C5-C6 right paracentral and foraminal disc protrusion with moderate right foraminal stenosis",
+     "value": "Contacting the exiting right C6 nerve root. Correlate with right C6 radicular symptoms.",
+     "date": "2026-04-20",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "C5-C6 right paracentral and foraminal disc protrusion with moderate right foraminal stenosis, contacting the exiting right C6 nerve root."
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Degenerative disc desiccation",
+     "value": "At C5-C6 and C6-C7.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Degenerative disc desiccation at C5-C6 and C6-C7."
+    },
+    {
+     "page": 11,
+     "type": "imaging",
+     "name": "MRI cervical spine without contrast",
+     "value": "No fracture, ligamentous injury or cord signal abnormality.",
+     "date": "2026-04-20",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No fracture, ligamentous injury or cord signal abnormality."
+    },
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Physical therapy visit",
+     "value": "Visit 10 of 12",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Date of Service: 04/28/2026    Visit 10 of 12"
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Pain",
+     "value": "4/10",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Pain 4/10."
+    },
+    {
+     "page": 12,
+     "type": "symptom",
+     "name": "Tingling",
+     "value": "Tingling in R thumb and index finger still daily, shorter episodes.",
+     "date": "2026-04-28",
+     "side": "right",
+     "body_site": "thumb and index finger",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Tingling in R thumb and index finger still daily, shorter episodes."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Cervical AROM right rotation",
+     "value": "58 deg",
+     "date": "2026-04-28",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Cervical AROM: R rotation 58 deg, L rotation 66 deg."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Cervical AROM left rotation",
+     "value": "66 deg",
+     "date": "2026-04-28",
+     "side": "left",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Cervical AROM: R rotation 58 deg, L rotation 66 deg."
+    },
+    {
+     "page": 12,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive R, milder than prior",
+     "date": "2026-04-28",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Spurling positive R, milder than prior."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Deep neck flexor endurance",
+     "value": "18 sec",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Deep neck flexor endurance 18 sec."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "NDI",
+     "value": "30%",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "NDI 30%."
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Manual therapy",
+     "value": "10 min (97140)",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Manual therapy 10 min (97140); therapeutic exercise and HEP progression with band rows and isometrics (97110)."
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Therapeutic exercise",
+     "value": "HEP progression with band rows and isometrics (97110)",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "therapeutic exercise and HEP progression with band rows and isometrics (97110)."
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "R arm radicular symptoms",
+     "value": "Persist",
+     "date": "2026-04-28",
+     "side": "right",
+     "body_site": "arm",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "R arm radicular symptoms persist. Goals not met."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "PT placed on hold",
+     "value": "At pt request. HEP updated and printed. New referral and authorization needed to resume.",
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Placed on hold at pt request. HEP updated and printed."
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Progress report faxed to Dr. Okafor",
+     "value": null,
+     "date": "2026-04-28",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Progress report faxed to Dr. Okafor."
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": "Progress note",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Date of Service: 08/11/2026"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "5-6/10 most days, flares to 8/10 after long drives",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "neck pain 5-6/10 most days, flares to 8/10 after long drives."
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "R arm tingling",
+     "value": "Into the thumb and index finger persists daily",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": "thumb and index finger",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "R arm tingling into the thumb and index finger persists daily"
+    },
+    {
+     "page": 14,
+     "type": "symptom",
+     "name": "Drops objects",
+     "value": "Occasionally drops objects with the R hand",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": "hand",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "occasionally drops objects with the R hand."
+    },
+    {
+     "page": 14,
+     "type": "function",
+     "name": "Missed work days",
+     "value": "Missed about 4 work days in July due to pain",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "work_status",
+     "quote": "Missed about 4 work days in July due to pain."
+    },
+    {
+     "page": 14,
+     "type": "medication",
+     "name": "ibuprofen",
+     "value": null,
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "600 mg 1-2x/day",
+     "topic": null,
+     "quote": "Using ibuprofen 600 mg 1-2x/day."
+    },
+    {
+     "page": 14,
+     "type": "vital",
+     "name": "BP",
+     "value": "130/84",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BP 130/84."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive R",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Spurling positive R."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Biceps reflex",
+     "value": "1+ R",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Biceps reflex 1+ R."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "R wrist extension",
+     "value": "4+/5",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": "wrist",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "R wrist extension 4+/5."
+    },
+    {
+     "page": 14,
+     "type": "exam",
+     "name": "Sensation",
+     "value": "Decreased sensation R thumb",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": "thumb",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Decreased sensation R thumb."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "R C6 cervical radiculopathy",
+     "value": "Persistent > 4 months. MRI 04/20/2026: C5-C6 right foraminal disc protrusion contacting the C6 root.",
+     "date": "2026-08-11",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "R C6 cervical radiculopathy, persistent > 4 months."
+    },
+    {
+     "page": 14,
+     "type": "diagnosis",
+     "name": "Chronic neck pain",
+     "value": "With history of intermittent neck pain before the MVC (visit 05/2024).",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Chronic neck pain, with history of intermittent neck pain before the MVC (visit 05/2024)."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Referral to Cascade Spine & Pain Associates",
+     "value": "For interventional evaluation",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Referral to Cascade Spine & Pain Associates for interventional evaluation."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "New PT referral",
+     "value": "To resume therapy at Summit PT",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "New PT referral to resume therapy at Summit PT."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "6 weeks",
+     "date": "2026-08-11",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "f/u 6 weeks."
+    },
+    {
+     "page": 14,
+     "type": "encounter",
+     "name": "Addendum phone call",
+     "value": "Called pt to review referral status. Appointment with Cascade Spine & Pain scheduled for 08/25/2026. Pt reports symptoms unchanged.",
+     "date": "2026-08-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Called pt to review referral status. Appointment with Cascade Spine & Pain scheduled for 08/25/2026."
+    },
+    {
+     "page": 14,
+     "type": "plan",
+     "name": "Appointment with Cascade Spine & Pain",
+     "value": "Scheduled for 08/25/2026",
+     "date": "2026-08-13",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Appointment with Cascade Spine & Pain scheduled for 08/25/2026."
+    }
+   ]
+  },
+  "f7490ea3f2b01be4": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "New Patient Consultation",
+     "date_of_service": "2026-08-25",
+     "author": "Victor Albright, MD",
+     "facility": "Cascade Spine & Pain Associates"
+    },
+    {
+     "page": 16,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Procedure Note",
+     "date_of_service": "2026-09-15",
+     "author": "Victor Albright, MD",
+     "facility": "Cascade Spine & Pain Associates - Ambulatory Procedure Suite"
+    },
+    {
+     "page": 17,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Follow-up Visit",
+     "date_of_service": "2026-10-06",
+     "author": "Victor Albright, MD",
+     "facility": "Cascade Spine & Pain Associates"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "New Patient Consultation",
+     "value": null,
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "New Patient Consultation"
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "6/10",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Pain now 6/10 neck, 5/10 arm."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "R arm paresthesia",
+     "value": "5/10",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Pain now 6/10 neck, 5/10 arm."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "Worse with driving, looking down and overhead reaching",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Worse with driving, looking down and overhead reaching."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "R arm tingling into thumb and index finger",
+     "value": "Began about 3 weeks after MVC",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "R arm tingling into the thumb and index finger began about 3 weeks later."
+    },
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "Motor vehicle collision",
+     "value": "Rear-ended while stopped",
+     "date": "2026-03-14",
+     "negative": false,
+     "quote": "40 y/o M rear-ended while stopped on 03/14/2026."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "From day of MVC",
+     "date": "2026-03-14",
+     "negative": false,
+     "quote": "Neck pain from that day"
+    },
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "Physical therapy",
+     "value": "10 visits, partial benefit, stopped 04/28",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "PT x 10 visits with partial benefit, stopped 04/28."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Cervical strain",
+     "value": "PCP visit 05/2024, XR showed mild C5-C6 degenerative disc disease",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "PCP visit 05/2024 for cervical strain, XR showed mild C5-C6 degenerative disc disease."
+    },
+    {
+     "page": 15,
+     "type": "imaging",
+     "name": "XR cervical spine",
+     "value": "Mild C5-C6 degenerative disc disease",
+     "date": null,
+     "negative": false,
+     "quote": "XR showed mild C5-C6 degenerative disc disease"
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "Ibuprofen",
+     "value": null,
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Ibuprofen 600 mg PRN."
+    },
+    {
+     "page": 15,
+     "type": "allergy",
+     "name": "NKDA",
+     "value": null,
+     "date": "2026-08-25",
+     "negative": true,
+     "quote": "Allergies: NKDA."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive R",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Spurling positive R."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "R biceps reflex",
+     "value": "1+",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "R biceps and brachioradialis reflexes 1+."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "R brachioradialis reflex",
+     "value": "1+",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "R biceps and brachioradialis reflexes 1+."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "R wrist extension strength",
+     "value": "4+/5",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "R wrist extension 4+/5."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Pinprick R thumb and index finger",
+     "value": "Decreased",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Decreased pinprick R thumb and index finger."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Hoffmann test",
+     "value": "negative",
+     "date": "2026-08-25",
+     "negative": true,
+     "quote": "Hoffmann negative."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Gait",
+     "value": "normal",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Gait normal."
+    },
+    {
+     "page": 15,
+     "type": "imaging",
+     "name": "MRI C-spine",
+     "value": "C5-C6 R paracentral and foraminal disc protrusion, moderate R foraminal stenosis, contact of exiting R C6 root",
+     "date": "2026-04-20",
+     "negative": false,
+     "quote": "C5-C6 R paracentral and foraminal disc protrusion, moderate R foraminal stenosis, contact of the exiting R C6 root."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Right C6 cervical radiculopathy due to C5-C6 disc protrusion",
+     "value": null,
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Right C6 cervical radiculopathy due to C5-C6 disc protrusion."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Cervical spondylosis at C5-C6",
+     "value": "pre-existing (documented 05/2024)",
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Cervical spondylosis at C5-C6, pre-existing (documented 05/2024)."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Cervicalgia",
+     "value": null,
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Cervicalgia."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Cervical interlaminar epidural steroid injection",
+     "value": "C7-T1, R paramedian approach",
+     "date": null,
+     "negative": false,
+     "quote": "Cervical interlaminar epidural steroid injection, C7-T1, R paramedian approach."
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "Gabapentin",
+     "value": null,
+     "date": "2026-08-25",
+     "negative": false,
+     "quote": "Gabapentin 300 mg PO qHS x 1 wk, then BID x 1 wk, then 300 mg TID."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Continue PT",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Continue PT. f/u 3 weeks after injection."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "3 weeks after injection",
+     "date": null,
+     "negative": false,
+     "quote": "f/u 3 weeks after injection."
+    },
+    {
+     "page": 16,
+     "type": "encounter",
+     "name": "Procedure Note",
+     "value": null,
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "Procedure Note"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Right C6 cervical radiculopathy; C5-C6 disc protrusion",
+     "value": "Pre-procedure diagnosis",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "Pre-procedure diagnosis: Right C6 cervical radiculopathy; C5-C6 disc protrusion."
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Right C6 cervical radiculopathy; C5-C6 disc protrusion",
+     "value": "Post-procedure diagnosis: Same",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "Post-procedure diagnosis: Same."
+    },
+    {
+     "page": 16,
+     "type": "procedure",
+     "name": "Cervical interlaminar epidural steroid injection",
+     "value": "C7-T1, right paramedian approach, under fluoroscopic guidance",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "Cervical interlaminar epidural steroid injection, C7-T1, right paramedian approach, under fluoroscopic guidance"
+    },
+    {
+     "page": 16,
+     "type": "procedure",
+     "name": "Local anesthesia",
+     "value": "1% lidocaine 3 mL to skin",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "1% lidocaine 3 mL to skin."
+    },
+    {
+     "page": 16,
+     "type": "procedure",
+     "name": "Epidurogram",
+     "value": "1 mL iohexol 240, epidural spread without vascular or intrathecal uptake",
+     "date": "2026-09-15",
+     "negative": true,
+     "quote": "Epidurogram with 1 mL iohexol 240 showed epidural spread without vascular or intrathecal uptake."
+    },
+    {
+     "page": 16,
+     "type": "medication",
+     "name": "Dexamethasone",
+     "value": null,
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "dexamethasone 10 mg (preservative-free) with 2 mL preservative-free normal saline."
+    },
+    {
+     "page": 16,
+     "type": "procedure",
+     "name": "EBL",
+     "value": "None",
+     "date": "2026-09-15",
+     "negative": true,
+     "quote": "EBL: None."
+    },
+    {
+     "page": 16,
+     "type": "procedure",
+     "name": "Complications",
+     "value": "None",
+     "date": "2026-09-15",
+     "negative": true,
+     "quote": "Complications: None."
+    },
+    {
+     "page": 16,
+     "type": "vital",
+     "name": "Pain score",
+     "value": "6/10 before, 3/10 after",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "Pain 6/10 before, 3/10 after."
+    },
+    {
+     "page": 16,
+     "type": "exam",
+     "name": "Neuro exam",
+     "value": "unchanged",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "Neuro exam unchanged."
+    },
+    {
+     "page": 16,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "3 weeks",
+     "date": "2026-09-15",
+     "negative": false,
+     "quote": "f/u: 3 weeks."
+    },
+    {
+     "page": 17,
+     "type": "encounter",
+     "name": "Follow-up Visit",
+     "value": null,
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Follow-up Visit"
+    },
+    {
+     "page": 17,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "50% relief for about 2 weeks, now partly returned, 5/10",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Neck pain 5/10."
+    },
+    {
+     "page": 17,
+     "type": "symptom",
+     "name": "Tingling R thumb",
+     "value": "Several times daily, less intense than before",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Tingling in R thumb several times daily, less intense than before."
+    },
+    {
+     "page": 17,
+     "type": "symptom",
+     "name": "Daytime drowsiness",
+     "value": "Mild",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "mild daytime drowsiness"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Gabapentin",
+     "value": null,
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Taking gabapentin 300 mg TID with mild daytime drowsiness."
+    },
+    {
+     "page": 17,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive R",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Spurling positive R."
+    },
+    {
+     "page": 17,
+     "type": "exam",
+     "name": "R biceps reflex",
+     "value": "1+",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "R biceps reflex 1+."
+    },
+    {
+     "page": 17,
+     "type": "exam",
+     "name": "R wrist extension strength",
+     "value": "5-/5",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "R wrist extension 5-/5."
+    },
+    {
+     "page": 17,
+     "type": "exam",
+     "name": "Pinprick R thumb",
+     "value": "Decreased",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Decreased pinprick R thumb."
+    },
+    {
+     "page": 17,
+     "type": "diagnosis",
+     "name": "Right C6 cervical radiculopathy",
+     "value": "partial and temporary response to ESI, ongoing symptoms",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Right C6 cervical radiculopathy, partial and temporary response to ESI."
+    },
+    {
+     "page": 17,
+     "type": "diagnosis",
+     "name": "Cervical spondylosis C5-C6",
+     "value": null,
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Cervical spondylosis C5-C6."
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Repeat ESI",
+     "value": "Consider if symptoms persist at 6-8 weeks",
+     "date": null,
+     "negative": false,
+     "quote": "Consider repeat ESI if symptoms persist at 6-8 weeks."
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Spine surgery referral",
+     "value": "If no lasting relief, discuss C5-C6 ACDF vs posterior foraminotomy",
+     "date": null,
+     "negative": false,
+     "quote": "refer to spine surgery to discuss C5-C6 ACDF vs posterior foraminotomy"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Gabapentin",
+     "value": null,
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "Continue gabapentin 300 mg TID."
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Resume PT",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Resume PT."
+    },
+    {
+     "page": 17,
+     "type": "function",
+     "name": "Work restrictions through 12/31/2026",
+     "value": "no lifting over 20 lb",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "no lifting over 20 lb"
+    },
+    {
+     "page": 17,
+     "type": "function",
+     "name": "Work restrictions through 12/31/2026",
+     "value": "no overhead work more than 15 min per hour",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "no overhead work more than 15 min per hour"
+    },
+    {
+     "page": 17,
+     "type": "function",
+     "name": "Work restrictions through 12/31/2026",
+     "value": "limit continuous driving to 60 min",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "limit continuous driving to 60 min"
+    },
+    {
+     "page": 17,
+     "type": "function",
+     "name": "Work restrictions through 12/31/2026",
+     "value": "micro-breaks from computer every 30 min",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "micro-breaks from computer every 30 min"
+    },
+    {
+     "page": 17,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "6 weeks",
+     "date": "2026-10-06",
+     "negative": false,
+     "quote": "f/u 6 weeks."
+    }
+   ]
+  },
+  "f3e2d7dd46529da3": {
+   "pages": [
+    {
+     "page": 18,
+     "patient_name": "Marcus Ellery",
+     "dob": "1985-09-22",
+     "document_type": "Physical Therapy Re-Evaluation",
+     "date_of_service": "2026-10-27",
+     "author": "Jason Whitfield, PT, DPT",
+     "facility": "SUMMIT PHYSICAL THERAPY"
+    }
+   ],
+   "facts": [
+    {
+     "page": 18,
+     "type": "encounter",
+     "name": "Physical therapy re-evaluation",
+     "value": "Returns after 6-month break, last PT visit 04/28/2026",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Returns after a 6-month break (last PT visit 04/28/2026)."
+    },
+    {
+     "page": 18,
+     "type": "procedure",
+     "name": "Cervical epidural steroid injection",
+     "value": "with partial relief",
+     "date": "2026-09-15",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "s/p cervical epidural steroid injection 09/15/2026 with partial relief."
+    },
+    {
+     "page": 18,
+     "type": "symptom",
+     "name": "Neck pain",
+     "value": "5/10",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "quote": "Neck pain 5/10."
+    },
+    {
+     "page": 18,
+     "type": "symptom",
+     "name": "Thumb and index finger tingling",
+     "value": "daily",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": "thumb and index finger",
+     "negative": false,
+     "quote": "R thumb and index finger tingling daily."
+    },
+    {
+     "page": 18,
+     "type": "function",
+     "name": "Difficulty lifting",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Difficulty lifting, reaching overhead and driving over 1 hr."
+    },
+    {
+     "page": 18,
+     "type": "function",
+     "name": "Difficulty reaching overhead",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Difficulty lifting, reaching overhead and driving over 1 hr."
+    },
+    {
+     "page": 18,
+     "type": "function",
+     "name": "Difficulty driving over 1 hr",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Difficulty lifting, reaching overhead and driving over 1 hr."
+    },
+    {
+     "page": 18,
+     "type": "medication",
+     "name": "gabapentin",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "med_status": "active",
+     "dose": "300 mg TID",
+     "quote": "Taking gabapentin 300 mg TID."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Cervical AROM flexion",
+     "value": "40 deg",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Cervical AROM: flexion 40 deg, extension 30 deg"
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Cervical AROM extension",
+     "value": "30 deg",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Cervical AROM: flexion 40 deg, extension 30 deg"
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Cervical AROM R rotation",
+     "value": "55 deg",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "R rotation 55 deg, L rotation 68 deg."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Cervical AROM L rotation",
+     "value": "68 deg",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "R rotation 55 deg, L rotation 68 deg."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Spurling test",
+     "value": "positive",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Spurling positive R."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Biceps reflex",
+     "value": "1+",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": null,
+     "negative": false,
+     "quote": "Biceps reflex R 1+."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Grip dynamometer",
+     "value": "40 kg",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": null,
+     "negative": false,
+     "quote": "Grip dynamometer R 40 kg, L 45 kg."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Grip dynamometer",
+     "value": "45 kg",
+     "date": "2026-10-27",
+     "side": "left",
+     "body_site": null,
+     "negative": false,
+     "quote": "Grip dynamometer R 40 kg, L 45 kg."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Deep neck flexor endurance",
+     "value": "20 sec",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": "neck",
+     "negative": false,
+     "quote": "Deep neck flexor endurance: 20 sec."
+    },
+    {
+     "page": 18,
+     "type": "function",
+     "name": "Neck Disability Index",
+     "value": "34%",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Neck Disability Index (NDI): 34%."
+    },
+    {
+     "page": 18,
+     "type": "diagnosis",
+     "name": "R C6 radicular symptoms",
+     "value": "Persistent, with cervical motor control deficits",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Persistent R C6 radicular symptoms with cervical motor control deficits."
+    },
+    {
+     "page": 18,
+     "type": "exam",
+     "name": "Cervical AROM R rotation regression",
+     "value": "58 deg on 04/28/2026, now 55 deg",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "R rotation has regressed since 04/28/2026 (58 deg, now 55 deg)"
+    },
+    {
+     "page": 18,
+     "type": "function",
+     "name": "NDI worsening",
+     "value": "worsened from 30% to 34% during break in care",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "NDI worsened from 30% to 34% during the break in care."
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Physical therapy plan",
+     "value": "2x/week x 8 weeks",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "2x/week x 8 weeks."
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Cervical traction trial",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Cervical traction trial, nerve gliding, deep neck flexor"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Nerve gliding",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Cervical traction trial, nerve gliding, deep neck flexor"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Deep neck flexor and scapular strengthening",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "deep neck flexor and scapular strengthening, work simulation"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Work simulation for driving and overhead tasks",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "work simulation for driving and overhead tasks, HEP."
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "HEP",
+     "value": null,
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "work simulation for driving and overhead tasks, HEP."
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Goal NDI < 20%",
+     "value": "NDI < 20% at 8 weeks",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "Goals (8 wks): NDI < 20%; R rotation > 65 deg;"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Goal R rotation > 65 deg",
+     "value": "R rotation > 65 deg at 8 weeks",
+     "date": "2026-10-27",
+     "side": "right",
+     "body_site": "cervical spine",
+     "negative": false,
+     "quote": "Goals (8 wks): NDI < 20%; R rotation > 65 deg;"
+    },
+    {
+     "page": 18,
+     "type": "plan",
+     "name": "Goal drive 90 min with tingling no more than 2/10",
+     "value": "drive 90 min with tingling no more than 2/10 at 8 weeks",
+     "date": "2026-10-27",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "quote": "drive 90 min with tingling no more than 2/10."
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "review": {
+   "sections": [
+    {
+     "key": "overview",
+     "sentences": [
+      {
+       "text": "The patient is a male who was 40 years old at the time of a rear-end motor vehicle collision on March 14, 2026, and 41 at the last record on October 27, 2026.",
+       "facts": [
+        "F72",
+        "F73",
+        "F30"
+       ]
+      },
+      {
+       "text": "Records span 18 pages from May 8, 2024 to October 27, 2026, covering a prior cervical strain episode, the MVC, emergency department treatment, and subsequent care for right C6 cervical radiculopathy.",
+       "facts": [
+        "F1",
+        "F61",
+        "F153"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "prior",
+     "sentences": [
+      {
+       "text": "On May 8, 2024, the patient reported 3 weeks of posterior neck pain and stiffness rated 5/10, right greater than left, worse with right head rotation and long computer days, plus intermittent neck stiffness on and off for a few years.",
+       "facts": [
+        "F1",
+        "F2"
+       ]
+      },
+      {
+       "text": "Examination showed right paraspinal tenderness C4-C7, right upper trapezius tenderness, and rotation limited to 60 degrees right and 75 degrees left.",
+       "facts": [
+        "F9",
+        "F10"
+       ]
+      },
+      {
+       "text": "Cervical spine radiographs showed no fracture, no spondylolisthesis, mild disc space narrowing at C5-C6 with small anterior osteophytes, and straightening of the cervical lordosis.",
+       "facts": [
+        "F21",
+        "F22",
+        "F23",
+        "F24"
+       ]
+      },
+      {
+       "text": "Diagnoses were chronic intermittent neck pain with acute exacerbation, cervical strain, possible early cervical spondylosis, and mild degenerative disc disease at C5-C6; naproxen 500 mg PO BID x 14 days was started and home stretching with ergonomic review were recommended.",
+       "facts": [
+        "F15",
+        "F16",
+        "F18",
+        "F27"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "sentences": [
+      {
+       "text": "On March 14, 2026, the patient presented to the emergency department after being rear-ended while stopped, reporting posterior neck pain 7/10 and a frontal headache, with GCS 15, midline tenderness at C5-C6, bilateral paraspinal spasm right greater than left, and ROM limited by pain.",
+       "facts": [
+        "F30",
+        "F32",
+        "F72",
+        "F73",
+        "F33",
+        "F34",
+        "F47",
+        "F49",
+        "F50",
+        "F51"
+       ]
+      },
+      {
+       "text": "CT head without contrast showed no acute intracranial abnormality, and CT cervical spine showed no fracture or malalignment with mild degenerative change at C5-C6 and straightening of the cervical lordosis.",
+       "facts": [
+        "F57",
+        "F58",
+        "F67",
+        "F68",
+        "F69",
+        "F70"
+       ]
+      },
+      {
+       "text": "Ketorolac 15 mg IM was given, pain improved to 4/10, and the patient was diagnosed with acute cervical strain and post-traumatic headache; cyclobenzaprine 5 mg PO TID PRN and ibuprofen 600 mg PO q6h PRN were started with PCP follow-up in 3-5 days.",
+       "facts": [
+        "F59",
+        "F60",
+        "F61",
+        "F62",
+        "F63",
+        "F64",
+        "F65"
+       ]
+      },
+      {
+       "text": "On March 14, 2026, the patient denied prior neck problems or injuries; however, records from May 8, 2024 document neck pain and stiffness x 3 weeks, intermittent neck stiffness on and off for a few years, and chronic intermittent neck pain with acute exacerbation. See conflict C2.",
+       "facts": [
+        "F66",
+        "F1",
+        "F2",
+        "F15"
+       ]
+      },
+      {
+       "text": "There was a 675-day gap with no visit between May 8, 2024 and March 14, 2026.",
+       "facts": [
+        "F1",
+        "F30"
+       ]
+      },
+      {
+       "text": "On March 18, 2026, at an ED follow-up visit, the patient reported right posterior neck pain 7/10 radiating to the right shoulder blade, daily improving headaches, and poor sleep, with right paraspinal and upper trapezius spasm and tender C5-C7.",
+       "facts": [
+        "F75",
+        "F76",
+        "F77",
+        "F78",
+        "F84"
+       ]
+      },
+      {
+       "text": "Ibuprofen 600 mg TID PRN and cyclobenzaprine 5 mg qHS PRN were continued, PT was referred, work status was off through March 22 with return March 23, and no driving for work while taking cyclobenzaprine.",
+       "facts": [
+        "F92",
+        "F93",
+        "F95",
+        "F96",
+        "F97",
+        "F99"
+       ]
+      },
+      {
+       "text": "The patient returned to work on March 23, 2026 with difficulty, and on March 24, 2026, PT initial evaluation diagnosed cervical strain and whiplash-associated disorder grade II with pain 6/10 at rest, 8/10 with computer work and driving, headaches 3-4x/week, and NDI 42%.",
+       "facts": [
+        "F101",
+        "F102",
+        "F103",
+        "F104",
+        "F105",
+        "F106",
+        "F120"
+       ]
+      },
+      {
+       "text": "On April 7, 2026, PT visit 5 of 12 recorded pain 5/10, headaches down to 1-2x/week, new intermittent right forearm pins and needles into the thumb and index finger, positive right Spurling test, positive right ULTT1, and right biceps reflex 1+.",
+       "facts": [
+        "F123",
+        "F124",
+        "F125",
+        "F126",
+        "F129",
+        "F130",
+        "F131"
+       ]
+      },
+      {
+       "text": "PT diagnosed new right upper extremity radicular signs in a C6 pattern and recommended MD reassessment; a progress update was faxed to Dr. Okafor on April 7, 2026.",
+       "facts": [
+        "F137",
+        "F138",
+        "F139"
+       ]
+      },
+      {
+       "text": "On April 15, 2026, at an office visit, the patient reported right lateral forearm paresthesia to the thumb and index finger, neck pain 5/10, and occasional headaches, with positive right Spurling, right biceps and brachioradialis reflexes 1+, right wrist extension 4+/5, and decreased light touch right thumb.",
+       "facts": [
+        "F141",
+        "F142",
+        "F143",
+        "F144",
+        "F147",
+        "F148",
+        "F149",
+        "F150",
+        "F152"
+       ]
+      },
+      {
+       "text": "Diagnosis was right C6 cervical radiculopathy following the MVC superimposed on known mild C5-C6 degenerative change, with cervical strain improving; MRI cervical spine without contrast was ordered, an oral steroid taper was discussed but deferred, and PT was continued.",
+       "facts": [
+        "F153",
+        "F154",
+        "F155",
+        "F156",
+        "F157",
+        "F158"
+       ]
+      },
+      {
+       "text": "MRI cervical spine without contrast on April 20, 2026 showed no fracture, no ligamentous injury, no cord signal abnormality, a right paracentral and foraminal disc protrusion at C5-C6 measuring 4 mm with moderate right foraminal stenosis contacting the exiting right C6 nerve root, and degenerative disc desiccation at C5-C6 and C6-C7.",
+       "facts": [
+        "F161",
+        "F162",
+        "F163",
+        "F164",
+        "F166",
+        "F167",
+        "F168",
+        "F169",
+        "F170",
+        "F171"
+       ]
+      },
+      {
+       "text": "On April 28, 2026, PT visit 10 of 12 recorded pain 4/10, daily right thumb and index finger tingling with shorter episodes, positive right Spurling milder than prior, NDI 30%, and persistent right arm radicular symptoms with goals not met.",
+       "facts": [
+        "F173",
+        "F174",
+        "F175",
+        "F178",
+        "F180",
+        "F183"
+       ]
+      },
+      {
+       "text": "PT was placed on hold at the patient's request with HEP updated, and a progress report was faxed to Dr. Okafor.",
+       "facts": [
+        "F184",
+        "F185"
+       ]
+      },
+      {
+       "text": "There was a 105-day gap with no visit between April 28, 2026 and August 11, 2026.",
+       "facts": [
+        "F173",
+        "F186"
+       ]
+      },
+      {
+       "text": "On August 11, 2026, the patient reported neck pain 5-6/10 most days flaring to 8/10 after long drives, daily right arm tingling into the thumb and index finger, occasionally dropping objects with the right hand, and about 4 missed work days in July.",
+       "facts": [
+        "F186",
+        "F187",
+        "F188",
+        "F189",
+        "F190"
+       ]
+      },
+      {
+       "text": "Exam showed positive right Spurling, right biceps reflex 1+, right wrist extension 4+/5, and decreased sensation right thumb; diagnoses were persistent right C6 cervical radiculopathy and chronic neck pain with history of intermittent neck pain before the MVC.",
+       "facts": [
+        "F193",
+        "F194",
+        "F195",
+        "F196",
+        "F197",
+        "F198"
+       ]
+      },
+      {
+       "text": "Referral was made to Cascade Spine & Pain Associates for interventional evaluation, a new PT referral was issued to resume therapy, and follow-up was set for 6 weeks.",
+       "facts": [
+        "F199",
+        "F200",
+        "F201"
+       ]
+      },
+      {
+       "text": "On August 13, 2026, a phone call confirmed an appointment with Cascade Spine & Pain scheduled for August 25, 2026, with the patient reporting symptoms unchanged.",
+       "facts": [
+        "F202",
+        "F203"
+       ]
+      },
+      {
+       "text": "On August 25, 2026, at a new patient consultation, the patient reported neck pain 6/10 and right arm paresthesia 5/10, worse with driving, looking down, and overhead reaching, with right arm tingling into the thumb and index finger beginning about 3 weeks after the MVC.",
+       "facts": [
+        "F204",
+        "F205",
+        "F206",
+        "F207",
+        "F208"
+       ]
+      },
+      {
+       "text": "The record noted 10 PT visits with partial benefit, stopped April 28, and exam showed positive right Spurling, right biceps and brachioradialis reflexes 1+, right wrist extension 4+/5, and decreased pinprick right thumb and index finger.",
+       "facts": [
+        "F209",
+        "F214",
+        "F215",
+        "F216",
+        "F217",
+        "F218"
+       ]
+      },
+      {
+       "text": "Diagnoses were right C6 cervical radiculopathy due to C5-C6 disc protrusion, pre-existing cervical spondylosis at C5-C6 documented May 2024, and cervicalgia; plans included a cervical interlaminar epidural steroid injection at C7-T1 right paramedian approach, gabapentin 300 mg PO qHS with a titration schedule, and continuation of PT.",
+       "facts": [
+        "F221",
+        "F222",
+        "F223",
+        "F224",
+        "F225",
+        "F226"
+       ]
+      },
+      {
+       "text": "On September 15, 2026, a cervical interlaminar epidural steroid injection at C7-T1 right paramedian approach was performed under fluoroscopic guidance with 1% lidocaine local anesthesia, an epidurogram showing epidural spread without vascular or intrathecal uptake, and dexamethasone 10 mg administered, with no EBL, no complications, and neuro exam unchanged.",
+       "facts": [
+        "F228",
+        "F229",
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234",
+        "F235",
+        "F236",
+        "F238"
+       ]
+      },
+      {
+       "text": "On October 6, 2026, follow-up showed 50% neck pain relief for about 2 weeks that partly returned to 5/10, right thumb tingling several times daily less intense than before, and mild daytime drowsiness on gabapentin 300 mg TID.",
+       "facts": [
+        "F241",
+        "F242",
+        "F243",
+        "F244",
+        "F245"
+       ]
+      },
+      {
+       "text": "Exam showed positive right Spurling, right biceps reflex 1+, right wrist extension 5-/5, and decreased pinprick right thumb; diagnoses were right C6 cervical radiculopathy with partial and temporary response to ESI and cervical spondylosis C5-C6.",
+       "facts": [
+        "F246",
+        "F247",
+        "F248",
+        "F249",
+        "F250",
+        "F251"
+       ]
+      },
+      {
+       "text": "Plans included considering repeat ESI if symptoms persist at 6-8 weeks, spine surgery referral to discuss C5-C6 ACDF vs posterior foraminotomy if no lasting relief, resuming PT, and work restrictions through December 31, 2026 limiting lifting to 20 lb, overhead work to 15 min per hour, continuous driving to 60 min, and computer micro-breaks every 30 min.",
+       "facts": [
+        "F252",
+        "F253",
+        "F254",
+        "F255",
+        "F256",
+        "F257",
+        "F258",
+        "F259"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "current",
+     "sentences": [
+      {
+       "text": "On October 27, 2026, PT re-evaluation after a 6-month break recorded neck pain 5/10, daily right thumb and index finger tingling, difficulty lifting, reaching overhead, and driving over 1 hour, and gabapentin 300 mg TID.",
+       "facts": [
+        "F260",
+        "F261",
+        "F262",
+        "F263",
+        "F264",
+        "F265",
+        "F266"
+       ]
+      },
+      {
+       "text": "Exam showed right Spurling positive, right biceps reflex 1+, grip dynamometer right 40 kg and left 45 kg, deep neck flexor endurance 20 sec, NDI 34%, and right rotation regressed from 58 degrees on April 28, 2026 to 55 degrees.",
+       "facts": [
+        "F271",
+        "F272",
+        "F273",
+        "F274",
+        "F275",
+        "F276",
+        "F278"
+       ]
+      },
+      {
+       "text": "Diagnosis was persistent right C6 radicular symptoms with cervical motor control deficits and NDI worsened from 30% to 34% during the break in care; the PT plan is 2x/week x 8 weeks with cervical traction trial, nerve gliding, deep neck flexor and scapular strengthening, work simulation, and HEP, with goals of NDI below 20%, right rotation above 65 degrees, and driving 90 minutes with tingling no more than 2/10.",
+       "facts": [
+        "F277",
+        "F279",
+        "F280",
+        "F281",
+        "F282",
+        "F283",
+        "F284",
+        "F285",
+        "F286",
+        "F287",
+        "F288"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

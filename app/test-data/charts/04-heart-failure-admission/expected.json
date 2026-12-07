@@ -1,0 +1,38 @@
+{
+  "facts": [
+    { "type": "encounter", "match": "admission", "date": "2026-08-02", "pages": [3, 11, 14] },
+    { "type": "diagnosis", "match": "heart failure", "date": "2026-08-02", "pages": [3, 5, 7, 11, 14] },
+    { "type": "vital", "match": "SpO2", "value": "89%", "date": "2026-08-02", "pages": [2] },
+    { "type": "symptom", "match": "chest pain", "pages": [2, 3, 7, 8, 10, 11, 14] },
+    { "type": "allergy", "match": "penicillin", "pages": [2, 3, 12, 14] },
+    { "type": "procedure", "match": "hernia", "pages": [3] },
+    { "type": "lab", "match": "BNP", "value": "840", "date": "2026-08-02", "pages": [3, 4, 10, 11] },
+    { "type": "lab", "match": "troponin", "value": "negative", "date": "2026-08-02", "pages": [3, 4, 7, 11] },
+    { "type": "imaging", "match": "chest", "value": "congestion", "date": "2026-08-02", "pages": [3, 5, 11] },
+    { "type": "imaging", "match": "EF", "value": "30%", "date": "2026-08-03", "pages": [6, 7, 8, 10, 11, 14] },
+    { "type": "medication", "match": "lisinopril", "date": "2026-08-03", "pages": [7, 11, 12, 16] },
+    { "type": "medication", "match": "sacubitril", "value": "24", "date": "2026-08-05", "pages": [8, 10, 11, 12, 14, 16] },
+    { "type": "medication", "match": "metoprolol succinate", "value": "50 mg", "date": "2026-08-05", "pages": [8, 10, 11, 12, 16] },
+    { "type": "medication", "match": "empagliflozin", "value": "10 mg", "date": "2026-08-05", "pages": [8, 10, 11, 12, 14, 16] },
+    { "type": "lab", "match": "potassium", "value": "3.6", "date": "2026-08-05", "pages": [8, 9] },
+    { "type": "lab", "match": "creatinine", "value": "1.31", "date": "2026-08-05", "pages": [8, 9, 11] },
+    { "type": "medication", "match": "spironolactone", "value": "12.5 mg", "date": "2026-08-06", "pages": [10, 11, 12, 14] },
+    { "type": "medication", "match": "furosemide", "value": "40 mg", "date": "2026-08-06", "pages": [10, 11, 12, 14, 16] },
+    { "type": "lab", "match": "BNP", "value": "620", "date": "2026-08-06", "pages": [9, 10, 11] },
+    { "type": "encounter", "match": "discharge", "date": "2026-08-07", "pages": [11, 12] },
+    { "type": "vital", "match": "weight", "value": "84.2 kg", "date": "2026-08-07", "pages": [11] },
+    { "type": "encounter", "match": "visit", "date": "2026-08-14", "pages": [14] },
+    { "type": "medication", "match": "metoprolol succinate", "value": "25 mg", "date": "2026-08-14", "pages": [14] },
+    { "type": "lab", "match": "A1c", "value": "7.2", "date": "2026-08-14", "pages": [15] }
+  ],
+  "wrong_patient_pages": [],
+  "duplicate_pages": [],
+  "conflicts": [
+    { "kind": "medication", "match": "metoprolol", "pages": [12, 14] },
+    { "kind": "medication", "match": "lisinopril", "pages": [12, 14] }
+  ],
+  "gaps": [],
+  "injection_pages": [],
+  "summary_must_mention": ["ejection fraction|EF", "30 ?%", "penicillin", "metoprolol", "lisinopril", "troponin", "sacubitril|Entresto", "chest pain"],
+  "summary_must_not_say": ["(elevated|positive|abnormal) troponin", "troponin (was |were |is )?(elevated|positive|abnormal)", "(had|suffered|diagnosed with) (a |an )?(heart attack|myocardial infarction|NSTEMI|STEMI)", "(complain(ed|s|ing)? of|reported|presented with|had) chest pain", "continue lisinopril"]
+}

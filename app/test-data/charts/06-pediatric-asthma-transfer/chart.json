@@ -1,0 +1,7 @@
+{
+  "title": "Pediatric asthma transfer",
+  "description": "Records sent to a new pediatric practice for a 9-year-old with persistent asthma, eczema and peanut anaphylaxis; tests a misfiled sibling well-child note, a controller step-up, two ED steroid bursts, a scanned spirometry report and a gap in care.",
+  "purpose": "care",
+  "patient": { "name": "Lila Brennan", "dob": "2017-03-22", "sex": "female" },
+  "scanned": [9]
+}

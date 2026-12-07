@@ -1,0 +1,4112 @@
+{
+ "chunks": {
+  "adbf6ae39b09cdcf": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Fax cover sheet",
+     "date_of_service": "2026-06-02",
+     "author": "Medical Records, Ridgeway Internal Medicine",
+     "facility": "Ridgeway Internal Medicine"
+    },
+    {
+     "page": 2,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Annual Physical Examination",
+     "date_of_service": "2025-01-15",
+     "author": "Catherine Molloy, MD",
+     "facility": "Ridgeway Internal Medicine"
+    },
+    {
+     "page": 3,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Cardiology Follow-up",
+     "date_of_service": "2025-04-10",
+     "author": "Rajiv Menon, MD",
+     "facility": "Valley Heart Associates"
+    },
+    {
+     "page": 4,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Office Visit - Follow-up",
+     "date_of_service": "2025-07-01",
+     "author": "Catherine Molloy, MD",
+     "facility": "Ridgeway Internal Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 2,
+     "type": "encounter",
+     "name": "Annual Physical Examination",
+     "value": "Annual exam",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "77 y/o M for annual exam"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Memory problems",
+     "value": "Forgetting appointments and repeating questions for about a year",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "forgetting appointments and repeating questions for about a year"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Driving",
+     "value": "Still drives locally",
+     "date": "2025-01-15",
+     "negative": false,
+     "topic": "driving",
+     "quote": "Still drives locally"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Medication management",
+     "value": "Manages own medications with pill box",
+     "date": "2025-01-15",
+     "negative": false,
+     "topic": "other",
+     "quote": "manages his own medications with a pill box"
+    },
+    {
+     "page": 2,
+     "type": "function",
+     "name": "Bill paying",
+     "value": "Pays bills with wife's help",
+     "date": "2025-01-15",
+     "negative": false,
+     "topic": "other",
+     "quote": "pays bills with wife's help"
+    },
+    {
+     "page": 2,
+     "type": "symptom",
+     "name": "Falls",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": true,
+     "quote": "No falls"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Atrial fibrillation",
+     "value": "long-standing, permanent, rate controlled",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Atrial fibrillation (long-standing)"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "controlled",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "hypertension"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "hyperlipidemia"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "BPH",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "BPH"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg BID",
+     "quote": "Apixaban 5 mg BID"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "50 mg daily",
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg daily",
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 2,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg qHS",
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 2,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Penicillin (hives)"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "134/80",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "BP 134/80"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "72 irregularly irregular",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "HR 72 irregularly irregular"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "Weight",
+     "value": "75.8 kg",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Wt 75.8 kg"
+    },
+    {
+     "page": 2,
+     "type": "vital",
+     "name": "BMI",
+     "value": "25.4",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "BMI 25.4"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Neurologic exam",
+     "value": "No focal deficits",
+     "date": "2025-01-15",
+     "negative": true,
+     "quote": "No focal deficits"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Gait",
+     "value": "normal",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Gait normal"
+    },
+    {
+     "page": 2,
+     "type": "exam",
+     "name": "Montreal Cognitive Assessment (MoCA)",
+     "value": "24/30",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Montreal Cognitive Assessment (MoCA): 24/30"
+    },
+    {
+     "page": 2,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment",
+     "value": "new, G31.84",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Mild cognitive impairment, new (G31.84)"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Lab testing for reversible cognitive causes",
+     "value": "B12, TSH at next visit",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Labs for reversible causes at next visit (B12, TSH)"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Cardiology follow-up",
+     "value": null,
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Cardiology f/u"
+    },
+    {
+     "page": 2,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return 3 months",
+     "date": "2025-01-15",
+     "negative": false,
+     "quote": "Return 3 months"
+    },
+    {
+     "page": 3,
+     "type": "encounter",
+     "name": "Cardiology Follow-up",
+     "value": "Cardiology follow-up visit",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Cardiology Follow-up"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Palpitations",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": true,
+     "quote": "No palpitations"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": true,
+     "quote": "No palpitations, chest pain, syncope or bleeding"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Syncope",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": true,
+     "quote": "No palpitations, chest pain, syncope or bleeding"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Bleeding",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": true,
+     "quote": "No palpitations, chest pain, syncope or bleeding"
+    },
+    {
+     "page": 3,
+     "type": "symptom",
+     "name": "Exertional fatigue",
+     "value": "mild, stable",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Mild exertional fatigue, stable"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg BID",
+     "quote": "Apixaban 5 mg BID"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "50 mg daily",
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg daily",
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg qHS",
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "128/76",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "BP 128/76"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "74 irregularly irregular",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "HR 74 irregularly irregular"
+    },
+    {
+     "page": 3,
+     "type": "vital",
+     "name": "Weight",
+     "value": "75.4 kg",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Wt 75.4 kg"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Lungs clear"
+    },
+    {
+     "page": 3,
+     "type": "exam",
+     "name": "Edema",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": true,
+     "quote": "No edema"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "ECG",
+     "value": "Atrial fibrillation, ventricular rate 76, no acute ST changes",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "ECG: Atrial fibrillation, ventricular rate 76, no acute ST changes"
+    },
+    {
+     "page": 3,
+     "type": "imaging",
+     "name": "Transthoracic echo",
+     "value": "LVEF 55%, mild left atrial enlargement, mild mitral regurgitation, no significant valve stenosis",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "LVEF 55%, mild left atrial enlargement, mild mitral regurgitation"
+    },
+    {
+     "page": 3,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.1 mg/dL",
+     "date": null,
+     "negative": false,
+     "quote": "Creatinine 1.1 mg/dL"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Permanent atrial fibrillation",
+     "value": "rate controlled. CHA2DS2-VASc 3, HAS-BLED 1",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Permanent atrial fibrillation, rate controlled"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "controlled",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Hypertension, controlled"
+    },
+    {
+     "page": 3,
+     "type": "diagnosis",
+     "name": "Preserved LV function",
+     "value": null,
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Preserved LV function"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Apixaban",
+     "value": "Continue 5 mg BID. Dose reduction criteria not met",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Continue apixaban 5 mg BID. Dose reduction criteria not met"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Metoprolol succinate",
+     "value": "Continue 50 mg daily",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Continue metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Fall precautions",
+     "value": "discussed given anticoagulation",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Fall precautions discussed given anticoagulation"
+    },
+    {
+     "page": 3,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "6 months or PRN",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Follow up 6 months or PRN"
+    },
+    {
+     "page": 4,
+     "type": "encounter",
+     "name": "Office Visit - Follow-up",
+     "value": "3-month follow-up for HTN and memory",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "3-month f/u for HTN and memory"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Memory",
+     "value": "about the same",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "memory is about the same"
+    },
+    {
+     "page": 4,
+     "type": "symptom",
+     "name": "Falls",
+     "value": null,
+     "date": "2025-07-01",
+     "negative": true,
+     "quote": "No falls"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-07-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg BID",
+     "quote": "Apixaban 5 mg BID"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2025-07-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "50 mg daily",
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": "2025-07-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg daily",
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2025-07-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 4,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": "2025-07-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg qHS",
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "138/82",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "BP 138/82"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "70 irregular",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "HR 70 irregular"
+    },
+    {
+     "page": 4,
+     "type": "vital",
+     "name": "Weight",
+     "value": "75.1 kg",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Wt 75.1 kg"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Orientation",
+     "value": "Alert, oriented",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Alert, oriented"
+    },
+    {
+     "page": 4,
+     "type": "exam",
+     "name": "Gait",
+     "value": "steady",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Gait steady"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "controlled",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Hypertension, controlled"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment",
+     "value": "MoCA 24/30 on 01/15/2025",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Mild cognitive impairment"
+    },
+    {
+     "page": 4,
+     "type": "diagnosis",
+     "name": "Atrial fibrillation",
+     "value": "on apixaban, stable",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Atrial fibrillation on apixaban, stable"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Lab orders",
+     "value": "B12, TSH, CBC, BMP",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Order B12, TSH, CBC, BMP"
+    },
+    {
+     "page": 4,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 3 months with labs",
+     "date": "2025-07-01",
+     "negative": false,
+     "quote": "Return in 3 months with labs"
+    }
+   ]
+  },
+  "f97886b9c75efd4b": {
+   "pages": [
+    {
+     "page": 5,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Office Visit with Laboratory Results",
+     "date_of_service": "2025-09-23",
+     "author": "Catherine Molloy, MD",
+     "facility": "Ridgeway Internal Medicine"
+    },
+    {
+     "page": 6,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Emergency Department Physician Note",
+     "date_of_service": "2025-11-20",
+     "author": "Alan Foster, MD (Emergency Medicine)",
+     "facility": "Crestview Regional Hospital"
+    },
+    {
+     "page": 7,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Radiology Report",
+     "date_of_service": "2025-11-20",
+     "author": "Grace Liu, MD",
+     "facility": "Crestview Regional Hospital - Department of Radiology"
+    }
+   ],
+   "facts": [
+    {
+     "page": 5,
+     "type": "encounter",
+     "name": "Office visit",
+     "value": null,
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Office Visit with Laboratory Results"
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "New symptoms",
+     "value": null,
+     "date": "2025-09-23",
+     "negative": true,
+     "quote": "No new symptoms. No falls."
+    },
+    {
+     "page": 5,
+     "type": "symptom",
+     "name": "Falls",
+     "value": null,
+     "date": "2025-09-23",
+     "negative": true,
+     "quote": "No new symptoms. No falls."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "BP",
+     "value": "132/78",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "BP 132/78, HR 72 irregular, Wt 74.9 kg."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "HR",
+     "value": "72 irregular",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "BP 132/78, HR 72 irregular, Wt 74.9 kg."
+    },
+    {
+     "page": 5,
+     "type": "vital",
+     "name": "Weight",
+     "value": "74.9 kg",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "BP 132/78, HR 72 irregular, Wt 74.9 kg."
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "WBC",
+     "value": "6.8 x10^3/uL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "WBC 6.8 4.0-11.0 x10^3/uL"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "13.8 g/dL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Hemoglobin 13.8 13.5-17.5 g/dL"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Platelets",
+     "value": "212 x10^3/uL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Platelets 212 150-400 x10^3/uL"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "139 mmol/L",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Sodium 139 135-145 mmol/L"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.3 mmol/L",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Potassium 4.3 3.5-5.1 mmol/L"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.1 mg/dL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Creatinine 1.1 0.7-1.3 mg/dL"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "eGFR",
+     "value": "66 mL/min/1.73m2",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "eGFR 66 >60 mL/min/1.73m2"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Glucose",
+     "value": "96 mg/dL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Glucose 96 70-99 mg/dL"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "Vitamin B12",
+     "value": "412 pg/mL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Vitamin B12 412 232-1245 pg/mL"
+    },
+    {
+     "page": 5,
+     "type": "lab",
+     "name": "TSH",
+     "value": "2.1 uIU/mL",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "TSH 2.1 0.45-4.5 uIU/mL"
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment",
+     "value": null,
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Mild cognitive impairment. B12 and TSH normal"
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Neuropsychology testing",
+     "value": "Consider neuropsychology testing if decline",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Consider neuropsychology testing if decline."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "MoCA",
+     "value": "Recheck MoCA in 1 year",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Recheck MoCA in 1 year."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "controlled",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Hypertension, controlled."
+    },
+    {
+     "page": 5,
+     "type": "diagnosis",
+     "name": "Atrial fibrillation",
+     "value": null,
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Atrial fibrillation on apixaban."
+    },
+    {
+     "page": 5,
+     "type": "medication",
+     "name": "apixaban",
+     "value": null,
+     "date": "2025-09-23",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Atrial fibrillation on apixaban."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Renal function",
+     "value": "stable for current dose",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Renal function stable for current dose."
+    },
+    {
+     "page": 5,
+     "type": "procedure",
+     "name": "Influenza vaccine",
+     "value": "given today",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Influenza vaccine given today."
+    },
+    {
+     "page": 5,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "Return in 6 months",
+     "date": "2025-09-23",
+     "negative": false,
+     "quote": "Return in 6 months."
+    },
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Emergency department visit",
+     "value": "Arrival 08:05",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Emergency Department Physician Note"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Fall",
+     "value": "tripped on a rug while walking to the bathroom",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "tripped on a rug while walking to the bathroom at home"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Left hip pain",
+     "value": "severe, unable to bear weight",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Severe left hip pain, unable to bear weight."
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Head strike",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "No head strike per patient and wife"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Loss of consciousness",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "no LOC, no chest pain or palpitations before the fall"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Chest pain",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "no chest pain or palpitations before the fall"
+    },
+    {
+     "page": 6,
+     "type": "symptom",
+     "name": "Palpitations",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "no chest pain or palpitations before the fall"
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "apixaban",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "med_status": "active",
+     "quote": "on apixaban for atrial fibrillation"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "BP",
+     "value": "152/88",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "BP 152/88, HR 96 irregular, RR 18"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "HR",
+     "value": "96 irregular",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "BP 152/88, HR 96 irregular, RR 18"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "RR",
+     "value": "18",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "BP 152/88, HR 96 irregular, RR 18"
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "96%",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "SpO2 96%, T 36.6 C."
+    },
+    {
+     "page": 6,
+     "type": "vital",
+     "name": "Temperature",
+     "value": "36.6 C",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "SpO2 96%, T 36.6 C."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Left lower extremity position",
+     "value": "shortened and externally rotated",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Left lower extremity shortened and externally rotated."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Hip motion pain",
+     "value": "Pain with any hip motion",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Pain with any hip motion."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Distal pulses and sensation",
+     "value": "intact",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Distal pulses and sensation intact."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Scalp hematoma",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "No scalp hematoma."
+    },
+    {
+     "page": 6,
+     "type": "exam",
+     "name": "Orientation",
+     "value": "Oriented to person and place, not date",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Oriented to person and place, not date."
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "X-ray pelvis and left hip",
+     "value": "displaced left femoral neck fracture",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "X-ray pelvis and left hip: displaced left femoral neck fracture"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "CT head without contrast",
+     "value": "no acute intracranial abnormality",
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "CT head without contrast: no acute intracranial abnormality"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Hgb",
+     "value": "12.9 g/dL",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Hgb 12.9 g/dL, creatinine 1.2 mg/dL"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.2 mg/dL",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "creatinine 1.2 mg/dL, CK 410 U/L"
+    },
+    {
+     "page": 6,
+     "type": "lab",
+     "name": "CK",
+     "value": "410 U/L",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "CK 410 U/L. ECG: atrial fibrillation"
+    },
+    {
+     "page": 6,
+     "type": "imaging",
+     "name": "ECG",
+     "value": "atrial fibrillation, rate 94",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "ECG: atrial fibrillation, rate 94."
+    },
+    {
+     "page": 6,
+     "type": "procedure",
+     "name": "Fascia iliaca block",
+     "value": "with ropivacaine",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Fascia iliaca block with ropivacaine."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "Hydromorphone",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "med_status": "started",
+     "dose": "0.5 mg IV x 1",
+     "quote": "Hydromorphone 0.5 mg IV x 1."
+    },
+    {
+     "page": 6,
+     "type": "diagnosis",
+     "name": "Closed displaced fracture of left femoral neck",
+     "value": "S72.032A, after mechanical fall at home",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Closed displaced fracture of left femoral neck (S72.032A)"
+    },
+    {
+     "page": 6,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admitted to hospitalist service; orthopedics consulted",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Admitted to hospitalist service; orthopedics consulted."
+    },
+    {
+     "page": 6,
+     "type": "medication",
+     "name": "apixaban",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "med_status": "held",
+     "quote": "Apixaban held."
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "X-RAY PELVIS AP AND LEFT HIP 2 VIEWS",
+     "value": "displaced subcapital fracture of the left femoral neck, Garden IV",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "displaced subcapital fracture of the left femoral neck"
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "X-RAY PELVIS AP AND LEFT HIP 2 VIEWS",
+     "value": "No other fracture of the pelvis",
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "No other fracture of the pelvis."
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Right hip",
+     "value": "intact with mild joint space narrowing",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Right hip is intact with mild joint space narrowing."
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Sacroiliac joints and pubic symphysis",
+     "value": "intact",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Sacroiliac joints and pubic symphysis are intact."
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Bone density",
+     "value": "Diffuse osteopenia",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Diffuse osteopenia."
+    },
+    {
+     "page": 7,
+     "type": "imaging",
+     "name": "Vascular calcifications",
+     "value": "present",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Vascular calcifications."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Displaced left femoral neck fracture",
+     "value": "Garden IV",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Displaced left femoral neck fracture (Garden Iv)."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Diffuse osteopenia",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Diffuse osteopenia."
+    },
+    {
+     "page": 7,
+     "type": "diagnosis",
+     "name": "Mild right hip osteoarthritis",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Mild right hip osteoarthritis."
+    }
+   ]
+  },
+  "caab359502b35731": {
+   "pages": [
+    {
+     "page": 8,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Hospitalist Admission History and Physical",
+     "date_of_service": "2025-11-20",
+     "author": "Nadia Petrov, MD (Hospital Medicine)",
+     "facility": "Crestview Regional Hospital"
+    },
+    {
+     "page": 9,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Operative Report",
+     "date_of_service": "2025-11-21",
+     "author": "Kevin Sato, MD (Orthopaedic Surgery)",
+     "facility": "Crestview Regional Hospital"
+    },
+    {
+     "page": 10,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2025-11-25",
+     "author": "Nadia Petrov, MD (Hospital Medicine)",
+     "facility": "Crestview Regional Hospital"
+    }
+   ],
+   "facts": [
+    {
+     "page": 8,
+     "type": "encounter",
+     "name": "Hospitalist admission",
+     "value": "Admitted after mechanical fall at home",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "78 y/o M admitted after mechanical fall at home this morning"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Displaced left femoral neck fracture",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "displaced left femoral neck fracture"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Permanent atrial fibrillation",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Permanent atrial fibrillation"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "hypertension"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "hyperlipidemia"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "BPH",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "BPH"
+    },
+    {
+     "page": 8,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment",
+     "value": "MoCA 24/30 on 01/15/2025",
+     "date": null,
+     "negative": false,
+     "quote": "mild cognitive impairment (MoCA 24/30 on 01/15/2025)"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Syncope",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "Denies syncope or presyncope"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Presyncope",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": true,
+     "quote": "Denies syncope or presyncope"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-11-19",
+     "negative": false,
+     "quote": "Apixaban 5 mg BID"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 8,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": null,
+     "negative": false,
+     "quote": "Penicillin (hives)"
+    },
+    {
+     "page": 8,
+     "type": "function",
+     "name": "ADLs and ambulation",
+     "value": "Independent in ADLs and ambulation without device before the fall",
+     "date": null,
+     "negative": false,
+     "quote": "Independent in ADLs and ambulation without device before the fall"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "BP",
+     "value": "146/84",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "BP 146/84"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "HR",
+     "value": "88 irregular",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "HR 88 irregular"
+    },
+    {
+     "page": 8,
+     "type": "vital",
+     "name": "SpO2",
+     "value": "96% RA",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "SpO2 96% RA"
+    },
+    {
+     "page": 8,
+     "type": "symptom",
+     "name": "Confusion",
+     "value": "Mild confusion",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Mild confusion to date"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Heart",
+     "value": "irregularly irregular, no murmur",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Heart irregularly irregular, no murmur"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Lungs",
+     "value": "clear",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Lungs clear"
+    },
+    {
+     "page": 8,
+     "type": "exam",
+     "name": "Left leg",
+     "value": "shortened and externally rotated",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Left leg shortened and externally rotated"
+    },
+    {
+     "page": 8,
+     "type": "imaging",
+     "name": "Echo",
+     "value": "LVEF 55%",
+     "date": "2025-04-10",
+     "negative": false,
+     "quote": "Echo 04/10/2025: LVEF 55%"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Hemiarthroplasty",
+     "value": "Planned 11/21/2025, about 40 h after last apixaban dose",
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "Ortho (Dr. Sato) plans hemiarthroplasty 11/21/2025"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Fascia iliaca block",
+     "value": "Pain control",
+     "date": null,
+     "negative": false,
+     "quote": "Pain control, fascia iliaca block"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-11-20",
+     "negative": false,
+     "med_status": "held",
+     "quote": "hold apixaban"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "Resume apixaban 48-72 h post-op per ortho"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Metoprolol",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "continue metoprolol"
+    },
+    {
+     "page": 8,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "HTN: continue amlodipine"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "Delirium precautions",
+     "value": "avoid benzodiazepines",
+     "date": null,
+     "negative": false,
+     "quote": "Delirium precautions, avoid benzodiazepines"
+    },
+    {
+     "page": 8,
+     "type": "plan",
+     "name": "VTE prophylaxis",
+     "value": "SCDs until anticoagulation resumed",
+     "date": null,
+     "negative": false,
+     "quote": "VTE: SCDs until anticoagulation resumed"
+    },
+    {
+     "page": 9,
+     "type": "diagnosis",
+     "name": "Displaced left femoral neck fracture, Garden IV",
+     "value": "Preoperative diagnosis",
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "Displaced left femoral neck fracture, Garden IV"
+    },
+    {
+     "page": 9,
+     "type": "procedure",
+     "name": "Left hip cemented bipolar hemiarthroplasty",
+     "value": "anterolateral approach",
+     "date": "2025-11-21",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "quote": "Left hip cemented bipolar hemiarthroplasty, anterolateral approach"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Findings",
+     "value": "Displaced subcapital fracture. Femoral head 48 mm. Acetabular cartilage intact. Osteopenic bone.",
+     "date": "2025-11-21",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "quote": "Displaced subcapital fracture. Femoral head 48 mm"
+    },
+    {
+     "page": 9,
+     "type": "exam",
+     "name": "Stability",
+     "value": "Stable through full range of motion",
+     "date": "2025-11-21",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "quote": "Stable through full range of motion"
+    },
+    {
+     "page": 9,
+     "type": "lab",
+     "name": "EBL",
+     "value": "300 mL",
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "EBL: 300 mL"
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Complications",
+     "value": "None",
+     "date": "2025-11-21",
+     "negative": true,
+     "quote": "Complications: None"
+    },
+    {
+     "page": 9,
+     "type": "other",
+     "name": "Implants",
+     "value": "Cemented femoral stem, size 4; bipolar head 48 mm",
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "Cemented femoral stem, size 4; bipolar head 48 mm"
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Weight bearing",
+     "value": "Weight bearing as tolerated",
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "Weight bearing as tolerated"
+    },
+    {
+     "page": 9,
+     "type": "function",
+     "name": "Anterior hip precautions",
+     "value": null,
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "anterior hip precautions"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Cefazolin",
+     "value": null,
+     "date": "2025-11-21",
+     "negative": false,
+     "med_status": "started",
+     "quote": "Cefazolin x 24 h"
+    },
+    {
+     "page": 9,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-11-23",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Resume apixaban 5 mg BID 11/23/2025 if hemostasis adequate"
+    },
+    {
+     "page": 9,
+     "type": "plan",
+     "name": "PT/OT",
+     "value": "POD 1",
+     "date": null,
+     "negative": false,
+     "quote": "PT/OT POD 1"
+    },
+    {
+     "page": 10,
+     "type": "encounter",
+     "name": "Hospital admission",
+     "value": "Admission 11/20/2025, Discharge 11/25/2025",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Admission: 11/20/2025    Discharge: 11/25/2025"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Displaced left femoral neck fracture after mechanical fall at home",
+     "value": "Principal diagnosis",
+     "date": "2025-11-20",
+     "negative": false,
+     "quote": "Displaced left femoral neck fracture after mechanical fall at home"
+    },
+    {
+     "page": 10,
+     "type": "procedure",
+     "name": "Left hip cemented bipolar hemiarthroplasty",
+     "value": "11/21/2025 (Dr. Kevin Sato)",
+     "date": "2025-11-21",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "quote": "Left hip cemented bipolar hemiarthroplasty, 11/21/2025"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Postoperative delirium",
+     "value": "resolved",
+     "date": null,
+     "negative": false,
+     "quote": "Postoperative delirium, resolved"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Acute blood loss anemia",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Acute blood loss anemia"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Permanent atrial fibrillation",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Permanent atrial fibrillation"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Hypertension"
+    },
+    {
+     "page": 10,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Mild cognitive impairment"
+    },
+    {
+     "page": 10,
+     "type": "symptom",
+     "name": "Delirium",
+     "value": "hypoactive delirium at night, disoriented, pulling at lines",
+     "date": "2025-11-22",
+     "negative": false,
+     "quote": "hypoactive delirium at night (disoriented, pulling at lines)"
+    },
+    {
+     "page": 10,
+     "type": "lab",
+     "name": "Hgb",
+     "value": "12.9 to a nadir of 8.9 g/dL on 11/23/2025; 9.6 g/dL at discharge",
+     "date": "2025-11-23",
+     "negative": false,
+     "flag": "low",
+     "quote": "Hgb fell from 12.9 to a nadir of 8.9 g/dL on 11/23/2025"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-11-23",
+     "negative": false,
+     "med_status": "active",
+     "quote": "Apixaban 5 mg BID resumed 11/23/2025 with no bleeding"
+    },
+    {
+     "page": 10,
+     "type": "function",
+     "name": "Walking",
+     "value": "walked 40 ft with rolling walker, moderate assist for transfers",
+     "date": null,
+     "negative": false,
+     "quote": "walked 40 ft with rolling walker, moderate assist for transfers"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "Apixaban 5 mg BID"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "acetaminophen 1 g TID"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Oxycodone",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "oxycodone 2.5 mg q6h PRN severe pain"
+    },
+    {
+     "page": 10,
+     "type": "medication",
+     "name": "Senna-docusate",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "med_status": "active",
+     "quote": "senna-docusate BID"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Disposition",
+     "value": "Willow Creek Rehabilitation Center for inpatient rehab",
+     "date": "2025-11-25",
+     "negative": false,
+     "quote": "Willow Creek Rehabilitation Center for inpatient rehab"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Orthopedics follow-up",
+     "value": "Dr. Sato 6 weeks post-op with X-ray",
+     "date": null,
+     "negative": false,
+     "quote": "Orthopedics (Dr. Sato) 6 weeks post-op with X-ray"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "PCP follow-up",
+     "value": "after rehab discharge",
+     "date": null,
+     "negative": false,
+     "quote": "PCP after rehab discharge"
+    },
+    {
+     "page": 10,
+     "type": "plan",
+     "name": "Osteoporosis evaluation and treatment",
+     "value": "Recommend",
+     "date": null,
+     "negative": false,
+     "quote": "Recommend osteoporosis evaluation and treatment"
+    }
+   ]
+  },
+  "a04af09cabb5bca9": {
+   "pages": [
+    {
+     "page": 11,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Admission History and Physical - Inpatient Rehabilitation",
+     "date_of_service": "2025-11-25",
+     "author": "Martin Greer, MD (Physical Medicine and Rehabilitation)",
+     "facility": "Willow Creek Rehabilitation Center"
+    },
+    {
+     "page": 12,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Discharge Summary - Inpatient Rehabilitation",
+     "date_of_service": "2025-12-19",
+     "author": "Martin Greer, MD (Physical Medicine and Rehabilitation)",
+     "facility": "Willow Creek Rehabilitation Center"
+    },
+    {
+     "page": 13,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Post-operative Office Visit",
+     "date_of_service": "2026-01-06",
+     "author": "Kevin Sato, MD (Orthopaedic Surgery)",
+     "facility": "Crestview Orthopedics"
+    }
+   ],
+   "facts": [
+    {
+     "page": 11,
+     "type": "encounter",
+     "name": "Inpatient rehabilitation admission",
+     "value": "Admitted from Crestview Regional Hospital after left hip cemented bipolar hemiarthroplasty",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "78 y/o M admitted from Crestview Regional Hospital after left hip cemented bipolar hemiarthroplasty"
+    },
+    {
+     "page": 11,
+     "type": "procedure",
+     "name": "Left hip cemented bipolar hemiarthroplasty",
+     "value": null,
+     "date": "2025-11-21",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "left hip cemented bipolar hemiarthroplasty on 11/21/2025"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Displaced femoral neck fracture",
+     "value": "from a fall at home",
+     "date": "2025-11-20",
+     "side": "left",
+     "body_site": "femoral neck",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "displaced femoral neck fracture from a fall at home on 11/20/2025"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Postoperative delirium",
+     "value": "resolved",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "postoperative delirium (resolved)"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Acute blood loss anemia",
+     "value": "Hgb 9.6 at discharge",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "acute blood loss anemia (Hgb 9.6 at discharge)"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Permanent atrial fibrillation",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Permanent atrial fibrillation on apixaban"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "hypertension"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "hyperlipidemia"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "BPH",
+     "value": null,
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BPH"
+    },
+    {
+     "page": 11,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment",
+     "value": "MoCA 24/30",
+     "date": "2025-01-15",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "mild cognitive impairment (MoCA 24/30 on 01/15/2025)"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Prior function - ADLs and ambulation",
+     "value": "Independent without device",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Independent with ADLs and ambulation without device"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Home layout",
+     "value": "2-story home, 12 steps with rail to bedroom",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Lives with wife, 2-story home, 12 steps with rail to bedroom"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Bed mobility",
+     "value": "min assist",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Bed mobility min assist"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Sit-to-stand",
+     "value": "mod assist",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Sit-to-stand mod assist"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Ambulation",
+     "value": "40 ft with rolling walker, mod assist",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "walking",
+     "quote": "Ambulation 40 ft with rolling walker, mod assist"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Lower body dressing",
+     "value": "max assist",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Lower body dressing max assist"
+    },
+    {
+     "page": 11,
+     "type": "function",
+     "name": "Toileting",
+     "value": "mod assist",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Toileting mod assist"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "138/80",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "BP 138/80"
+    },
+    {
+     "page": 11,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "84 irregular",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "HR 84 irregular"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Mental status",
+     "value": "Alert, oriented x 3",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Alert, oriented x 3"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Left hip incision",
+     "value": "clean, staples intact",
+     "date": "2025-11-25",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Left hip incision clean, staples intact"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Strength left hip flexion",
+     "value": "3-/5 (pain limited)",
+     "date": "2025-11-25",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Strength left hip flexion 3-/5 (pain limited)"
+    },
+    {
+     "page": 11,
+     "type": "exam",
+     "name": "Strength right lower extremity",
+     "value": "5/5",
+     "date": "2025-11-25",
+     "side": "right",
+     "body_site": "lower extremity",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "right lower extremity 5/5"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "PT and OT",
+     "value": "3 h/day, 5 days/week",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "PT and OT 3 h/day, 5 days/week"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Weight bearing",
+     "value": "WBAT, anterior hip precautions",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "WBAT, anterior hip precautions"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "apixaban",
+     "value": null,
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "5 mg BID",
+     "topic": null,
+     "quote": "Continue apixaban 5 mg BID (VTE prophylaxis and AF)"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "scheduled",
+     "topic": null,
+     "quote": "acetaminophen scheduled"
+    },
+    {
+     "page": 11,
+     "type": "medication",
+     "name": "oxycodone",
+     "value": null,
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "PRN",
+     "topic": null,
+     "quote": "oxycodone PRN"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Delirium and fall precautions",
+     "value": null,
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Delirium and fall precautions"
+    },
+    {
+     "page": 11,
+     "type": "plan",
+     "name": "Discharge goal",
+     "value": "home with wife at supervision level, estimated length of stay 3-4 weeks",
+     "date": "2025-11-25",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Goal: home with wife at supervision level, estimated length of stay 3-4 weeks"
+    },
+    {
+     "page": 12,
+     "type": "encounter",
+     "name": "Inpatient rehabilitation discharge",
+     "value": "24-day stay",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Admission: 11/25/2025    Discharge: Dec 19, 2025"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Left femoral neck fracture s/p cemented bipolar hemiarthroplasty",
+     "value": null,
+     "date": "2025-11-21",
+     "side": "left",
+     "body_site": "femoral neck",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Left femoral neck fracture s/p cemented bipolar hemiarthroplasty 11/21/2025"
+    },
+    {
+     "page": 12,
+     "type": "other",
+     "name": "Rehab course",
+     "value": "Participated well in therapy. No falls.",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Participated well in therapy. No falls."
+    },
+    {
+     "page": 12,
+     "type": "procedure",
+     "name": "Staple removal",
+     "value": "incision healed",
+     "date": "2025-12-05",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Staples removed 12/05/2025, incision healed"
+    },
+    {
+     "page": 12,
+     "type": "diagnosis",
+     "name": "Delirium",
+     "value": "No further delirium",
+     "date": null,
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No further delirium"
+    },
+    {
+     "page": 12,
+     "type": "lab",
+     "name": "Hgb",
+     "value": "11.4 g/dL",
+     "date": "2025-12-15",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Hgb 11.4 g/dL on 12/15/2025"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Ambulation at discharge",
+     "value": "150 ft with rolling walker, supervision",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "walking",
+     "quote": "Ambulation: 150 ft with rolling walker, supervision"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Stairs at discharge",
+     "value": "12 steps with rail and contact guard assist",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Stairs: 12 steps with rail and contact guard assist"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Transfers at discharge",
+     "value": "supervision",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Transfers: supervision"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Bathing at discharge",
+     "value": "supervision, tub bench",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Bathing: supervision, tub bench"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Lower body dressing at discharge",
+     "value": "modified independent with reacher and sock aid",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Lower body dressing: modified independent with reacher and sock aid"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Toileting at discharge",
+     "value": "modified independent with raised toilet seat",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Toileting: modified independent with raised toilet seat"
+    },
+    {
+     "page": 12,
+     "type": "function",
+     "name": "Timed Up and Go",
+     "value": "24 seconds with walker",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Timed Up and Go: 24 seconds with walker"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "5 mg BID",
+     "topic": null,
+     "quote": "Apixaban 5 mg BID"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "metoprolol succinate",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "50 mg daily",
+     "topic": null,
+     "quote": "metoprolol succinate 50 mg daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "amlodipine",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "5 mg daily",
+     "topic": null,
+     "quote": "amlodipine 5 mg daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "atorvastatin",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "20 mg daily",
+     "topic": null,
+     "quote": "atorvastatin 20 mg daily"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "tamsulosin",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "0.4 mg qHS",
+     "topic": null,
+     "quote": "tamsulosin 0.4 mg qHS"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "acetaminophen",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "650 mg q6h PRN",
+     "topic": null,
+     "quote": "acetaminophen 650 mg q6h PRN"
+    },
+    {
+     "page": 12,
+     "type": "medication",
+     "name": "vitamin D3",
+     "value": null,
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": "active",
+     "dose": "1,000 IU daily",
+     "topic": null,
+     "quote": "vitamin D3 1,000 IU daily"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Disposition",
+     "value": "Home with wife",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Disposition: Home with wife"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Home health PT/OT",
+     "value": "2x/week x 4 weeks",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Home health PT/OT 2x/week x 4 weeks"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Home safety evaluation",
+     "value": "remove throw rugs, grab bars, night lights",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Home safety evaluation: remove throw rugs, grab bars, night lights"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "Follow-up with Dr. Sato (ortho)",
+     "value": "01/06/2026",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Dr. Sato (ortho) 01/06/2026"
+    },
+    {
+     "page": 12,
+     "type": "plan",
+     "name": "PCP follow-up",
+     "value": "within 2-4 weeks for osteoporosis treatment and memory follow-up",
+     "date": "2025-12-19",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "PCP within 2-4 weeks for osteoporosis treatment and memory follow-up"
+    },
+    {
+     "page": 13,
+     "type": "encounter",
+     "name": "Post-operative office visit",
+     "value": "6.5 weeks s/p left hip cemented bipolar hemiarthroplasty",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "6.5 weeks s/p left hip cemented bipolar hemiarthroplasty"
+    },
+    {
+     "page": 13,
+     "type": "symptom",
+     "name": "Mild ache in lateral hip",
+     "value": "after walking",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Mild ache in the lateral hip after walking"
+    },
+    {
+     "page": 13,
+     "type": "function",
+     "name": "Ambulation",
+     "value": "Using rolling walker at home",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": "walking",
+     "quote": "Using rolling walker at home, no falls"
+    },
+    {
+     "page": 13,
+     "type": "other",
+     "name": "Falls",
+     "value": "no falls",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Using rolling walker at home, no falls"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Incision",
+     "value": "well healed",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Incision well healed"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Infection signs",
+     "value": null,
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No signs of infection"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Hip flexion",
+     "value": "to 95 deg without pain",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Hip flexion to 95 deg without pain"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Leg lengths",
+     "value": "equal",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Leg lengths equal"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Abductor strength",
+     "value": "4-/5",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Abductor strength 4-/5"
+    },
+    {
+     "page": 13,
+     "type": "exam",
+     "name": "Gait",
+     "value": "Antalgic gait with walker",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Antalgic gait with walker"
+    },
+    {
+     "page": 13,
+     "type": "imaging",
+     "name": "X-ray left hip",
+     "value": "Cemented bipolar hemiarthroplasty in good position. No loosening, subsidence or periprosthetic fracture.",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": true,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "No loosening, subsidence or periprosthetic fracture"
+    },
+    {
+     "page": 13,
+     "type": "diagnosis",
+     "name": "Status post left hip hemiarthroplasty",
+     "value": "Doing well",
+     "date": "2026-01-06",
+     "side": "left",
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Doing well after left hip hemiarthroplasty"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Progress from walker to cane",
+     "value": "as tolerated with PT",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Progress from walker to cane as tolerated with PT"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Discontinue anterior hip precautions",
+     "value": "at 8 weeks",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": "hip",
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Discontinue anterior hip precautions at 8 weeks"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Home exercise program",
+     "value": "abductor strengthening",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Continue home exercise program, abductor strengthening"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Osteoporosis treatment",
+     "value": "per PCP after fragility fracture",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Osteoporosis treatment per PCP after fragility fracture"
+    },
+    {
+     "page": 13,
+     "type": "plan",
+     "name": "Follow-up",
+     "value": "1 year with X-ray, or sooner PRN",
+     "date": "2026-01-06",
+     "side": null,
+     "body_site": null,
+     "negative": false,
+     "flag": null,
+     "med_status": null,
+     "dose": null,
+     "topic": null,
+     "quote": "Follow up 1 year with X-ray, or sooner PRN"
+    }
+   ]
+  },
+  "be559e347084f52c": {
+   "pages": [
+    {
+     "page": 15,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Office Visit - Post-hospital Follow-up",
+     "date_of_service": "2026-05-12",
+     "author": "Catherine Molloy, MD",
+     "facility": "Ridgeway Internal Medicine"
+    },
+    {
+     "page": 16,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Laboratory Report",
+     "date_of_service": "2026-05-12",
+     "author": "Catherine Molloy, MD",
+     "facility": "Ridgeway Internal Medicine - Laboratory"
+    },
+    {
+     "page": 17,
+     "patient_name": "Walter Pruitt",
+     "dob": "1947-08-03",
+     "document_type": "Current Medication List",
+     "date_of_service": "2026-05-12",
+     "author": "Catherine Molloy, MD",
+     "facility": "Ridgeway Internal Medicine"
+    }
+   ],
+   "facts": [
+    {
+     "page": 15,
+     "type": "encounter",
+     "name": "Office visit - post-hospital follow-up",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "First PCP visit since hip fracture."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Near-fall",
+     "value": "one near-fall in March",
+     "date": "2026-03-01",
+     "negative": false,
+     "quote": "One near-fall in March, no further falls."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Falls",
+     "value": "no further falls",
+     "date": null,
+     "negative": true,
+     "quote": "One near-fall in March, no further falls."
+    },
+    {
+     "page": 15,
+     "type": "symptom",
+     "name": "Forgetfulness",
+     "value": "more forgetfulness since hospital stay, misplaced items, missed apixaban doses about once a week",
+     "date": null,
+     "negative": false,
+     "quote": "Wife reports more forgetfulness since the hospital stay"
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Ambulation with cane",
+     "value": "walks with a single-point cane indoors and outdoors",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Now walks with a single-point cane indoors and outdoors."
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Driving cessation",
+     "value": "no longer drives",
+     "date": "2025-11-01",
+     "negative": false,
+     "quote": "No longer drives since 11/2025."
+    },
+    {
+     "page": 15,
+     "type": "function",
+     "name": "Timed Up and Go",
+     "value": "16 s",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Timed Up and Go 16 s."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "Gait",
+     "value": "slow, cane",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Gait slow, cane."
+    },
+    {
+     "page": 15,
+     "type": "vital",
+     "name": "Blood pressure",
+     "value": "136/78",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "BP 136/78"
+    },
+    {
+     "page": 15,
+     "type": "vital",
+     "name": "Heart rate",
+     "value": "76 irregular",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "HR 76 irregular"
+    },
+    {
+     "page": 15,
+     "type": "vital",
+     "name": "Weight",
+     "value": "73.6 kg",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Wt 73.6 kg."
+    },
+    {
+     "page": 15,
+     "type": "exam",
+     "name": "MoCA",
+     "value": "21/30",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "MoCA today: 21/30"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Mild cognitive impairment with decline",
+     "value": "MoCA 21/30 today, from 24/30 on 01/15/2025. Possible progression to mild dementia.",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Mild cognitive impairment with decline: MoCA 21/30 today"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Osteoporosis with healed fragility fracture of left hip",
+     "value": "healed fragility fracture of left hip",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Osteoporosis with healed fragility fracture of left hip."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Atrial fibrillation",
+     "value": "AF",
+     "date": null,
+     "negative": false,
+     "quote": "AF: continue apixaban 5 mg BID"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Hypertension",
+     "value": "controlled",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "HTN controlled."
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Hyperlipidemia",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "PMH: AF, HTN, HLD, BPH, MCI"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Benign prostatic hyperplasia",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "PMH: AF, HTN, HLD, BPH, MCI"
+    },
+    {
+     "page": 15,
+     "type": "diagnosis",
+     "name": "Fall risk",
+     "value": "high",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Fall risk, high."
+    },
+    {
+     "page": 15,
+     "type": "procedure",
+     "name": "Left hip hemiarthroplasty",
+     "value": "s/p left hip hemiarthroplasty",
+     "date": "2025-11-21",
+     "negative": false,
+     "quote": "s/p left hip hemiarthroplasty 11/21/2025."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Referral to memory clinic/neuropsychology",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Referral to memory clinic/neuropsychology."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Home PT re-referral for balance training",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Home PT re-referral for balance training."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "DEXA ordered",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "DEXA ordered."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Return 3 months",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Return 3 months."
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "alendronate",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Start alendronate 70 mg weekly."
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "alendronate",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "started",
+     "dose": "70 mg weekly",
+     "quote": "Start alendronate 70 mg weekly."
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "Vitamin D3",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "2,000 IU daily",
+     "quote": "Vitamin D3 increased to 2,000 IU daily."
+    },
+    {
+     "page": 15,
+     "type": "medication",
+     "name": "apixaban",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg BID",
+     "quote": "continue apixaban 5 mg BID"
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Wife to supervise medications",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Wife to supervise medications."
+    },
+    {
+     "page": 15,
+     "type": "plan",
+     "name": "Re-evaluate apixaban dose at age 80",
+     "value": null,
+     "date": null,
+     "negative": false,
+     "quote": "Re-evaluate dose at age 80."
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "WBC",
+     "value": "6.2",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "WBC 6.2"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Hemoglobin",
+     "value": "13.1",
+     "date": "2026-05-12",
+     "negative": false,
+     "flag": "low",
+     "quote": "Hemoglobin 13.1 L"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Hematocrit",
+     "value": "39.6",
+     "date": "2026-05-12",
+     "negative": false,
+     "flag": "low",
+     "quote": "Hematocrit 39.6 L"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Platelets",
+     "value": "228",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Platelets 228"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Sodium",
+     "value": "140",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Sodium 140"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Potassium",
+     "value": "4.4",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Potassium 4.4"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "BUN",
+     "value": "21",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "BUN 21"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Creatinine",
+     "value": "1.2",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Creatinine 1.2"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "eGFR",
+     "value": "61",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "eGFR 61"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Calcium",
+     "value": "9.2",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Calcium 9.2"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Albumin",
+     "value": "3.9",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Albumin 3.9"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "25-OH Vitamin D",
+     "value": "18",
+     "date": "2026-05-12",
+     "negative": false,
+     "flag": "low",
+     "quote": "25-OH Vitamin D 18 L"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "Alk phos",
+     "value": "94",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Alk phos 94"
+    },
+    {
+     "page": 16,
+     "type": "lab",
+     "name": "TSH",
+     "value": "2.4",
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "TSH 2.4"
+    },
+    {
+     "page": 16,
+     "type": "diagnosis",
+     "name": "Vitamin D insufficiency",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "quote": "Vitamin D insufficiency."
+    },
+    {
+     "page": 17,
+     "type": "allergy",
+     "name": "Penicillin",
+     "value": "hives",
+     "date": null,
+     "negative": false,
+     "quote": "Allergies: Penicillin (hives)"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Apixaban",
+     "value": null,
+     "date": "2025-01-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg PO BID",
+     "quote": "Apixaban 5 mg PO BID"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Metoprolol succinate",
+     "value": null,
+     "date": "2025-01-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "50 mg PO daily",
+     "quote": "Metoprolol succinate 50 mg PO daily"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Amlodipine",
+     "value": null,
+     "date": "2025-01-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "5 mg PO daily",
+     "quote": "Amlodipine 5 mg PO daily"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Atorvastatin",
+     "value": null,
+     "date": "2025-01-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "20 mg PO daily",
+     "quote": "Atorvastatin 20 mg PO daily"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Tamsulosin",
+     "value": null,
+     "date": "2025-01-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "0.4 mg PO at bedtime",
+     "quote": "Tamsulosin 0.4 mg PO at bedtime"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Alendronate",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "started",
+     "dose": "70 mg PO once weekly, fasting, upright 30 min",
+     "quote": "Alendronate 70 mg PO once weekly, fasting,"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Vitamin D3",
+     "value": null,
+     "date": "2026-05-12",
+     "negative": false,
+     "med_status": "changed",
+     "dose": "2,000 IU PO daily",
+     "quote": "Vitamin D3 2,000 IU PO daily (increased from 1,000 IU)"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Acetaminophen",
+     "value": null,
+     "date": "2025-11-01",
+     "negative": false,
+     "med_status": "active",
+     "dose": "650 mg PO q6h PRN pain",
+     "quote": "Acetaminophen 650 mg PO q6h PRN pain"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Oxycodone",
+     "value": null,
+     "date": "2025-12-01",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "2.5 mg q6h PRN",
+     "quote": "Oxycodone 2.5 mg q6h PRN stopped 12/2025 at rehab discharge"
+    },
+    {
+     "page": 17,
+     "type": "medication",
+     "name": "Senna-docusate",
+     "value": null,
+     "date": "2025-12-01",
+     "negative": false,
+     "med_status": "stopped",
+     "dose": "BID",
+     "quote": "Senna-docusate BID stopped 12/2025"
+    },
+    {
+     "page": 17,
+     "type": "other",
+     "name": "Medication administration supervision",
+     "value": "Wife fills weekly pill box and supervises doses",
+     "date": "2026-05-01",
+     "negative": false,
+     "quote": "Wife fills weekly pill box and supervises doses (since 05/2026)."
+    }
+   ]
+  }
+ },
+ "summaries": {
+  "review": {
+   "sections": [
+    {
+     "key": "overview",
+     "sentences": [
+      {
+       "text": "A 78-year-old male with permanent atrial fibrillation, hypertension, hyperlipidemia, BPH, and mild cognitive impairment sustained a left femoral neck fracture on November 20, 2025, treated with cemented bipolar hemiarthroplasty, followed by inpatient rehabilitation and outpatient follow-up through May 12, 2026.",
+       "facts": [
+        "F6",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F29",
+        "F107",
+        "F133",
+        "F177",
+        "F213",
+        "F280"
+       ]
+      },
+      {
+       "text": "Records span January 15, 2025, to May 12, 2026.",
+       "facts": [
+        "F6",
+        "F280"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "prior",
+     "sentences": [
+      {
+       "text": "At an annual exam on January 15, 2025, the patient reported forgetting appointments and repeating questions for about a year, still drove locally, managed his own medications with a pill box, and paid bills with his wife's help.",
+       "facts": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+       ]
+      },
+      {
+       "text": "MoCA was 24/30, and a new diagnosis of mild cognitive impairment (G31.84) was made; B12 and TSH were ordered for the next visit, cardiology follow-up was planned, and return was set for 3 months.",
+       "facts": [
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32"
+       ]
+      },
+      {
+       "text": "Diagnoses at that visit included long-standing permanent rate-controlled atrial fibrillation, controlled hypertension, hyperlipidemia, and BPH; medications were apixaban 5 mg BID, metoprolol succinate 50 mg daily, amlodipine 5 mg daily, atorvastatin 20 mg daily, and tamsulosin 0.4 mg qHS; penicillin allergy with hives was documented.",
+       "facts": [
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21"
+       ]
+      },
+      {
+       "text": "At a cardiology follow-up on April 10, 2025, the patient reported mild stable exertional fatigue; ECG showed atrial fibrillation at a ventricular rate of 76 with no acute ST changes, and transthoracic echo showed LVEF 55%, mild left atrial enlargement, and mild mitral regurgitation.",
+       "facts": [
+        "F34",
+        "F39",
+        "F50",
+        "F51"
+       ]
+      },
+      {
+       "text": "Creatinine was 1.1 mg/dL on April 10, 2025; permanent rate-controlled atrial fibrillation, controlled hypertension, and preserved LV function were diagnosed, apixaban 5 mg BID and metoprolol succinate 50 mg daily were continued, fall precautions were discussed, and follow-up was set for 6 months or PRN.",
+       "facts": [
+        "F52",
+        "F53",
+        "F54",
+        "F55",
+        "F56",
+        "F57",
+        "F58",
+        "F59"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "course",
+     "sentences": [
+      {
+       "text": "On July 1, 2025, a 3-month follow-up for hypertension and memory noted memory about the same, alert and oriented exam with steady gait, controlled hypertension, stable atrial fibrillation on apixaban, and persistent mild cognitive impairment; B12, TSH, CBC, and BMP were ordered with return in 3 months.",
+       "facts": [
+        "F61",
+        "F62",
+        "F72",
+        "F73",
+        "F74",
+        "F75",
+        "F76",
+        "F77",
+        "F78"
+       ]
+      },
+      {
+       "text": "On September 23, 2025, laboratory results showed WBC 6.8, hemoglobin 13.8, platelets 212, sodium 139, potassium 4.3, creatinine 1.1, eGFR 66, glucose 96, vitamin B12 412, and TSH 2.1; mild cognitive impairment was confirmed with normal B12 and TSH, hypertension was controlled, atrial fibrillation persisted on apixaban with stable renal function, influenza vaccine was given, neuropsychology testing was considered if decline occurred, MoCA recheck was planned in 1 year, and follow-up was set for 6 months.",
+       "facts": [
+        "F79",
+        "F85",
+        "F86",
+        "F87",
+        "F88",
+        "F89",
+        "F90",
+        "F91",
+        "F92",
+        "F93",
+        "F94",
+        "F95",
+        "F96",
+        "F97",
+        "F98",
+        "F99",
+        "F100",
+        "F101",
+        "F102",
+        "F103"
+       ]
+      },
+      {
+       "text": "On November 20, 2025, the patient presented to the emergency department after tripping on a rug while walking to the bathroom at home, with severe left hip pain and inability to bear weight; the left lower extremity was shortened and externally rotated with pain on any hip motion, and he was oriented to person and place but not date.",
+       "facts": [
+        "F107",
+        "F108",
+        "F109",
+        "F120",
+        "F121",
+        "F124"
+       ]
+      },
+      {
+       "text": "X-ray showed a displaced left femoral neck fracture, CT head without contrast showed no acute intracranial abnormality, hemoglobin was 12.9 g/dL, creatinine 1.2 mg/dL, CK 410 U/L, and ECG showed atrial fibrillation at a rate of 94.",
+       "facts": [
+        "F125",
+        "F126",
+        "F127",
+        "F128",
+        "F129",
+        "F130"
+       ]
+      },
+      {
+       "text": "A fascia iliaca block with ropivacaine was performed, hydromorphone 0.5 mg IV was given once, a closed displaced left femoral neck fracture was diagnosed, and the patient was admitted to the hospitalist service with orthopedics consulted; apixaban was held.",
+       "facts": [
+        "F131",
+        "F132",
+        "F133",
+        "F134",
+        "F135"
+       ]
+      },
+      {
+       "text": "X-ray of the pelvis and left hip confirmed a displaced subcapital left femoral neck fracture, Garden IV, with no other pelvic fracture, intact right hip with mild joint space narrowing, intact sacroiliac joints and pubic symphysis, diffuse osteopenia, and vascular calcifications.",
+       "facts": [
+        "F136",
+        "F137",
+        "F138",
+        "F139",
+        "F140",
+        "F141"
+       ]
+      },
+      {
+       "text": "The hospitalist admission record listed diagnoses of displaced left femoral neck fracture, permanent atrial fibrillation, hypertension, hyperlipidemia, BPH, and mild cognitive impairment; the patient was independent in ADLs and ambulation without a device before the fall, had mild confusion, an irregularly irregular heart rate with no murmur, and the left leg was shortened and externally rotated.",
+       "facts": [
+        "F145",
+        "F146",
+        "F147",
+        "F148",
+        "F149",
+        "F150",
+        "F151",
+        "F159",
+        "F163",
+        "F164",
+        "F166"
+       ]
+      },
+      {
+       "text": "Metoprolol succinate 50 mg daily, amlodipine 5 mg daily, atorvastatin 20 mg daily, and tamsulosin 0.4 mg qHS were continued; delirium precautions with avoidance of benzodiazepines and SCDs for VTE prophylaxis until anticoagulation resumed were planned; hemiarthroplasty was planned for November 21, 2025, about 40 hours after the last apixaban dose.",
+       "facts": [
+        "F154",
+        "F155",
+        "F156",
+        "F157",
+        "F168",
+        "F169",
+        "F170",
+        "F171",
+        "F175"
+       ]
+      },
+      {
+       "text": "On November 21, 2025, left hip cemented bipolar hemiarthroplasty via anterolateral approach was performed by Dr. Sato, with a cemented femoral stem size 4 and bipolar head 48 mm, estimated blood loss 300 mL, no complications, stable left hip through full range of motion, weight bearing as tolerated, anterior hip precautions, cefazolin started for 24 hours, and PT/OT planned for POD 1.",
+       "facts": [
+        "F175",
+        "F176",
+        "F177",
+        "F179",
+        "F180",
+        "F181",
+        "F182",
+        "F183",
+        "F184",
+        "F185",
+        "F186"
+       ]
+      },
+      {
+       "text": "Apixaban 5 mg BID was resumed on November 23, 2025, with no bleeding; hemoglobin fell from 12.9 to a nadir of 8.9 g/dL on November 23, 2025, and was 9.6 g/dL at discharge.",
+       "facts": [
+        "F191",
+        "F192",
+        "F193"
+       ]
+      },
+      {
+       "text": "The hospitalization lasted from November 20 to November 25, 2025; at discharge, postoperative delirium was resolved, acute blood loss anemia was diagnosed, permanent atrial fibrillation, hypertension, and mild cognitive impairment were documented, and the patient had hypoactive delirium at night with disorientation and pulling at lines.",
+       "facts": [
+        "F172",
+        "F194",
+        "F195",
+        "F196",
+        "F197",
+        "F198",
+        "F199"
+       ]
+      },
+      {
+       "text": "At discharge on November 25, 2025, the patient walked 40 ft with a rolling walker with moderate assist for transfers; medications included metoprolol succinate 50 mg daily, amlodipine 5 mg daily, atorvastatin 20 mg daily, tamsulosin 0.4 mg qHS, acetaminophen 1 g TID, oxycodone 2.5 mg q6h PRN severe pain, and senna-docusate BID; disposition was to Willow Creek Rehabilitation Center for inpatient rehab, with orthopedics follow-up at 6 weeks post-op with X-ray, PCP follow-up after rehab discharge, and osteoporosis evaluation and treatment recommended. See conflict C3. See conflict C4.",
+       "facts": [
+        "F200",
+        "F201",
+        "F202",
+        "F203",
+        "F204",
+        "F205",
+        "F206",
+        "F207",
+        "F208",
+        "F209",
+        "F210",
+        "F211"
+       ]
+      },
+      {
+       "text": "On November 25, 2025, the patient was admitted to inpatient rehabilitation from Crestview Regional Hospital after left hip cemented bipolar hemiarthroplasty, with acute blood loss anemia (Hgb 9.6 at discharge), hyperlipidemia, and BPH; he was previously independent with ADLs and ambulation without a device, lives with his wife in a 2-story home with 12 steps with rail to the bedroom.",
+       "facts": [
+        "F213",
+        "F214",
+        "F215",
+        "F216",
+        "F217",
+        "F218"
+       ]
+      },
+      {
+       "text": "At rehab admission, bed mobility required min assist, sit-to-stand mod assist, ambulation 40 ft with rolling walker mod assist, lower body dressing max assist, toileting mod assist; the patient was alert and oriented x3, left hip flexion strength was 3-/5 pain-limited, PT and OT were planned 3 h/day 5 days/week, weight bearing as tolerated with anterior hip precautions, acetaminophen was scheduled, oxycodone PRN, delirium and fall precautions were in place, and the discharge goal was home with wife at supervision level with an estimated length of stay of 3-4 weeks.",
+       "facts": [
+        "F219",
+        "F220",
+        "F221",
+        "F222",
+        "F223",
+        "F226",
+        "F228",
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234",
+        "F235"
+       ]
+      },
+      {
+       "text": "Oxycodone 2.5 mg q6h PRN and senna-docusate BID were stopped in December 2025 at rehab discharge; staples were removed on December 5, 2025, with the incision healed; hemoglobin was 11.4 g/dL on December 15, 2025.",
+       "facts": [
+        "F236",
+        "F237",
+        "F238",
+        "F239"
+       ]
+      },
+      {
+       "text": "Inpatient rehabilitation discharge occurred on December 19, 2025, after a 24-day stay; the patient participated well in therapy with no falls and no further delirium, ambulated 150 ft with a rolling walker at supervision, managed 12 steps with rail and contact guard assist, transfers at supervision, bathing at supervision with a tub bench, lower body dressing modified independent with reacher and sock aid, toileting modified independent with raised toilet seat, and Timed Up and Go 24 seconds with walker.",
+       "facts": [
+        "F240",
+        "F241",
+        "F242",
+        "F243",
+        "F244",
+        "F245",
+        "F246",
+        "F247",
+        "F248",
+        "F249"
+       ]
+      },
+      {
+       "text": "Discharge medications on December 19, 2025, were apixaban 5 mg BID, metoprolol succinate 50 mg daily, amlodipine 5 mg daily, atorvastatin 20 mg daily, tamsulosin 0.4 mg qHS, acetaminophen 650 mg q6h PRN, and vitamin D3 1,000 IU daily; disposition was home with wife, home health PT/OT 2x/week for 4 weeks, home safety evaluation to remove throw rugs and install grab bars and night lights, and PCP follow-up within 2-4 weeks for osteoporosis treatment and memory follow-up. See conflict C4.",
+       "facts": [
+        "F250",
+        "F251",
+        "F252",
+        "F253",
+        "F254",
+        "F255",
+        "F256",
+        "F257",
+        "F258",
+        "F259",
+        "F260"
+       ]
+      },
+      {
+       "text": "On January 6, 2026, a post-operative orthopedic visit at 6.5 weeks noted mild ache in the lateral hip after walking, ambulation with a rolling walker at home with no falls, a well-healed incision, left hip flexion to 95 degrees without pain, equal leg lengths, left abductor strength 4-/5, and an antalgic gait with walker.",
+       "facts": [
+        "F262",
+        "F263",
+        "F264",
+        "F265",
+        "F266",
+        "F268",
+        "F269",
+        "F270",
+        "F271"
+       ]
+      },
+      {
+       "text": "X-ray of the left hip on January 6, 2026, showed the cemented bipolar hemiarthroplasty in good position with no loosening, subsidence, or periprosthetic fracture; the plan was to progress from walker to cane as tolerated with PT, discontinue anterior hip precautions at 8 weeks, continue home exercise program with abductor strengthening, osteoporosis treatment per PCP, and follow-up in 1 year with X-ray or sooner PRN.",
+       "facts": [
+        "F272",
+        "F273",
+        "F274",
+        "F275",
+        "F276",
+        "F277",
+        "F278"
+       ]
+      },
+      {
+       "text": "There was a 126-day gap with no visit between January 6, 2026, and May 12, 2026.",
+       "facts": [
+        "F262",
+        "F280"
+       ]
+      }
+     ]
+    },
+    {
+     "key": "current",
+     "sentences": [
+      {
+       "text": "On May 12, 2026, the first PCP visit since the hip fracture recorded one near-fall in March with no further falls, more forgetfulness since the hospital stay with misplaced items and missed apixaban doses about once a week, ambulation with a single-point cane indoors and outdoors, Timed Up and Go 16 seconds, and slow gait with cane.",
+       "facts": [
+        "F280",
+        "F281",
+        "F283",
+        "F284",
+        "F285",
+        "F286"
+       ]
+      },
+      {
+       "text": "MoCA was 21/30, down from 24/30 on January 15, 2025; mild cognitive impairment with decline and possible progression to mild dementia, osteoporosis with healed fragility fracture of left hip, atrial fibrillation, controlled hypertension, hyperlipidemia, BPH, and high fall risk were diagnosed.",
+       "facts": [
+        "F290",
+        "F291",
+        "F292",
+        "F293",
+        "F294",
+        "F295",
+        "F296",
+        "F297"
+       ]
+      },
+      {
+       "text": "Labs showed WBC 6.2, hemoglobin 13.1 (low), hematocrit 39.6 (low), platelets 228, sodium 140, potassium 4.4, BUN 21, creatinine 1.2, eGFR 61, calcium 9.2, albumin 3.9, 25-OH vitamin D 18 (low), alk phos 94, and TSH 2.4; vitamin D insufficiency was diagnosed.",
+       "facts": [
+        "F308",
+        "F309",
+        "F310",
+        "F311",
+        "F312",
+        "F313",
+        "F314",
+        "F315",
+        "F316",
+        "F317",
+        "F318",
+        "F319",
+        "F320",
+        "F321",
+        "F322"
+       ]
+      },
+      {
+       "text": "Alendronate 70 mg weekly was started, vitamin D3 was increased to 2,000 IU daily, apixaban 5 mg BID was continued, referral to memory clinic/neuropsychology and home PT re-referral for balance training were made, DEXA was ordered, wife was to supervise medications, apixaban dose re-evaluation at age 80 was planned, and return was set for 3 months.",
+       "facts": [
+        "F298",
+        "F299",
+        "F300",
+        "F301",
+        "F302",
+        "F303",
+        "F304",
+        "F305",
+        "F306",
+        "F307"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

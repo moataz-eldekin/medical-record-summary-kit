@@ -1,0 +1,7 @@
+{
+  "title": "Heart failure admission",
+  "description": "Hospital records for a 74-year-old admitted with new heart failure (EF 30%), sent to a cardiology clinic with a later PCP visit and pharmacy history; tests a discharge vs PCP medication conflict, pertinent negatives, mixed date formats, an undated form and a fax cover page.",
+  "purpose": "care",
+  "patient": { "name": "Franklin Delacroix", "dob": "1951-12-03", "sex": "male" },
+  "scanned": [13]
+}
