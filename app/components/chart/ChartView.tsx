@@ -200,8 +200,8 @@ export function ChartView({ initialChart, readOnly, formerProvider, purposes, ch
                   {chart.demo
                     ? "Demo mode: nothing is sent."
                     : cached
-                      ? "Pages already read: only the summary is paid, about $0.02 (M1)."
-                      : `About $${(chunkCount * TEXT_TO_JSON_PRICE + 0.02).toFixed(2)}: ${chunkCount} Text to JSON request${chunkCount === 1 ? "" : "s"} for ${chart.pages.length - excluded} pages, plus the summary (M1).`}
+                      ? "Pages already read: only the summary is paid, about $0.05 (M1)."
+                      : `About $${(chunkCount * TEXT_TO_JSON_PRICE + 0.05).toFixed(2)}: ${chunkCount} Text to JSON request${chunkCount === 1 ? "" : "s"} for ${chart.pages.length - excluded} pages, plus the summary (M1).`}
                 </span>
               </div>
             </div>
@@ -347,7 +347,7 @@ export function ChartView({ initialChart, readOnly, formerProvider, purposes, ch
               {draft && chart.approved ? <OutputCard chart={chart} /> : null}
               {draft && readOnly && chart.approved ? (
                 <p className="text-[14px] text-graphite">
-                  Reviewed by {chart.approved.by} on {formatDate(chart.approved.at)}.
+                  Reviewed by {chart.approved.by} on <time dateTime={chart.approved.at} suppressHydrationWarning>{formatDate(chart.approved.at)}</time>.
                 </p>
               ) : null}
             </div>
@@ -623,7 +623,7 @@ function ApproveCard({ chart, problems, ack, setAck, busy, onApprove, onUnapprov
       <div className="flex flex-col gap-3 rounded-[16px] border border-fog bg-paper p-6 md:flex-row md:items-center">
         <Check aria-hidden className="h-5 w-5" strokeWidth={1.5} />
         <p className="flex-1 text-[15px]">
-          Reviewed by {chart.approved.by} on {formatDate(chart.approved.at)}
+          Reviewed by {chart.approved.by} on <time dateTime={chart.approved.at} suppressHydrationWarning>{formatDate(chart.approved.at)}</time>
           {chart.approved.acknowledgedIssues ? `, with ${chart.approved.acknowledgedIssues} flagged item${chart.approved.acknowledgedIssues === 1 ? "" : "s"} read` : ""}.
         </p>
         <Button size="sm" variant="secondary" onClick={onUnapprove} disabled={busy}>

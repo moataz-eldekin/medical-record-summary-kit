@@ -50,7 +50,9 @@ function CallRow({ call }: { call: ApiCall }) {
           <dt className="text-graphite">Request ID</dt>
           <dd className="font-mono text-[13px] break-all">{call.requestId ?? "none"}</dd>
           <dt className="text-graphite">Time</dt>
-          <dd>{new Date(call.at).toLocaleTimeString()}</dd>
+          <dd>
+            <time dateTime={call.at} suppressHydrationWarning>{new Date(call.at).toLocaleTimeString()}</time>
+          </dd>
           {Object.entries(call.requestHeaders).map(([k, v]) => (
             <HeaderRow key={k} name={k} value={v} />
           ))}
