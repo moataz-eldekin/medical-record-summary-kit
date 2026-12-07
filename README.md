@@ -2,7 +2,7 @@
 
 An open-source app that turns a stack of medical records (PDFs, scans, faxes or pasted text) into a summary where every sentence cites its page, built on the [Sully API](https://sully.ai/api). Scanned pages are read with local OCR. [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads the pages a few at a time and returns every fact with its page and exact words. Plain code checks each quote on its page, drops pages about another patient, and flags conflicts, gaps in care and text addressed to an AI. Plain code lists the diagnoses, medicines, results and work status; [Sully M1](https://docs.sully.ai/sully-m1.md) writes only the short narrative, from the facts. A person reviews the summary next to the pages.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/record-summary) (capped at 60 live calls a day, about 7 charts; after that the sample charts replay a recorded run).
+**Try it:** [live demo](https://sullybuild.vercel.app/record-summary) (capped at 60 live calls a day, about 7 charts; after that the sample charts replay a recorded run), [video walkthrough](https://youtu.be/92k9UiGldHs).
 
 <p>
   <img src="docs/screenshots/review.png" alt="The review screen: the summary with a fact chip under each sentence, and the source page with the cited words highlighted" width="820">

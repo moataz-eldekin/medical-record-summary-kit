@@ -9,6 +9,7 @@ import { formatDay, longDay } from "@/lib/format";
 import { getRules, purposeLabel, sectionTitles } from "@/lib/rules";
 import { getChart } from "@/lib/store";
 import type { Chart, Fact } from "@/lib/types";
+import { LocalDay } from "@/components/LocalDay";
 
 /**
  * The summary, print-ready (Print, or Save as PDF in the print dialog): the summary with a
@@ -67,7 +68,13 @@ export default async function SummaryPage({ params }: PageProps<"/summary/[id]">
           <dt className="text-graphite">Written for</dt>
           <dd>{purposeLabel(d.purpose)}</dd>
           <dt className="text-graphite">Reviewed by</dt>
-          <dd>{chart.approved ? `${chart.approved.by}, ${longDay(chart.approved.at.slice(0, 10))}` : "Not reviewed yet"}</dd>
+          <dd>{chart.approved ? (
+            <>
+              {chart.approved.by}, <LocalDay iso={chart.approved.at} />
+            </>
+          ) : (
+            "Not reviewed yet"
+          )}</dd>
         </dl>
       </section>
 
